@@ -6897,7 +6897,6 @@
   <block id="9744964a1ca6fbce3b75a4f5042f9597" category="section-title">Storage VM 迁移改进</block>
   <block id="e6567f9c034c2cedd4efbe2f207f9b2a" category="paragraph">Workload Factory 在用户界面中为迁移存储虚拟机提供增强的指导。这包括分步说明以及在将迁移提交到生产环境之前进行测试运行。</block>
   <block id="5d9883007f4bc5361c0311ad3ad7cfd1" category="inline-link-macro">详细了解存储虚拟机迁移</block>
-  <block id="f9aacc67b23285dcf36836993d0a0240" category="paragraph"><block ref="f9aacc67b23285dcf36836993d0a0240" category="inline-link-macro-rx"></block></block>
   <block id="f96336c52a88a7b30c68866854b7e3f2" category="section-title">复制滞后电子邮件通知改进</block>
   <block id="1e403f6a94558e4fb3362faed8f74a9b" category="paragraph">当发生大量相关复制延迟事件时，Workload Factory 会自动将其合并为一封电子邮件通知，以免您收到过多通知。</block>
   <block id="f45963c176c2d5c66e1ddbfab6e6a59e" category="section-title">自动容量管理增强</block>
@@ -7112,4 +7111,5 @@
   <block id="e50148793a31ae443693925cfda40d91" category="paragraph">计算器比较所有实例类型并自动选择成本最低的选项。新的对比部分会并排显示 EVS 主机配置，以便更轻松地根据您的需求选择最佳设置。</block>
   <block id="0665cdd8950328e06e0db9b1e16938d3" category="inline-link-macro">计算 EVS 的预计节省金额</block>
   <block id="536315c4cd9e40b477f48fcc8b1863a7" category="paragraph"><block ref="536315c4cd9e40b477f48fcc8b1863a7" category="inline-link-macro-rx"></block></block>
+  <block id="d708ba996885d5ea1c1b9727bc557415" category="paragraph"><block ref="d708ba996885d5ea1c1b9727bc557415" category="inline-link-macro-rx"></block></block>
 </blocks>
