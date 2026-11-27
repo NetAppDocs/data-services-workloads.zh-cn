@@ -7,7 +7,7 @@ summary: 'NetApp 以多种方式为 NetApp Console 提供支持。全天候提�
 = 获取有关 NetApp Console 云服务的帮助
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/console-family/media/
 
 
 [role="lead"]
@@ -87,7 +87,7 @@ NetApp 以多种方式为 NetApp Console 及其云服务提供支持。全天候
 
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/screenshot-create-case.png["可使用\"创建案例\"表单创建 NetApp Support 案例的屏幕截图。"]
+image:screenshot-create-case.png["可使用\"创建案例\"表单创建 NetApp Support 案例的屏幕截图。"]
 
 
 
@@ -141,10 +141,10 @@ image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/scr
 ** 在*组织的案例*下，选择*查看*以查看与贵公司相关的所有案例。
 ** 通过选择确切的日期范围或选择其他时间范围来修改日期范围。
 ** 筛选列的内容。
-** 通过选择 image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/icon-table-columns.png["表格中显示的加号图标"] 然后选择要显示的列来更改表格中显示的列。
+** 通过选择 image:icon-table-columns.png["表格中显示的加号图标"] 然后选择要显示的列来更改表格中显示的列。
 
 
-. 通过选择 image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/icon-table-action.png["带有三个点的图标，显示在表格的最后一列"] 并选择一个可用选项来管理现有个案：
+. 通过选择 image:icon-table-action.png["带有三个点的图标，显示在表格的最后一列"] 并选择一个可用选项来管理现有个案：
 +
 ** *查看个案*：查看有关特定个案的完整详细信息。
 ** *更新案例备注*：提供有关您问题的其他详细信息，或选择*上传文件*以附加最多五个文件。
