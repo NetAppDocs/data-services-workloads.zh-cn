@@ -1,0 +1,43 @@
+---
+sidebar: sidebar 
+permalink: gcnv/delete-storage-pool.html 
+keywords: delete storage pool, remove storage pool, storage pool 
+summary: 删除 Google Cloud NetApp Volumes 存储池，该存储池在 NetApp Workload Factory 中没有卷。 
+---
+= 在 NetApp Workload Factory 中删除 Google Cloud NetApp Volumes 存储池
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+删除不再包含卷的存储池，而不使用 Google Cloud 控制台。
+
+
+
+[[before-you-begin]]
+== 开始之前
+
+请确保您的存储池和用户角色允许删除，以便在需要时可以使用删除选项。
+
+* 存储池必须没有卷。
+* 存储池必须处于“准备就绪”或“错误”状态。
+* 您必须具有 Google Cloud NetApp Volumes 管理员角色。
+
+
+
+
+[[delete-a-storage-pool]]
+== 删除存储池
+
+仅当您确定没有任何内容依赖于存储池时，才删除该存储池，因为您无法撤消该操作。
+
+.步骤
+. 登录到 link:https://console.netapp.com["NetApp Console"^]。
+. 选择菜单 image:workloads-menu-icon.png["汉堡菜单图标用于导航到 Workloads，即 Workload Factory 的菜单项"]，*Workloads* > *Storage* > *Google Cloud NetApp Volumes*。
+. 在存储池表中，为存储池选择 image:screenshot_gallery_options.gif["带有三个点的图标。"]，然后选择 *删除*。
+. 在确认对话框中，输入文本 *delete* 进行确认，然后选择 *Delete*。
+
+
+.结果
+存储池状态更改为“正在删除”。删除完成后，Workload Factory 将从表中删除该存储池。如果删除失败，存储池将保留在表中，并且在 link:../admin/monitor-operations.html["跟踪器"] 中显示一条错误消息。

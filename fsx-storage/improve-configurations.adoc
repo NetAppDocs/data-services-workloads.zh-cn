@@ -74,6 +74,32 @@ Workload Factory 分析 FSx for ONTAP 文件系统以下配置的良好架构状
 
 
 
+[[customize-a-configuration-as-a-custom-rule]]
+== 将配置自定义为自定义规则
+
+将架构检查与您组织的标准进行匹配，以便原始建议仍然可用。
+
+如果*按规则自定义*可用，您可以从该配置创建自定义规则。提示是从配置中预填充的，在您发送之前不会提交。
+
+.步骤
+. 登录到 link:https://console.netapp.com["NetApp Console"^]。
+. 选择菜单 image:workloads-menu-icon.png["汉堡菜单图标用于导航到 Workloads，即 Workload Factory 的菜单项"]，*Workloads* > *Well-architected* > *FSx for ONTAP*。
+. 选择要调整的配置。
+. 如果*按规则自定义*可用，请选择它。
++
+自定义规则会根据您的配置打开一个提示。该提示未提交。编辑该提示以使用不同的资源、阈值或检查。
+
+. 完成这些步骤以查看提示、验证规则并保存或计划它。在您计划之前，该规则将保持草稿状态。
++
+link:create-custom-rule.html["创建自定义规则"]
+
+
+
+.结果
+原始配置保留在架构良好的仪表板中，不会被删除。规则说明解释了该规则基于此配置。自定义规则仅读取您的环境。要应用建议，请更新仪表板中的配置。
+
+
+
 [[dismiss-a-configuration-analysis]]
 == 忽略配置分析
 

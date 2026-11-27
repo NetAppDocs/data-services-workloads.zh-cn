@@ -1,10 +1,10 @@
 ---
 sidebar: sidebar 
 permalink: gcnv/create-discover-systems.html 
-keywords: Google Cloud NetApp Volumes, gcnv, volumes, create system, delete system, access key, secret key, region, availability zones, discover, storage capacity, iops, throughput, security group, security, NetApp Console 
-summary: 创建或发现云存储系统，以便从 NetApp Console 添加和管理卷及其他数据服务。 
+keywords: Google Cloud NetApp Volumes, gcnv, add system, system name, credentials, region, NetApp Console 
+summary: 将 Google Cloud NetApp Volumes 系统添加到 NetApp Console，以管理其存储池、卷和数据服务。 
 ---
-= 在 NetApp Console 中创建或发现 Google Cloud NetApp Volumes 系统
+= 在 NetApp Console 中添加 Google Cloud NetApp Volumes 系统
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -14,33 +14,30 @@ summary: 创建或发现云存储系统，以便从 NetApp Console 添加和管�
 
 
 [role="lead"]
-从 NetApp Console 发现 Google Cloud NetApp Volumes 系统并管理卷和其他数据服务。
+添加 Google Cloud NetApp Volumes 系统，以便您可以从 NetApp Console 管理其存储池和卷。
 
 
 
-[[discover-an-existing-cloud-storage-system]]
-== 发现现有云存储系统
+[[add-a-system]]
+== 添加系统
 
-从 Discoverable systems 页面发现您的存储系统。
+注册要管理的项目，以便 Workload Factory 将其存储池包含在每个区域中。
 
 .开始之前
-在 Workload Factory 中提供您的 Google Cloud NetApp Volumes 凭据。
-
-.关于此任务
-您在一个帐户中只能发现一次云存储系统，并将其附加到一个工作区。稍后可以移除该存储系统并将其重新关联到其他工作区。
+在 Workload Factory 中为您的 Google Cloud NetApp Volumes 项目添加凭据。link:add-credentials.html["了解如何添加凭据"]。
 
 .步骤
-. 在 NetApp Console 菜单中，依次选择 *Storage*、*Management* 和 *Discoverable systems*。
-. 将显示已发现的云存储系统的计数。选择*发现*。
-. 选择一个或多个存储系统，然后选择*发现*将其添加到系统页面。
+. 从 NetApp Console 菜单中，选择 *存储* > *管理* > 系统，然后选择 *添加系统* > *Google Cloud Platform*。
+. 在 *Google Cloud NetApp Volumes* 下，选择 *Discover*。
+. 输入系统的名称。
+. 为系统选择凭据。
+. （可选）选择一个区域。如果未选择区域，则系统会覆盖所有区域。
++
+
+NOTE: 该区域不限制发现。Workload Factory 在每个区域中发现凭据的存储池。您选择的区域决定了系统在画布上显示的内容以及合规性和 DRaaS 使用的内容。
+
+. 单击*发现*。
 
 
-[NOTE]
-====
-* 如果选择未命名的存储系统，您将收到输入系统名称的提示。
-* 如果选择的存储系统没有从控制台管理它所需的凭据，您将收到提示，要求您选择具有所需权限的凭据。
-
-
-====
 .结果
-控制台在“系统”页面上显示您发现的系统。您可以通过多种方式管理存储系统，例如从 NetApp Console 中的工作负载，以及使用 ONTAP System Manager 或使用云提供商的存储管理工具。
+NetApp Console 在系统页面上显示该系统。您可以为相同的凭据添加任意数量的系统。

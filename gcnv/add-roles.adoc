@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: gcnv/add-roles.html 
-keywords: setup, set up, add role, requirements, permissions, google cloud netapp volumes, gcnv, bluexp. netapp console,assign 
+keywords: setup, set up, add role, requirements, permissions, google cloud netapp volumes, netapp console,assign 
 summary: NetApp Console 需要为成员分配正确的角色。 
 ---
 = 分配 Google Cloud NetApp Volumes 角色

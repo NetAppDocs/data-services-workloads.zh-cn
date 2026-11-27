@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: gcnv/improve-configurations.html 
-keywords: improve configurations, optimize configurations, implement best practices, well-architected storage pool, Google Cloud NetApp Volumes, GCNV 
+keywords: improve configurations, optimize configurations, implement best practices, well-architected storage pool, Google Cloud NetApp Volumes 
 summary: Workload Factory 扫描 Google Cloud NetApp Volumes 配置，提供见解和建议，帮助您实现卓越运营。 
 ---
 = 实施精心设计的 Google Cloud NetApp Volumes 配置
@@ -42,6 +42,7 @@ NetApp 每天分析 Google Cloud 中的 Google Cloud NetApp Volumes 存储池部
 .步骤
 . 登录到 link:https://console.netapp.com/home["NetApp Console"^]。
 . 从 NetApp Console 菜单中，选择 *Workloads*，然后选择 *Well-architected*。
+. 可选：使用*项目*、*凭据*和*区域*筛选器来确定仪表板的范围。
 . 在 Well-Architected 信息板中，为任意配置选择*查看*。
 +
 （可选）下载所有配置建议的 CSV 文件。

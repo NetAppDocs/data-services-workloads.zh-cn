@@ -2134,7 +2134,6 @@
   <block id="38eacd6054dad756b607d4c8329eee03" category="section-title">延迟分析面板</block>
   <block id="0665519f24690502dfcb8f5913d6b056" category="paragraph">在 *严重性* 列中选择一个延迟事件，以打开该事件的延迟分析面板。该面板包括提供延迟事件不同视图的选项卡。</block>
   <block id="d4aa2b3d15c42ad4fd480c90a0dd2ff0" category="paragraph">AI 分析的可用性取决于您的帐户设置。如果启用了 NetApp 托管的 AI，则无需设置 Bedrock 即可运行 AI 分析。如果达到每月信用额度限制或您的管理员禁用了 AI 功能，则 AI 分析不可用。</block>
-  <block id="749a48c0317fe3f2ef0a45565b6d5eaa" category="list-text">*Basic*：显示自动分析的结果。如果链接到文件系统，它会显示组件的细分，并显示导致延迟的组件。如果不存在链接，系统会提示您添加链接。</block>
   <block id="15cd7052e1d93c893bde34b56ad0d78f" category="paragraph">此时将显示受影响卷的 CloudWatch 指标交互式延迟图。它显示读取或写入指标，具体取决于触发事件的警报。您可以选择不同的时间范围，并使用筛选器查看所有、读取、写入或元数据操作。</block>
   <block id="56dacd4284bdced92c0b004472a11758" category="list-text">*AI analysis*：显示更深入的调查，以确定特定的根本原因和潜在的补救步骤。</block>
   <block id="633009349fd0d4ddd69254b14ddb614b" category="list-text">*详细延迟分析*：显示受影响卷的 CloudWatch 指标的交互式图形。这些图表显示一段时间内的延迟、IOPS 和吞吐量。它们显示读取或写入指标，具体取决于触发事件的警报。您可以选择不同的时间范围，并使用筛选器查看所有、读取、写入或元数据操作。</block>
@@ -2144,7 +2143,6 @@
   <block id="b40f6683a1eb1ae3afa3737db2b06397" category="list-text">查看*基本*选项卡。如果链接已连接，请打开组件细分，查看延迟的来源。如果没有链接，请选择提示以链接一个链接，以便分析组件。</block>
   <block id="d8f181efec7f7692ea2986c04f76ad86" category="list-text">在 *AI analysis* 选项卡中，选择 *Analyze*（如果可用）以查看更深入调查的结果，例如可能的数据或集群问题。这有助于确定具体的根本原因和可能的补救措施。</block>
   <block id="988f6f9e1ca459bc23b17e74878baf18" category="paragraph">查看结果，包括：</block>
-  <block id="d5f97a1cb8e0382743f28559f0c6ace7" category="list-text">潜在根本原因解释</block>
   <block id="a9e75b44526a7c3342bd86bfb6079dcc" category="list-text">受影响的 EC2 客户端列表</block>
   <block id="0a3d11a9c21fb1f2a4dc021dc4a83aad" category="list-text">建议的修复步骤</block>
   <block id="92ffa2df9924192cd277aff197d336a5" category="list-text">选择*查看完整分析*以查看 AI 分析的完整结果，包括显示选定时间段内 CloudWatch 指标的卷延迟、IOPS 和吞吐量的性能图表。</block>
@@ -2690,7 +2688,6 @@
   <block id="3583e4a3e4e2e122cff65b8ad9045348" category="list-text">主动可观察性</block>
   <block id="16fcd85dc9469370b62b4b46381f8e2a" category="list-text">从见解到行动</block>
   <block id="7a3fc3cf12e9da54628c7311398bee5c" category="list-text">AWS Well-Architected Framework 顾问</block>
-  <block id="8779c6393df05e1705b311d9e0f13958" category="paragraph">您还可以用简单的语言创建自定义规则，以根据组织的标准和 NetApp 最佳实践验证您的环境。通过试运行测试规则，然后安排它们在您的环境中运行。<block ref="02fcf2ffb8ce0690b17b03c9491ef999" category="inline-link-macro-rx"></block>。</block>
   <block id="8feb6c8d13e912657481adbe0cafebb3" category="paragraph">NetApp Workload Factory 通过将持续评估与建议见解和补救措施相结合，将最佳实践应用于大型存储、数据库和 VMware 环境。自动化修复可减少人为错误，确保统一管理，并保持整个工作负载基础架构的性能和可靠性。</block>
   <block id="3f6f8b4e204fd3aa39cac35661de164d" category="section-title">分析要求</block>
   <block id="ccfc2060f8f316d0ccd33b0289111a38" category="paragraph">要进行完整的文件系统分析，必须执行以下操作：</block>
@@ -2742,7 +2739,6 @@
   <block id="a39ae09f8be4327fc176cfeb76a0e366" category="section-title">成本优化</block>
   <block id="394c926099d3d2cf7e0d7477f17faf38" category="paragraph">成本优化可帮助您在保持低成本的同时为业务创造最大价值。</block>
   <block id="01fd10a8e7ac161e328da4eaf6292046" category="list-text">*冷数据分层*</block>
-  <block id="fdc181efad43392a7f4edba311fccf94" category="paragraph">启用冷数据分层以降低 SSD 存储层利用率。将分层策略应用于专注于常规数据存储的每个卷。对于数据库卷，在适当情况下启用冷数据分层。FSx for ONTAP 持续扫描数据以查找冷数据，并将其无中断地移动到容量池层。</block>
   <block id="1642a3ac22d754ea2e3215648c2ca8a7" category="list-text">*存储效率*</block>
   <block id="a97dffed0cf7eab28dd24e64546425b8" category="paragraph">启用存储效率功能（数据缩减、压缩和重复数据删除），以优化存储利用率并降低 SSD 层成本。</block>
   <block id="4839729f2857a14e606b9472d85de0c1" category="list-text">*备份过期时间*</block>
@@ -2823,7 +2819,6 @@
   <block id="aa5bf59269969e22f1e91f0116790d69" category="paragraph">在创建和运行自定义规则之前，请确保具备以下条件：</block>
   <block id="fadf874162a190084750a51220f07180" category="list-text">您了解自定义规则创建使用 NetApp 的 Bedrock AI 服务。</block>
   <block id="536d32f8526dd0faea40f78af4cad034" category="section-title">创建规则</block>
-  <block id="3f87c61ee7c070ec896e14d55b132e25" category="paragraph">打开规则生成器时，它会显示示例提示，以帮助您编写自定义规则。您可以选择 *Copy prompt* 将示例提示复制到 AI 对话框文本框中。</block>
   <block id="ab99baf0da39867076eea6e470865275" category="list-text">在 *Create a rule* 字段中，用自然语言输入规则描述。请尽可能具体说明：</block>
   <block id="d8eefaf38d3f8455541df01bc5d6831b" category="list-text">要检查的资源类型（文件系统、卷或缓存）。</block>
   <block id="4e86c5f58eeed68b966c1b5f2cf16853" category="list-text">您正在验证的条件。</block>
@@ -2833,7 +2828,6 @@
   <block id="448a77fdd0ab1119d70eda7dfad65fa7" category="list-text">选择 <block ref="9bf5747e0eee12d0fcc488bd415a8bc3" category="inline-image-macro-rx" type="image"></block>。</block>
   <block id="15fc6fdd1dd9d66889237c7e8a75d290" category="paragraph">AI 会分析您的提示并生成规则定义。</block>
   <block id="1c88936123899b4423b51efeb098f008" category="section-title">查看 AI 解释</block>
-  <block id="28ea3f4811ef4cb7fc2b7f08d6fce5a7" category="paragraph">规则生成器将显示：</block>
   <block id="f89784f298e9f6255c6acd2f32b4051a" category="list-text">请查看解释，确保其与您的预期相符。</block>
   <block id="f7dd96479a94850934674d003fe54f52" category="list-text">回答完所有问题后，选择*继续*以创建规则。</block>
   <block id="66178252f08edeeeeda7bfc5ebf5227b" category="section-title">测试规则</block>
@@ -3519,9 +3513,7 @@
   <block id="dc782d3e46ef3bd4b9ae294af16366b0" category="paragraph">删除 SMB/CIFS 共享会使其不可用，并且任何想要挂载它的用户都无法访问它。</block>
   <block id="73d6e57b628ed920f4ce69e52d8df9d7" category="list-text">在删除 SMB/CIFS 共享对话框中，选择 *删除* 以确认删除。</block>
   <block id="d8bb2214730133a5475bf68bf933cdeb" category="section-title">查看规则目录</block>
-  <block id="12dc6c12cd959eea202fab9d01a2ef04" category="paragraph">规则目录显示您创建的所有规则、其状态、计划和最新结果。</block>
   <block id="e1cf2ece0db166d8b4c6b87f20794e11" category="inline-image-macro">汉堡菜单图标</block>
-  <block id="dd5177b4ae0935729bdc02652d8232ff" category="list-text">选择菜单 <block ref="438b712f6e6afc173ce78a756adc207c" category="inline-image-macro-rx" type="image"></block> ，然后选择*规则生成器*。</block>
   <block id="2dbbd81185e2ce12dca0c0137a343a42" category="list-text">单击*查看您的规则*以打开规则目录。</block>
   <block id="5890f83979745a0ed0d6d680fbcc1638" category="section-title">查看规则结果</block>
   <block id="eeed19c5f7da7509abad8a01045710dc" category="paragraph">结果显示哪些资源遵循您的规则，哪些不遵循。</block>
@@ -3831,16 +3823,13 @@
   <block id="9e37c13416b5ae00943c0a3e0a5515e1" category="list-text">开始重新平衡操作后，从卷平衡页面中选择 *停止重新平衡*。</block>
   <block id="e1c8bb61c19d6ae0db6ae5e69616299c" category="list-text">在停止重新平衡对话框中，选择*停止*。</block>
   <block id="dacae3a3d22c24a7e5e2a28664e1043d" category="paragraph">卷重新平衡操作停止，活动卷移动中止。</block>
-  <block id="2e4be9b0e28ca3065b74b93bd25ca696" category="doc">在 NetApp Workload Factory 中管理卷设置</block>
   <block id="d151342d67a639e871ca8c57524ca7f8" category="section-title">管理卷标签</block>
   <block id="693a8f663c39ae53134101e5d974fda8" category="paragraph">标签可以帮助您对资源进行分类。您可以随时在 NetApp Workload Factory 中为 FSx for ONTAP 卷添加、编辑和删除卷标签。</block>
   <block id="1111cc43d23839eef53ada84488c133d" category="list-text">选择要修改其标记的卷的操作菜单。</block>
-  <block id="c966edae1d484c4f3e557d47709e08a1" category="list-text">选择*基本操作*，然后选择*编辑卷标签*。</block>
   <block id="9724e2d67a8b8dacb5f774fbf0309b44" category="list-text">在“编辑卷标记”页面上，添加、编辑或删除标记。</block>
   <block id="88ba83269635947653a5d84b3d1da8be" category="paragraph">可以应用于卷的标签数上限为 50 个。</block>
   <block id="70db812201935aaccc5a6c48663fbbd9" category="section-title">更新卷存储效率</block>
   <block id="5315e58af0e826259e6ff3250a45d68c" category="paragraph">创建卷后更新存储效率设置。</block>
-  <block id="07834469705cb1cae603dc37fac50539" category="paragraph">存储效率功能包括重复数据删除、数据压缩和数据压实，以在 FlexVol volume 上实现最佳的空间节省。重复数据删除可消除重复的数据块。数据压缩可压缩数据块，以减少所需的物理存储量。数据压实可在更少的空间中存储更多数据，从而提高存储效率。</block>
   <block id="6949ed855da826654fa3e3a2e2a18279" category="paragraph">如果在创建卷时选择不启用存储效率，则可以随时启用此设置，以节省潜在的空间和成本。</block>
   <block id="3561512c31eaec9705db4d98de971d93" category="paragraph">无论启用还是禁用存储效率，卷都使用精简配置。</block>
   <block id="3b4ba83afa209df4541afdb1c96a15f9" category="list-text">选择要更新存储效率设置的卷的操作菜单。</block>
@@ -3848,17 +3837,11 @@
   <block id="fc86913f9636c03cbcbb4e3e03d4b332" category="list-text">选择启用或禁用卷存储效率。</block>
   <block id="b755b7c9e5db773b9578d24d7b40b61d" category="list-text">选择*应用*以保存更改。</block>
   <block id="0b83e178116e79ce2a76377c2fe4e4ed" category="section-title">在 NetApp Workload Factory 中管理卷的不可变文件</block>
-  <block id="64a89a3651290ba9a03fd440b6a0ebf1" category="paragraph">启用该功能后，可以更新卷的某些不可变文件设置，例如保留策略和期限、自动提交期限和卷追加模式。</block>
   <block id="b492e06a3b3ad8340a18b513da6d700b" category="inline-link-macro">创建卷</block>
   <block id="0178234ce599b2e6182625dc7a986f96" category="list-text">选择要更新的卷的操作菜单。</block>
   <block id="93e46e1a97b77571f38fbf3e149f1774" category="list-text">选择*数据保护操作*，然后选择*管理不可变文件*。</block>
-  <block id="ad020fe684b765118a2055b344aee93d" category="list-text">在“管理不可变文件”页面上，您可以更新以下内容：</block>
-  <block id="41aead073b18e72c83b214fa747bdba7" category="list-text">*保留期*：选择*未指定*或*指定期限*。</block>
-  <block id="bdc86b1b59114d960fddc6510ce5b5aa" category="list-text">*指定期限*：用于定义保留策略、最短和最长期限、自动提交功能和卷追加模式功能的选项。提供以下详细信息：</block>
   <block id="f8acb56e7fdfc40573cdcf902933cf6b" category="list-text">*保留策略*：此期限必须大于或等于最短保留期限，且小于或等于最长保留期限。</block>
   <block id="5e014a6c33a86633de2b837f04c25093" category="list-text">*最短和最长期限*：设置将此卷中的文件提交到不可变 WORM 状态的最短和最长期限。</block>
-  <block id="25c4d2e22e431bb231ebfacb000ad26c" category="list-text">*自动提交*：启用或禁用将自动提交期间未修改的文件自动提交到 WORM 的功能。</block>
-  <block id="6dc7abcdf6f4b84a36a87f40f2787a33" category="list-text">*特权删除*：启用或禁用该功能。启用此功能后，SnapLock 管理员可以删除未过期的 WORM 卷。此功能仅在企业保留模式下受支持。</block>
   <block id="866b1ecefa63336519b427710ec4d496" category="inline-link-macro">在 Workload Factory 中创建卷</block>
   <block id="f2b9c933540bfeebed06160c6e39c4ba" category="list-text"><block ref="f2b9c933540bfeebed06160c6e39c4ba" category="inline-link-macro-rx"></block></block>
   <block id="db99231f6dff7de5950fdeb11214939f" category="inline-link-macro">在 Workload Factory 中管理卷容量</block>
@@ -5519,10 +5502,7 @@
   <block id="7ac5667c1b90b6524fde9817118effea" category="paragraph">Workload Factory 建议将卷使用率保持在 80% 以下，以降低空间用尽的风险。如果卷的增长速度快于预期，则可能需要快速扩展它。这可能会增加应用程序受影响的风险，尤其是在突然或急剧增长的情况下。使用精简配置和自动容量管理时，此风险较低。您可以为一个或多个卷关闭它，然后在需要时重新激活它。</block>
   <block id="f793fba5432b14d544dc9553f3dba075" category="inline-link-macro">实施精心设计的 Google Cloud NetApp Volumes 配置</block>
   <block id="97b454b609a0aa059f0ee5086b4e833b" category="paragraph"><block ref="97b454b609a0aa059f0ee5086b4e833b" category="inline-link-macro-rx"></block></block>
-  <block id="e59d726fcfb88c6055be1c3faacbdade" category="doc">在 NetApp Console 中创建或发现 Google Cloud NetApp Volumes 系统</block>
-  <block id="50ee01defb15abd93bc6b3404bcb087d" category="paragraph">从 NetApp Console 发现 Google Cloud NetApp Volumes 系统并管理卷和其他数据服务。</block>
   <block id="8145d004afbc2327122adddf556de278" category="paragraph">从 Discoverable systems 页面发现您的存储系统。</block>
-  <block id="932a709702b0fabe39c59febfaaa5b36" category="paragraph">在 Workload Factory 中提供您的 Google Cloud NetApp Volumes 凭据。</block>
   <block id="1fbc6d00faf337e60116deb7a9436737" category="summary">Workload Factory 扫描 Google Cloud NetApp Volumes 配置，提供见解和建议，帮助您实现卓越运营。</block>
   <block id="5bf39b6df69484117b7a94f73c047bec" category="paragraph">利用配置分析见解和建议，借助 NetApp 为运行在 Google Cloud 存储上的 Google Cloud NetApp Volumes 存储池实施最佳实践。您可以轻松查看架构完善状态，了解配置问题，并获取针对未在可靠性、安全性、性能和成本方面进行优化的存储池的架构改进建议。</block>
   <block id="7d1ff00602d5a32748c6468a1bf8908e" category="paragraph">NetApp 每天分析 Google Cloud 中的 Google Cloud NetApp Volumes 存储池部署。每日分析提供架构完善状态、见解和建议，帮助您了解配置问题，从而使您的存储池符合最佳实践。</block>
@@ -6310,7 +6290,6 @@
   <block id="5027902eb321e29c02f1b29693c38975" category="list-text">*控制台用户界面*：提供_快速创建_和_高级创建_部署模式选项。快速创建包括 AWS、NetApp 以及行业标准的存储配置最佳实践。该界面还显示 SSD 存储容量和吞吐量使用趋势、工作负载摘要以及您可以展开的详细配置设置。</block>
   <block id="4add18b12df10bcbce425a63ffca5e83" category="paragraph">在 NetApp Workload Factory 中管理 FSx for ONTAP 文件系统的设置，以保持文件系统的有序性、安全性以及适合您工作负载的规模。您可以随时添加或编辑标记、管理 ONTAP 凭据、重置 fsxadmin 密码以及更新吞吐量容量。</block>
   <block id="e5887c2efb1d1c33ac1d1a94c80a271f" category="section-title">管理 ONTAP 凭据</block>
-  <block id="cb024049d5ea2ff7afa317a6714dc5e2" category="paragraph">在 NetApp Workload Factory 中管理 FSx for ONTAP 文件系统的 ONTAP 凭据。Workload Factory 有两种类型的凭据：主凭据和受限凭据。默认情况下，文件系统使用主 ONTAP 凭据。受限凭据仅用于 AI 操作 （AIOps），例如 Ask Me、Rule builder 和 Custom dashboards。您可以选择添加受限凭据集，也可以随时更新任一凭据集。</block>
   <block id="8d1d531715a92e9a9357a3f3a1c54f69" category="paragraph">您可以执行以下任务：</block>
   <block id="fa4aa5fb5750ccbf7f29962d66653d6a" category="list-text">选择加入以添加受限凭据集，使用用户名和密码或机密 ARN。</block>
   <block id="1f6972d3f9f44512acd184a7af564248" category="list-text">更改现有凭据，包括用户名和密码、仅密码或机密 ARN。</block>
@@ -6325,10 +6304,7 @@
   <block id="5baa98427cdf9e7fa18b25794f917fd6" category="list-text">更新主 ONTAP 或受限 ONTAP 凭据。</block>
   <block id="3f723254bac88a4b39c3650549be282a" category="section-title">更改卷工作负载</block>
   <block id="87ab4fb0ad018565836567d164671f73" category="paragraph">更新卷的工作负载以匹配其预期用例。</block>
-  <block id="757a7ffb20a279d7239febb013141ad5" category="list-text">选择菜单 <block ref="d1917ed039a7bd34b3d1373e5ffc5ece" category="inline-image-macro-rx" type="image"></block> ，然后选择*存储*。</block>
-  <block id="48392de7f44d75a05d38a8c1a399d8ac" category="list-text">在存储菜单中，选择*Volumes explorer*。</block>
   <block id="17ec06b9eaa321300fab59fd56971e66" category="list-text">选择要更新工作负载的卷的操作菜单。</block>
-  <block id="ed2541738b61ca0c7584cd62bf74b27d" category="list-text">选择*高级操作*，然后选择*更改工作负载*。</block>
   <block id="cd9e2d546766552cd75de00b7717f0cf" category="list-text">在"更改工作负载"对话框中，为卷选择正确的工作负载。</block>
   <block id="0ecf72bcc13fb55d0aa28c82a90ab6f4" category="paragraph">对于唯一资源，Workload Factory 通过将实际性能层使用量、分配给已调配但未使用空间的性能层成本的比例份额、按容量分配的性能分配和容量池使用量相结合来计算成本。Workload Factory 将每个组件乘以该维度的单位价格，并将结果相加以确定每个资源的总成本。</block>
   <block id="e291c5603b49506d01779471f77ce7c8" category="paragraph">请验证您是否符合以下要求：</block>
@@ -6451,8 +6427,6 @@
   <block id="89806ea6a9ed9b0bb6cb322f912aff65" category="paragraph">操作面板会根据您的更改进行更新。最后修改日期也会更新。</block>
   <block id="665b56adc96ec0ae170583f2c939549f" category="list-text"><block ref="665b56adc96ec0ae170583f2c939549f" category="inline-link-macro-rx"></block></block>
   <block id="dbc831d32bec483a9698bd8ffbae773b" category="doc">在 NetApp Workload Factory 中管理 AI 功能</block>
-  <block id="17f306dd010c4f9182635b5f5e336fa1" category="paragraph">Workload Factory 包含多项 AI 支持的功能，可增强您的使用体验，例如 Ask Me、AI 代理、自定义仪表板、Rule builder 以及适用于 EMS、数据库日志和延迟的分析器。</block>
-  <block id="cbdbc1bacc2d0ff55d93219e225f857a" category="list-text">关闭所有 AI 功能。用户将无法再使用 Ask Me、AI Agent、分析器、自定义仪表板、规则生成器或其他 AI 驱动的工具。</block>
   <block id="d558bf5c801444e8a41fb205b6481939" category="list-text"><block ref="d558bf5c801444e8a41fb205b6481939" category="inline-link-macro-rx"></block></block>
   <block id="7822184101da98dc9a2f973bcc0b1e57" category="list-text">从 <block ref="e353446964aabeb4012c8f3074fb20a4" category="inline-link-macro-rx"></block> 中的一个示例提示开始。</block>
   <block id="1d66ae30886d42b24d56159b752d6ad9" category="inline-link-macro">权限要求</block>
@@ -6482,13 +6456,11 @@
   <block id="3784e1d30d90c571998c16706c434e4f" category="list-text"><block ref="3784e1d30d90c571998c16706c434e4f" category="inline-link-macro-rx"></block></block>
   <block id="274d09f174202ef30839bc1b86c8644b" category="list-text"><block ref="274d09f174202ef30839bc1b86c8644b" category="inline-link-macro-rx"></block></block>
   <block id="a8f76ad42c3df15f6fbe9addd47ffe36" category="doc">在 NetApp Console 中为 Workload Factory 创建自定义规则</block>
-  <block id="f4014ae984242fefc2f0569e68611a2e" category="paragraph">创建自定义规则，以在 Workload Factory 中检查您的 FSx for ONTAP 资源。用简单的语言描述规则，AI 规则生成器会将您的请求转换为经过验证的规则。</block>
   <block id="4995e76cedbca110dbb7cefe85e61d77" category="paragraph">规则设置流程将指导您完成每个步骤：创建规则，查看 AI 如何理解规则，并在安排定期审核之前检查结果。在整个过程中，您始终处于掌控之中。系统会根据您的提示建议一条规则，但在您批准之前不会执行任何操作。</block>
   <block id="d87385efd143a7a589ef7be597c50809" category="admonition">如果您的账号管理员已关闭 AI 功能，您将看到一条消息，无法创建或编辑自定义规则。请联系您的管理员或 <block ref="ba4e701e567767978f2b4fc32c409de8" category="inline-link-macro-rx"></block>。</block>
   <block id="5d9b02c1296ee6f0b859a2db7ccf523b" category="list-text">您已配置具有只读访问权限的 AWS 凭据。</block>
   <block id="0876642abf2aedd4eb3ae76dd87f7586" category="list-text">您拥有具有查看者权限的 ONTAP 凭据。</block>
   <block id="0e8e25fe832310f010ce2950b2110974" category="list-text">您为 FSx for ONTAP 连接配置了链接或代理。</block>
-  <block id="be31b56e3ba8f8ceee6d9deed7f5c112" category="list-text">选择菜单 <block ref="438b712f6e6afc173ce78a756adc207c" category="inline-image-macro-rx" type="image"></block>，然后选择 Workloads &gt; Well-architected &gt; Rule builder。</block>
   <block id="0cd216375fd6782b45d9f84efb6f3e84" category="list-text">解析的解释</block>
   <block id="9d009657b96c5aad9fa21f1828b73bcf" category="list-text">AI 如何用简单的语言理解您的提示。</block>
   <block id="e35d59c335e26445eed5e3cf4fc88047" category="list-text">规则定义</block>
@@ -6510,10 +6482,8 @@
   <block id="39a7241c7fb2f38f3a304dc5a7ddd33e" category="list-text">要安排定期评估，请设置评估频率并选择*安排*。该规则已启用并按定义的计划运行。</block>
   <block id="9c85906f54c1b8a93d6470f07300ddfa" category="list-text">若要在不安排时间的情况下在验证后保存，请选择*另存为草稿*。规则已保存，但在计划之前不会进行评估。</block>
   <block id="4a5aaf656967e8a439bf519ae6b59880" category="list-text">要删除规则，请选择*删除*。</block>
-  <block id="ac896c02d18100750fc4d290b272e808" category="paragraph">您的自定义规则已创建并在规则目录中列出。如果您设置了计划，它将按指定的频率检查您的 FSx for ONTAP 资源。如果您稍后编辑该规则，系统将引导您完成相同的步骤——聊天、查看、批准和验证——然后再保存更新后的版本。</block>
   <block id="8bc0878ae35d7f3c225b4bac0e907504" category="paragraph"><block ref="8bc0878ae35d7f3c225b4bac0e907504" category="inline-link-macro-rx"></block></block>
   <block id="0ef70b60892b97d12c2eebf7686872ca" category="paragraph">自定义规则可让您在架构完善的仪表板中设置、检查和执行您自己的架构标准以及 NetApp 最佳实践。</block>
-  <block id="91b90f08c0d07c5aa66b502a1d12c868" category="paragraph">规则生成器允许您使用简单语言创建自定义规则。这些规则会在您的所有资源中进行检查。自定义规则可帮助您执行默认规则可能无法涵盖的组织标准、风险限制和运营要求。</block>
   <block id="4edc72502b9f9929e41bae938a7490c1" category="paragraph">自定义规则使用 AI 将自然语言指令转化为清晰、结构化的规则。AI 会翻译您的请求，提供规则建议，解释其如何理解您的指令，并在保存或计划规则之前请求批准。此流程有助于确保：</block>
   <block id="0465277e228b6cf7f37c1fab3872f9cd" category="list-text">规则已明确定义并检查错误</block>
   <block id="f2b92cb195f44b1f57205f66b9c1c992" category="list-text">未执行任何自定义代码</block>
@@ -6546,7 +6516,6 @@
   <block id="ccf414cfce06645c55d0bcfd5f41608b" category="list-text">文件系统命名标准</block>
   <block id="71d671c8e1cf2aa5cf976dd7ff9d340b" category="summary">从规则目录中查看、编辑、启用、禁用和删除自定义体系结构规则。</block>
   <block id="1cf051440b9604c5c57c4c6cab344202" category="doc">在 NetApp Console 中管理 Workload Factory 的自定义规则</block>
-  <block id="8ef292d4be46fbc351d35b26b3ce8720" category="paragraph">规则目录是管理所有自定义规则的一个位置。您可以查看规则详细信息、编辑规则、检查结果以及控制规则是否按计划运行。</block>
   <block id="dbea8da43ac90f4152565d880d18e30e" category="paragraph">您可以随时重命名规则。您还可以编辑规则的描述、资源类型、计划、严重性、条件逻辑、评估范围和修正指南。</block>
   <block id="8473633d69dc94d27429c2a37902fe75" category="paragraph">您可以从规则目录或规则详细信息卡中重命名规则。要编辑任何其他规则设置，请从规则目录开始。</block>
   <block id="2dc19156fac0f6096a2db17a78fe0da8" category="list-text">要重命名规则，请从目录或规则详细信息卡中更新规则名称。</block>
@@ -6559,9 +6528,7 @@
   <block id="023ad31a6b18fc538747a36ab488e65c" category="list-text">如果规则处于草稿模式，请选择*验证规则*以测试更新的逻辑。</block>
   <block id="58b17236d18d0245f7322e360753f322" category="list-text">要保留更改，请单击*保存*以替换当前规则。如果更改了计划，请保存更新后的计划。如果您没有更改计划，它将保持不变。</block>
   <block id="a91166998826b450f2fb807ba450dbc4" category="list-text">要放弃更改，请单击*放弃更改*。规则返回其先前版本并退出编辑模式。</block>
-  <block id="053ebf33b65f60110cd8e776b413ed79" category="paragraph">当您编辑规则时，该规则会对您显示为*正在编辑*。其他用户仍然可以看到当前计划的规则，并且计划的运行将正常继续，直到您保存更改。</block>
   <block id="8c5fb02c595607ff2d6a7bffe64be464" category="section-title">暂停规则</block>
-  <block id="ad91e5fff3b8c62296713afbb3628a85" category="paragraph">暂停规则以停止评估，而不删除规则。暂停的规则保留在目录中，可以随时重新启动。</block>
   <block id="6128c344ce68ca2256885ace5b47ff93" category="list-text">在规则目录中，单击要暂停的规则。</block>
   <block id="082d380473aced66fdfe341c99cda5a8" category="list-text">要暂停计划的规则，请点击*Pause*，然后确认。规则停止按计划运行。</block>
   <block id="45967b1be5307f4c7a1110294cadcd04" category="list-text">要恢复暂停的规则，请点击 *Resume*，然后确认。该规则将恢复定期评估。</block>
@@ -6572,28 +6539,23 @@
   <block id="a611c28af3d155e736c074bd926dc51b" category="list-text">确认您要永久删除此规则。</block>
   <block id="f36dd1b2731552458a4d8983a8bec074" category="paragraph">已从目录中删除此规则。所有评估历史记录已删除。</block>
   <block id="ee46de54fef48d3ea00b2c8fc06cb58b" category="section-title">运行快速测试</block>
-  <block id="bd472ca28321d77d062059272b456804" category="paragraph">随时运行快速测试以检查当前合规性，而无需等待下一次计划运行。</block>
   <block id="5edd65680f750fa6f32b6e445f24fd27" category="list-text">在规则目录中，单击要评估的规则。</block>
   <block id="ae7b417afa23cb538530e43e4b08cfff" category="list-text">单击 *Validate*。</block>
   <block id="b4b7ad5dbb1a5d746e0ac8936e3f4798" category="paragraph">系统根据规则逻辑评估范围内的所有资源。</block>
   <block id="5cb57852939f164731c4f61fcca33dac" category="list-text">查看结果以了解当前合规性状态。</block>
   <block id="2cc894218e78a9699920859cc698e5d7" category="paragraph">测试经过审核，并显示在规则的评估历史记录中。</block>
   <block id="26a1c27f638f5372654511db0a450638" category="paragraph"><block ref="26a1c27f638f5372654511db0a450638" category="inline-link-macro-rx"></block></block>
-  <block id="9a8fccbd850aa8643a89826b7a8fb208" category="summary">通过分配 NetApp Console 角色、添加凭据和发现系统，开始使用 Google Cloud NetApp Volumes。</block>
-  <block id="2999755d1730c0395dc6d69c2e4175da" category="paragraph">通过分配 NetApp Console 角色、添加凭据和发现系统，开始使用 Google Cloud NetApp Volumes。</block>
   <block id="aa0b2ca9fbe37ff46d33ea907e58b677" category="paragraph-title"><block ref="58f667aaf05f87159670e12bd9bc076b" category="inline-image-macro-rx" type="image"></block> <block ref="4db55a1c8076378b257ee9e0511dd2d4" category="inline-link-macro-rx"></block></block>
   <block id="0f391d5482822722d86585c248878517" category="inline-link-macro">添加凭据</block>
   <block id="6f2763cd3e02476cb119778797369b0f" category="paragraph-title"><block ref="54f425ce8d89f4ed6b8a546561af5d60" category="inline-image-macro-rx" type="image"></block> <block ref="2fd3a5be9d6b1b1b584f1ac1aa0e2f8e" category="inline-link-macro-rx"></block></block>
   <block id="77d5ddb0fb660aaf755b6ed1f614b0c5" category="paragraph">在 NetApp Console 中，添加 Google Cloud NetApp Volumes 凭据。</block>
   <block id="66db479b9f5558108a119367246238d1" category="paragraph-title"><block ref="05b2444faffd66d76e88602ea7dd353f" category="inline-image-macro-rx" type="image"></block> <block ref="8b88ff7d74af8bb26ccc5fa950b51632" category="inline-link-macro-rx"></block></block>
-  <block id="3d5dcea171c7a77f7cb0efa8c9a0cd1a" category="paragraph">在 NetApp Console 中，使用凭据、Google Cloud 项目和支持的区域发现系统。</block>
   <block id="c04236280596e42d063458cddb934506" category="sidebar">AI 代理</block>
   <block id="737f86fc6a3bb3563670dac4c0b49585" category="sidebar">Workload Factory AIOps</block>
   <block id="ff2cb9e669640d8f287be7fc339c4d78" category="sidebar">了解 AI 代理</block>
   <block id="64f2f595f7dd037774e1dbd99cb2ab7b" category="sidebar">管理 AI 代理设置</block>
   <block id="3fba0171e458258e875a2f8013e395b8" category="cell">SQL Server 2025</block>
   <block id="9e5f96378bed43aac0d5d94368775263" category="cell">Windows Server 2025</block>
-  <block id="084b022f1511ba8dda542f70832d22e4" category="paragraph">在 NAS 卷未使用 31 天后，归档或删除未使用的 NAS 卷以降低成本。</block>
   <block id="6d4d9f3d79904b627f6aca8246717bca" category="list-text">*缓存卷*：包含缓存卷的源存储虚拟机不支持切换。在切换之前删除 ONTAP FlexCache 关系，以避免迁移失败。</block>
   <block id="179ab629584266b78c7a691ade72de63" category="admonition">如果您的账号管理员已关闭 AI 功能，您将无法创建新规则或编辑现有规则。任何已计划的规则都将继续运行。<block ref="646cadbb9cfc9d23560c447c51098225" category="inline-link-macro-rx"></block>。</block>
   <block id="22941004ec8c49f5d8a764461a973801" category="list-text">对 AWS 环境的只读访问。自定义规则需要只读权限作为安全边界。<block ref="8e1e3c879b9dae9bf3456eb51959b906" category="inline-link-macro-rx"></block>。</block>
@@ -6603,7 +6565,6 @@
   <block id="fdb1959aef23285e43fe2cdcd4f28fee" category="paragraph">控制对 Workload Factory 中 AI 功能的访问。您可以关闭 AI 功能或使用由 NetApp 或您的组织管理的 AWS Bedrock。</block>
   <block id="6f5403c75b81b8b52cd43cae97fcf772" category="list-text">客户管理的 Bedrock</block>
   <block id="c18ad30e2ef4050c256483f9a51ad2de" category="list-text">使用您自己的 AWS Bedrock 配置。</block>
-  <block id="edf60b9bc6b08bdb2aa52c67c9ff0924" category="list-text">为了获得最佳效果，NetApp 建议您在 Amazon Bedrock 配置中使用 Anthropic Claude Sonnet 4.5 或 4.6</block>
   <block id="4580e55cbed2076f7b001c4793810627" category="list-text">如果您使用客户管理的 Bedrock，请为链接到 Workload Factory IAM 角色的凭据更新 AWS 策略。</block>
   <block id="42f8e0cc53973b95fb8c5ab1b1940d45" category="admonition">为链接到 Workload Factory IAM 角色的凭据向 AWS 策略添加所需的权限。</block>
   <block id="d8180f5e900b1f6f9e24a34bcc5df784" category="list-text">从菜单中，选择*管理* &gt; *设置* &gt; *AI 工具*。</block>
@@ -6792,11 +6753,8 @@
   <block id="060a56ccfbd9aaaf478d6c32ef40a68c" category="paragraph">检查 FlexGroup 卷容量的平衡包括评估当前的成分卷布局。当您重新平衡卷的容量时，NetApp Workload Factory 会设计一个包含偶数个成分卷的新成分卷布局，以便将数据均匀分布在所有 HA 对中。该服务执行重新平衡计划，从而改进读取和写入操作。</block>
   <block id="574713587eaf140dc0962f46a1bb8717" category="list-text">您重新平衡的卷上的现有快照变为部分快照，无法用于恢复卷数据，但重新平衡后拍摄的新快照可用于恢复卷数据。</block>
   <block id="7629ffb115c5fb010968b91584235adb" category="paragraph">一个 FlexVol 卷可以相对于 FSx for ONTAP 文件系统中的一个节点内的其他 FlexVol 卷进行平衡。当文件系统的每个节点有多个 FlexVol 卷，并且选择了单个 FlexVol 卷时，该 FlexVol 卷将在所有 FlexVols 的上下文中进行平衡，但仅允许移动所选卷。</block>
-  <block id="289d7f526b2620360ec3a8225eff44c1" category="summary">在 NetApp Workload Factory 中更改卷工作负载、编辑卷标记、更新存储效率以及管理 FSx for ONTAP 卷的不可变文件设置。</block>
-  <block id="2c2e0e41bc65a4d0ede842474cb0f079" category="paragraph">在 NetApp Workload Factory 中自定义 FSx for ONTAP 卷设置，以满足组织的需求。您可以设置卷工作负载和标记以对资源进行分类，更新存储效率设置以优化空间和成本节约，并管理不可变文件设置以控制数据保留并防止未经授权的更改。</block>
   <block id="ba6f9ccf967e3f23548f30ca0ff52a0e" category="paragraph">您只能在 <block ref="c2ed7675c4babbb461c62976097c066d" category="inline-link-macro-rx"></block> 期间启用不可变文件。</block>
   <block id="8e3414aa969732768a412e56c4c391ae" category="list-text">*未指定*：默认最短期限为 0 年，默认最长期限为 30 年。</block>
-  <block id="67c59fac0ecc7a902fc194915c0bf14a" category="list-text">*卷追加模式*：启用或禁用该功能。启用卷追加模式可将新内容添加到 WORM 文件。</block>
   <block id="9e1079689569db62524b04b9ccafce93" category="summary">查看 NetApp Workload Factory 中 FSx for ONTAP 文件系统的性能参考信息，包括指向 AWS 性能文档的链接。</block>
   <block id="69530f7b3bdbd4ad588c0c148d8e48b7" category="paragraph">查看 <block ref="a572b0e55a3a15b7b3460602e8714ba1" category="inline-link-macro-rx"></block> 文档，了解 FSx for ONTAP 文件系统的性能。</block>
   <block id="ebeea727f6d2829701bdab0749b8b789" category="summary">在 Workload Factory 中为 FSx for ONTAP 文件系统启用自动 SSD IOPS 调配或设置用户调配的 IOPS 值。</block>
@@ -6950,20 +6908,10 @@
   <block id="abff96b75117f320254f372b6518244b" category="paragraph">信息板显示已更新的指标。</block>
   <block id="6347309ad07af7266241819bb2af76d1" category="list-text">*将主机连接到故障转移节点*</block>
   <block id="e89cb70f69260bd0359dad1d58cb94de" category="paragraph">Workload Factory 建议将主机连接到故障转移节点，以保持连接并避免在故障转移期间发生中断。</block>
-  <block id="d8f7d6931c10571f6b09ab824fb1eb68" category="list-text">*SAP HANA 快照策略*</block>
-  <block id="5430bb473a033ac7ca3cf168ada8eef0" category="paragraph">将 SAP HANA 卷的快照策略设置为“无”，以降低存储成本并提高活动数据库数据的性能。</block>
-  <block id="bed53786c7f97a0d4610c92e2155c179" category="list-text">*MySQL 快照策略*</block>
-  <block id="2cfa406a51ef73bbf2e8700e3f414fba" category="paragraph">将 MySQL 卷的快照策略设置为“None”，以降低存储成本并提高活动数据库数据的性能。</block>
-  <block id="277b9300260dd55ca64290333450ba59" category="list-text">*PostgreSQL 快照策略*</block>
-  <block id="2a902e0c93222642481e7829b61f6885" category="paragraph">将 PostgreSQL 卷的快照策略设置为“None”，以降低存储成本并提高活动数据库数据的性能。</block>
   <block id="f6713ad974e1c45e6ae6f336e05e1acb" category="list-text">*ARP/AI 多设备检测差距*</block>
   <block id="99585e92af9e1ad2380aa522d6753d7a" category="paragraph">当卷仅连接了一个块设备时，ARP/AI 提供全面的保护覆盖。如果卷连接了多个块设备，Workload Factory 会将这些块设备移动到新卷，以便每个卷只有一个块设备。</block>
-  <block id="94252ec3a780f58314c91e97ef4e34dd" category="list-text">*Kubernetes iSCSI 后端的双向 CHAP*</block>
-  <block id="33abb23bb89c7fd6e6403f57410fd19d" category="paragraph">对 Trident iSCSI 后端使用双向 CHAP 身份验证，以确保 iSCSI 启动程序和目标相互进行身份验证。这可以防止未经授权的主机针对存储 VM 建立 iSCSI 会话。</block>
   <block id="6afaedca049edca8b26b3afcc63112c5" category="list-text">*在应用程序 storage VM 上禁用<block ref="d51321f13693d09d4a9cbb2758b42d12" prefix=" " category="inline-code"></block>*</block>
   <block id="bfd8d5ee3b60e71cb8f894bb8d7d7f01" category="paragraph">在应用程序存储虚拟机上禁用<block ref="d51321f13693d09d4a9cbb2758b42d12" prefix=" " category="inline-code"></block>，以防止客户端列出其无法访问的导出。</block>
-  <block id="17a183ee5c2a455937989091c69ca48d" category="list-text">*专用 Kubernetes storage VM*</block>
-  <block id="aeb9ac6a931deb0972004e13a0b50cbd" category="paragraph">为 Kubernetes 工作负载使用专用存储 VM。将 Kubernetes 存储分开可以更轻松地管理，简化策略设置，并有助于确保存储设置的一致性。</block>
   <block id="dd54a6cc471e0bb15a8807c9b04d608a" category="list-text">*将 igroup OS 与主机匹配*</block>
   <block id="9b4b32350b17fe80d09c863ee9493bc1" category="paragraph">将启动器组（igroup）的操作系统与主机的操作系统进行匹配，以防止 I/O 或性能问题。</block>
   <block id="e2521a2a2f696d450620b08167cf1c24" category="list-text">*克隆清理*</block>
@@ -7112,4 +7060,168 @@
   <block id="0665cdd8950328e06e0db9b1e16938d3" category="inline-link-macro">计算 EVS 的预计节省金额</block>
   <block id="536315c4cd9e40b477f48fcc8b1863a7" category="paragraph"><block ref="536315c4cd9e40b477f48fcc8b1863a7" category="inline-link-macro-rx"></block></block>
   <block id="d708ba996885d5ea1c1b9727bc557415" category="paragraph"><block ref="d708ba996885d5ea1c1b9727bc557415" category="inline-link-macro-rx"></block></block>
+  <block id="e84199af3f0a22cf508c7275319c9d81" category="section-title">将多个 FSx for ONTAP 文件系统与链接相关联</block>
+  <block id="9618a351b6032a7e1eee8e331d0dc5d5" category="paragraph">现在，您可以在一个工作流中将多个 FSx for ONTAP 文件系统与新建或现有链接关联，而无需为每个文件系统重复执行关联操作。您可以通过为每个文件系统输入 ONTAP 凭据，或将相同凭据应用于多个文件系统来验证链接。</block>
+  <block id="e726e73c171e193dfab137a6f5ae9729" category="paragraph"><block ref="e726e73c171e193dfab137a6f5ae9729" category="inline-link-macro-rx"></block></block>
+  <block id="3ccacb3236a6f36f11b2ec0009544b17" category="section-title">有关 storage VM 名称服务的新建议</block>
+  <block id="fbdd6100f23f5a660b5abe28fcb2b09f" category="paragraph">Workload Factory 现在在架构完善的分析中包含以下有关存储 VM 名称服务的建议：</block>
+  <block id="d64be06adb6d10ab66b9f6b94ca50fcf" category="paragraph">*DNS 和 LDAP 服务器冗余*：建议在使用 DNS 的存储虚拟机上至少配置两个 DNS 服务器，并在使用 LDAP 的存储虚拟机上至少配置两个 LDAP 服务器。单个服务器故障可能会阻止名称解析、域身份验证或 NFS 访问。</block>
+  <block id="7f937176bc96624307a21211c6e363b9" category="section-title">卷资源管理器增强功能</block>
+  <block id="82f9746d20f9c112b999254d96f68c35" category="section-title">新增卷资源管理器表列</block>
+  <block id="429fbe2106af89a7f2c8096eed7d6005" category="paragraph">卷资源管理器表包含以下新列：</block>
+  <block id="4bfa3a7e5aa20511dfdbd772b20d7cad" category="list-text">*Logical used size*：显示客户端在存储效率节省之前所看到的已用空间。此列默认显示。</block>
+  <block id="1ebe3707797c8e132ba981865e779a06" category="list-text">*接合路径*：显示卷的接合路径。</block>
+  <block id="2313bb4965c4cdefc333eae5dc9f873b" category="section-title">管理挂载点</block>
+  <block id="c8974a5aa184bb4bdb929cece2bd9485" category="paragraph">现在，您可以直接从 Volumes explorer 管理卷在存储 VM 命名空间中的挂载位置。从卷的 *Advanced* 菜单中选择 *Manage mount points*，以树状结构查看存储 VM 命名空间，然后挂载、卸载或更改卷的接合路径。Workload Factory 在卸载卷之前会检查依赖项。您无法卸载其下挂载有其他卷的卷，并且当该卷具有 SMB 共享时，您会收到警告。</block>
+  <block id="fc67722d0e110f79ff44ed37368e589c" category="section-title">新卷的嵌套连接路径</block>
+  <block id="69fc90af1c9281568bdf45e9799d57d6" category="paragraph">创建 volume 时，您现在可以在 *Advanced configuration* 部分输入嵌套连接路径，例如<block ref="6ec7d50bc22104cd5628a14f3ea325a4" prefix=" " category="inline-code"></block>。</block>
+  <block id="7fbf47e0030156e11689a191784df599" category="inline-link-macro">了解如何创建卷</block>
+  <block id="456a99e04a7966867f92671f26d5cae0" category="paragraph"><block ref="456a99e04a7966867f92671f26d5cae0" category="inline-link-macro-rx"></block></block>
+  <block id="5faee5c8e33b5f0b156646e83f976d83" category="section-title">将精心设计的配置定制为自定义规则</block>
+  <block id="995825c99ed4c299f1660557f6451c42" category="paragraph">您可以从精心设计的配置中启动自定义规则，以便在保持原始最佳实践的同时应用自己的阈值或范围。Workload Factory 可根据该配置以可编辑的提示打开自定义规则。规则以草稿形式开始，其描述说明了它所基于的配置。</block>
+  <block id="257f9926a8593f0cf9caa117626fcd6f" category="inline-link-macro">了解如何自定义精心设计的配置</block>
+  <block id="0a6fec7ae9e3a960c14178276b4396d1" category="paragraph"><block ref="0a6fec7ae9e3a960c14178276b4396d1" category="inline-link-macro-rx"></block></block>
+  <block id="4fa9c0bce2f1b45a04656d29fbfbb564" category="section-title">接收已计划自定义规则运行的通知</block>
+  <block id="2235dc711ef4c2f3e5167506ffcef41c" category="paragraph">为计划的自定义规则启用通知，以便在不登录 Workload Factory 的情况下获取结果。您可以在每次计划运行后接收通知，也可以仅在运行失败或部分成功时接收通知。通知将通过您已设置的渠道发送。手动测试不发送通知。</block>
+  <block id="a57798fee8a8f5fabef775d76f9c1531" category="inline-link-macro">了解如何接收已计划自定义规则的通知</block>
+  <block id="1aefdba9453f7e3a411594f57b9b7cef" category="paragraph"><block ref="1aefdba9453f7e3a411594f57b9b7cef" category="inline-link-macro-rx"></block></block>
+  <block id="1d5dc0231f3cc52e6923384e6e4e293e" category="paragraph">这些增强功能涵盖 Workload Factory 中的自定义仪表板和其他管理任务。</block>
+  <block id="81a9f96e5c919c4cddd5e8baf33bc31f" category="section-title">编辑自定义控制面板标题和描述</block>
+  <block id="e2c2437b93fb3b379ae799b9c5ec87b7" category="paragraph">您可以从仪表板目录或仪表板视图中编辑自定义仪表板的标题和描述，以便在仪表板发生变化时保持其准确性。这两个字段都是必填字段，两个仪表板可以具有相同的标题。</block>
+  <block id="d030448981400ac2939566a8b11f10ec" category="inline-link-macro">了解如何管理自定义仪表板</block>
+  <block id="db4eac5f22ce7e5cbfc31bd6ca4ed7e8" category="paragraph"><block ref="db4eac5f22ce7e5cbfc31bd6ca4ed7e8" category="inline-link-macro-rx"></block></block>
+  <block id="dda69a53945d5e78eb0be6205ad77948" category="paragraph">这些增强功能涵盖跟踪卷的自动 AI 分析、AI 分析中更清晰的根本原因解释以及保留延迟分析结果的时间。</block>
+  <block id="d27242d4c09d8c87514da12ce13686cf" category="section-title">跟踪卷以进行自动 AI 分析</block>
+  <block id="68eb2bcf977ad1777848c2763968bf76" category="paragraph">您可以将卷标记为在检测到延迟问题时自动进行 AI 分析。分析结果将保存 72 小时，并包含在通知电子邮件中，以便您无需自行运行分析即可查看原因。</block>
+  <block id="1e2beb43d53ce6e7e78ce598ad680f34" category="inline-link-macro">了解有关分析延迟问题的信息</block>
+  <block id="7ab17ff19aa466bc8531cc7568dea5a6" category="paragraph"><block ref="13291cb64cb4778475d22fb041bce2e0" category="inline-link-macro-rx"></block>。</block>
+  <block id="7c957c99db335692d391818317e98469" category="section-title">更清晰地解释 AI 分析的根本原因</block>
+  <block id="5d5ae6579cd363d7050ca9ed9dc36998" category="paragraph">使用 AI 分析可以更清楚地解释可能导致延迟事件的原因。该分析会检查与 FlexCache、容量池和文件系统相关的问题，以及吞吐量和 IOPS 限制、高 SSD 使用率、写入饱和度以及使用相同资源的其他卷。</block>
+  <block id="d8b3a98e16ebd6e698fb6c48570112ff" category="section-title">延迟分析结果保存 72 小时</block>
+  <block id="d880e6876de7da75b637df83143f9c3e" category="paragraph">延迟分析结果现在可在界面中显示 72 小时而不是 24 小时，因此您可以查看以前对卷的分析。</block>
+  <block id="8c93aeeae4ab46e42ef19364a7dbaa6c" category="paragraph">这些增强功能包括删除存储池、从系统打开存储池清单、跨区域添加系统以及从右侧面板管理系统。</block>
+  <block id="69e1bc44aa452878b78f550b1157f17f" category="section-title">删除存储池</block>
+  <block id="8f7df204e470ff814e16ada222cfd4fa" category="paragraph">您可以删除没有卷且处于“就绪”或“错误”状态的 Google Cloud NetApp Volumes 存储池。删除操作无法撤消。如果删除失败，该池将保留在清单中，并且错误会显示在 Tracker 中。</block>
+  <block id="cf1fecfd25a257b4ef20c0ed95f07e3c" category="inline-link-macro">了解如何删除存储池</block>
+  <block id="9398f8b40217b965231fdcd4332786c7" category="paragraph"><block ref="9398f8b40217b965231fdcd4332786c7" category="inline-link-macro-rx"></block></block>
+  <block id="f414c370e39e4064ccb2c0276e677ef1" category="section-title">从系统打开存储池清单</block>
+  <block id="fb042f4fef17c0635a4ffba674613c27" category="paragraph">在 Google Cloud NetApp Volumes 系统上的 *Enter system* 会在 Workload Factory 中打开存储池清单，并且已选择该系统的项目、凭据和区域。覆盖所有区域的系统在打开时会选中每个区域。</block>
+  <block id="4462344106e22700fb8a40d1f2d42478" category="inline-link-macro">了解如何查看存储池</block>
+  <block id="87d8c8b6b1b6d61f129dd9175c8964a9" category="paragraph"><block ref="87d8c8b6b1b6d61f129dd9175c8964a9" category="inline-link-macro-rx"></block></block>
+  <block id="9dc46a144f1a0e6482d6121e2e30f08d" category="section-title">跨所有区域添加系统</block>
+  <block id="faa635f68227860e333316c339d2a5c6" category="paragraph">添加 Google Cloud NetApp Volumes 系统时，区域是可选的，默认为所有区域。Workload Factory 会为您选择的凭据在每个区域中发现存储池。所选区域设置系统在画布上显示的内容以及合规性和 DRaaS 使用的内容。它不限制发现。</block>
+  <block id="0dd4224dfebbf9a0e09ca374f38a0ee8" category="inline-link-macro">了解如何添加系统</block>
+  <block id="8192d65972817c5c908ef9d3d21cee6f" category="paragraph"><block ref="8192d65972817c5c908ef9d3d21cee6f" category="inline-link-macro-rx"></block></block>
+  <block id="31e995fabcf8533b601702a3403d2a1c" category="section-title">从右侧面板管理系统</block>
+  <block id="ae836161166cd65fe60409dc6cb172a7" category="paragraph">通过 Google Cloud NetApp Volumes 系统的右侧面板，您可以查看其卷，并从 NetApp Console 进入系统。</block>
+  <block id="4a9f7350b8d8500b00182c8cc25bdd54" category="paragraph">Workload Factory 包括几项增强体验的 AI 驱动功能，例如 Ask Me、AI 代理、自定义仪表板、自定义规则以及针对 EMS、数据库日志和延迟的分析器。</block>
+  <block id="6347580b91437dcd5e409f814f3c41b2" category="list-text">为了获得最佳效果，NetApp 建议在 Amazon Bedrock 配置中使用最新的 Anthropic Claude Sonnet 模型</block>
+  <block id="d9b0d76580a14f1511949cb896fee3b9" category="list-text">关闭所有 AI 功能。用户不能再使用 Ask Me、AI Agent、分析器、自定义仪表板、自定义规则或其他人工智能工具。</block>
+  <block id="fbf7c59bcc60e696e716c2a2edf9aa79" category="list-text">*基本*：显示自动分析的结果。如果链接到文件系统，它会显示组件的细分，并显示导致延迟的组件。如果不存在链接，系统会提示您添加链接。对于数据保护（DP）卷，组件细分不可用。</block>
+  <block id="c6c30df2997883eea8c8f301f7a599ac" category="list-text">潜在根本原因解释，检查 FlexCache、容量池和文件系统原因、吞吐量和 IOPS 限制、高 SSD 使用率、写入饱和度以及使用相同资源的其他卷。</block>
+  <block id="f28679041ebdc639726306886c3536d4" category="section-title">跟踪卷以进行自动分析</block>
+  <block id="5cc00eaaa4ee3f52f70cedfb04df2a66" category="paragraph">当检测到延迟事件时，跟踪的卷会自动进行 AI 分析，因此您无需启动分析即可查看原因。</block>
+  <block id="be8385142d03432caa2702e8fa2ff77d" category="list-text">要跟踪卷，请选择一个或多个卷并将其标记为已跟踪。要停止跟踪，请取消选择它们。</block>
+  <block id="2d589364448aa47e5d0c3915699388c3" category="list-text">受追踪卷在 AI 分析指示符旁边显示追踪指示符。您可以筛选表格以仅显示受追踪卷。</block>
+  <block id="65263ccaebb6988b3467ecddae578d0d" category="list-text">分析结果保存 72 小时，包括人工分析。自动分析结果显示时间戳，并显示在右侧面板的 *AI 分析* 部分和详细分析页面上。</block>
+  <block id="6729823054470da17caf1edccc7bd348" category="list-text">自动分析仅在发生新延迟事件或自上次分析已过去 24 小时后再次运行。</block>
+  <block id="0ce9ecf0ee56adb4193e9b9818ce529c" category="list-text">如果手动运行分析，它将替换当前结果。</block>
+  <block id="9d421cf9cf97c7b1555ec3673f553a82" category="list-text">跟踪的卷将在 30 天后自动取消选择。</block>
+  <block id="c555be87e5b227321ac7fe2dedfa27aa" category="list-text">通知电子邮件包括自动分析的结果。</block>
+  <block id="024fa8efda81fb5efac8ac629e905d49" category="paragraph">您还可以用简单的语言创建自定义规则，以根据组织的标准和 NetApp 最佳实践验证您的环境。您可以从受支持的良好架构配置启动规则，也可以编写自己的提示。通过试运行测试规则，然后安排它们在您的环境中运行。<block ref="02fcf2ffb8ce0690b17b03c9491ef999" category="inline-link-macro-rx"></block>。</block>
+  <block id="d53c6928d91e05727a68237a23178943" category="list-text">*数据库 Snapshot 策略*</block>
+  <block id="258c750e44ac929e2d433849160bcaa4" category="paragraph">将 SAP HANA、MySQL 和 PostgreSQL 卷的快照策略设置为“无”，以降低存储成本并提高活动数据库数据的性能。</block>
+  <block id="6eff047f2b112eb2738cd183d41bd8cb" category="paragraph">启用冷数据分层以降低 SSD 存储层利用率。将分层策略应用于专注于常规数据存储的每个卷。对于 SAP HANA 主卷以外的数据库卷，在适当情况下启用冷数据分层。FSx for ONTAP 持续扫描数据以查找冷数据，并将其无中断地移动到容量池层。</block>
+  <block id="e3cbbd9e3a19a7a63306cf078173c55e" category="paragraph">在 NAS 卷未使用 31 天后，将数据归档到容量池层或删除未使用的 NAS 卷以降低成本。</block>
+  <block id="acbf2aa964e3e50f3723295891ba8528" category="paragraph">创建自定义规则，以在 Workload Factory 中检查您的 FSx for ONTAP 资源。以通俗易懂的语言描述规则，Workload Factory 将把您的请求转化为经过验证的规则。</block>
+  <block id="3b428fb12c8fcf790f776e900ea4e763" category="paragraph">请描述所需的检查，以便在规则在您的资源上运行之前对其进行审查。</block>
+  <block id="72293eecdb4ed34791f93e4595a99b82" category="list-text">选择菜单 <block ref="438b712f6e6afc173ce78a756adc207c" category="inline-image-macro-rx" type="image"></block>，然后选择 Workloads &gt; Well-architected &gt; Custom rules。</block>
+  <block id="281068ca5fe3f31e0714c68d7ab15edf" category="paragraph">打开自定义规则时，它会显示示例提示，以帮助您编写自定义规则。您可以选择*复制提示*将示例提示复制到 AI 对话文本框中。</block>
+  <block id="0109f2f11bde34f5f95d6375af5b565d" category="paragraph">如果您从架构完善的配置中打开了自定义规则，则提示已填写且未提交。请先编辑提示，然后再继续。</block>
+  <block id="3d56eda2da1dcba2001b730ff7b47463" category="paragraph">页面显示：</block>
+  <block id="89ed58bdee6f83ea45c59b698295bd76" category="paragraph">您的自定义规则已创建并在规则目录中列出。如果您设置了计划，它将按指定的频率检查您的 FSx for ONTAP 资源。如果您从精心设计的配置开始，则规则说明表示规则基于该配置。原始配置未更改或删除。如果您稍后编辑该规则，系统将引导您完成相同的步骤——聊天、查看、批准和验证——然后再保存更新后的版本。</block>
+  <block id="6548d80fe8acb07c5119f468a30cd2b1" category="section-title">将配置自定义为自定义规则</block>
+  <block id="65ffa589e19def1b77341b26414218b3" category="paragraph">将架构检查与您组织的标准进行匹配，以便原始建议仍然可用。</block>
+  <block id="06662f11a4d517ed4c43dff59de4377f" category="paragraph">如果*按规则自定义*可用，您可以从该配置创建自定义规则。提示是从配置中预填充的，在您发送之前不会提交。</block>
+  <block id="397312d35d189b1ca8dd9c5e781db1d7" category="list-text">选择要调整的配置。</block>
+  <block id="77cdd33e121f416984cfff47fa017003" category="list-text">如果*按规则自定义*可用，请选择它。</block>
+  <block id="ce41b5656479e047228c34d4c08a6491" category="paragraph">自定义规则会根据您的配置打开一个提示。该提示未提交。编辑该提示以使用不同的资源、阈值或检查。</block>
+  <block id="a0fcf6704fe8fb215938bb9bc5569f71" category="list-text">完成这些步骤以查看提示、验证规则并保存或计划它。在您计划之前，该规则将保持草稿状态。</block>
+  <block id="385442535e80145b437f6d2ceb94114a" category="paragraph"><block ref="385442535e80145b437f6d2ceb94114a" category="inline-link-macro-rx"></block></block>
+  <block id="cdd8029c485f2576c1ad77aef7b775ac" category="paragraph">原始配置保留在架构良好的仪表板中，不会被删除。规则说明解释了该规则基于此配置。自定义规则仅读取您的环境。要应用建议，请更新仪表板中的配置。</block>
+  <block id="be755af1154fd568af3ecda71d9f19cd" category="paragraph">自定义规则允许您使用通俗易懂的语言创建检查。这些规则将在您的所有资源中进行检查。自定义规则可帮助您强制执行默认规则可能无法涵盖的组织标准、风险限制和运营要求。您可以从受支持的良好架构配置启动自定义规则。原始配置保持不变，新规则将作为草稿启动，直到您对其进行计划。当计划的规则完成时，您可以收到通知。 <block ref="f571cd95e32f7c421382198bc0dd0eae" category="inline-link-macro-rx"></block></block>
+  <block id="10c0ca1430e4a23a3776a347bb89c301" category="list-text">从架构完善的配置创建的自定义规则不会更改或忽略该配置。</block>
+  <block id="f0f0722cab25b84bbc45bdfb9ac3e3f9" category="paragraph">规则目录是管理所有自定义规则的一个位置。您可以查看规则详细信息、编辑规则、检查结果、打开计划运行的通知以及控制规则是否按计划运行。</block>
+  <block id="dc0328108097de375d63033fb6ad9299" category="paragraph">规则目录显示您创建的所有规则、其状态、日程安排、最新结果以及通知是否已开启。</block>
+  <block id="5ccce28fe65cf17b314491d667074b11" category="list-text">选择菜单 <block ref="438b712f6e6afc173ce78a756adc207c" category="inline-image-macro-rx" type="image"></block>，然后选择 *精心设计* &gt; *自定义规则*。</block>
+  <block id="a7f39d6a61d28a05a69517eea5d21afa" category="section-title">接收已计划自定义规则的通知</block>
+  <block id="8890f52a94249930a08e1261acbcdcd9" category="paragraph">在计划的自定义规则完成时收到通知，以便无需登录即可查看结果。</block>
+  <block id="e219f1f5b3109521d68cf6df03bd46a7" category="paragraph">默认情况下，通知处于关闭状态，必须为每个规则打开。每次计划运行后，Workload Factory 都会使用已为帐户设置的频道发送一条通知。帐户中的任何用户都可以打开或关闭通知。手动测试不发送通知。</block>
+  <block id="279d9f1187f318e1ad59faa5af465a27" category="paragraph">确认规则可以按计划运行，并且您的帐户可以发送通知。</block>
+  <block id="57ec21795cfab00ff87c73b22767762b" category="list-text">您只能在计划规则时更改此设置。</block>
+  <block id="3c02a9446ece23038345c900f0bc775a" category="inline-link-macro">在 Workload Factory 中配置通知</block>
+  <block id="aba7d6e728a37bdce74d692d5d6df340" category="list-text">已启用 Workload Factory 通知服务。<block ref="9268d07bd0991b2d1d3e66266d6d2bc8" category="inline-link-macro-rx"></block>。</block>
+  <block id="700b5359baa639c4c843f6dd44c28f93" category="list-text">在规则目录中，选择该规则。</block>
+  <block id="32e1b2d68d805112c1234e6706614b38" category="list-text">如果由于规则未计划导致*通知我*不可用，请计划该规则并再次打开。</block>
+  <block id="8a029fee577177f5fbc4ddd6bd0c34dc" category="list-text">如果由于未设置通知而无法使用*通知我*，请为帐户配置通知，然后重新打开规则。</block>
+  <block id="8e908dde0685fe63d1f8f6cf7072015f" category="list-text">打开*通知我*，然后选择每个计划运行或仅失败或部分成功的运行。</block>
+  <block id="7380189d27cdf2604f8f82438bb46fa8" category="paragraph">当您编辑规则时，该规则会显示为*正在编辑*。其他用户仍然可以看到当前计划的规则，并且计划运行会正常继续，直到您保存更改。编辑规则不会打开或关闭其通知。</block>
+  <block id="6997a56fa011d6a492ccb057a62c0e06" category="paragraph">暂停规则以停止评估，而不删除规则。暂停的规则保留在目录中，可以随时重新启动。暂停规则不会打开或关闭其通知。</block>
+  <block id="25e4e83ab80d16b8437ac0964a2bf891" category="paragraph">随时运行快速测试以检查当前合规性，而无需等待下一次计划运行。快速测试不会发送通知。</block>
+  <block id="4806727e3496e0c57e2084f24f41da75" category="paragraph">在 NetApp Workload Factory 中管理 FSx for ONTAP 文件系统的 ONTAP 凭据。Workload Factory 有两种类型的凭据：主凭据和受限凭据。默认情况下，文件系统使用主 ONTAP 凭据。受限凭据仅用于“询问我”、“自定义规则”和“自定义仪表板”等 AI 操作（AIOps）。您可以选择添加受限凭据集，也可以随时更新任一凭据集。</block>
+  <block id="5de3a26d1928fa2d7566c2b1b6c48dec" category="summary">在 NetApp Workload Factory 中更改卷工作负载、管理挂载点、编辑卷标签、更新存储效率以及管理 FSx for ONTAP 卷的不可变文件设置。</block>
+  <block id="7b087eeecae864e2c9d9d93db2a48db0" category="doc">在 NetApp Workload Factory 中管理 FSx for ONTAP 卷设置</block>
+  <block id="4b2b58ee39226862707af9b9e7a481de" category="paragraph">在 NetApp Workload Factory 中自定义 FSx for ONTAP volume 设置以满足您组织的需求。您可以设置 volume 工作负载和标签以对资源进行分类、更新存储效率设置以优化空间和成本节省、管理挂载点（接合路径）以控制 volume 的挂载位置，以及管理不可变文件设置以控制数据保留并防止未经授权的更改。</block>
+  <block id="b66bce0291b5350e67b733af8e8dfeea" category="list-text">选择*高级操作*，然后选择*更改工作负载*。</block>
+  <block id="ec2af5efe7b0693062973380659bfb01" category="section-title">管理挂载点（接合路径）</block>
+  <block id="3b8aace37fda8495ba1d97e86b4933b8" category="paragraph">管理卷在存储 VM 命名空间中的装载位置。Workload Factory 在卸载卷之前检查依赖项。无法卸载其下装有其他卷的卷，并且当该卷具有 SMB 共享时会收到警告。</block>
+  <block id="7e207070dba32bc2d9db91d9a3decdb5" category="list-text">选择要管理挂载点的卷的操作菜单。</block>
+  <block id="21babbf03bfdb4d3555d622a4a317326" category="list-text">选择*高级操作*，然后选择*管理挂载点*。</block>
+  <block id="869ef23c31ab0b150a1fbe65bb87f9af" category="list-text">在 Manage mount points 页面上，挂载、卸载或更改卷的挂载点（连接路径）。</block>
+  <block id="254644a810bbe7a3fb027082524206ee" category="list-text">选择*基本操作*，然后选择*编辑卷标签*。</block>
+  <block id="d7e929397f13e43caeab387a1498a691" category="paragraph">存储效率功能包括重复数据删除、数据压缩和数据压实，以在 FlexVol volume 上实现最佳的空间节省。重复数据删除可消除重复的数据块。数据压缩可压缩数据块以减少所需的物理存储量。数据压实可在更少的空间中存储更多数据，从而提高存储效率。</block>
+  <block id="10ec8702d6349905e781244561a65beb" category="paragraph">为卷启用不可变文件功能后，您可以更新保留策略和期限、自动提交期限和卷追加模式等设置。</block>
+  <block id="bcfbe24418aa1748995a29c2c1e3d3a4" category="list-text">在“管理不可变文件”页面上，更新以下内容：</block>
+  <block id="23528654d11ac6810e0b45a50ee6ccdb" category="list-text">*保留期*：选择*未指定*或*指定期限*。</block>
+  <block id="10800b7f5af598341a73b31f9c89b023" category="list-text">*指定期限*：定义保留策略、最短和最长期限、自动提交功能和卷追加模式功能。提供以下详细信息：</block>
+  <block id="3fff6881c6375df52a3382a1c28d3c27" category="list-text">*自动提交*：启用或禁用该功能，以便在自动提交期间未修改文件时自动将文件提交到 WORM。</block>
+  <block id="b96145a118f5f22d5671016368e91049" category="list-text">*特权删除*：启用或禁用该功能。启用此功能允许 SnapLock 管理员删除未过期的 WORM 卷。此功能仅在企业保留模式下受支持。</block>
+  <block id="984d3b6784a4e9d6d1595f3476df9311" category="list-text">*卷追加模式*：启用或禁用该功能。启用卷追加模式可将新内容添加到 WORM 文件。</block>
+  <block id="1bdf57aea148d81edd2bba7f717f7726" category="summary">将 Google Cloud NetApp Volumes 系统添加到 NetApp Console，以管理其存储池、卷和数据服务。</block>
+  <block id="7d6959b89f1b504bb8feffa93dff49d7" category="doc">在 NetApp Console 中添加 Google Cloud NetApp Volumes 系统</block>
+  <block id="90b218b74f4eb42f58f0cf2011b356c5" category="paragraph">添加 Google Cloud NetApp Volumes 系统，以便您可以从 NetApp Console 管理其存储池和卷。</block>
+  <block id="b8bd5dd6c6cb9c8f4b2f1917925ab04e" category="paragraph">注册要管理的项目，以便 Workload Factory 将其存储池包含在每个区域中。</block>
+  <block id="544654a10596f8a1a75cb081d4b60b46" category="inline-link-macro">了解如何添加凭据</block>
+  <block id="92143231ffb5666fffaac5dee5d91ab7" category="paragraph">在 Workload Factory 中为您的 Google Cloud NetApp Volumes 项目添加凭据。<block ref="02f2c5c794dcb1bc0222a011490fa860" category="inline-link-macro-rx"></block>。</block>
+  <block id="737d29543235a85b94d028ef2fe47af0" category="list-text">从 NetApp Console 菜单中，选择 *存储* &gt; *管理* &gt; 系统，然后选择 *添加系统* &gt; *Google Cloud Platform*。</block>
+  <block id="45cc41325177f091be5fe2c08b4283d6" category="list-text">在 *Google Cloud NetApp Volumes* 下，选择 *Discover*。</block>
+  <block id="d80e79c3d96dec3b7d4daf9305412777" category="list-text">输入系统的名称。</block>
+  <block id="3b96f7be18015d6eb28b81a5e4fe3011" category="list-text">为系统选择凭据。</block>
+  <block id="9ff38a3896cd59c63238d6ebad0fbdf4" category="list-text">（可选）选择一个区域。如果未选择区域，则系统会覆盖所有区域。</block>
+  <block id="283089d8b3fbe7d80fa3658cf708a1b1" category="admonition">该区域不限制发现。Workload Factory 在每个区域中发现凭据的存储池。您选择的区域决定了系统在画布上显示的内容以及合规性和 DRaaS 使用的内容。</block>
+  <block id="6c2553b6253cdbd6f6d77a23211e2497" category="list-text">单击*发现*。</block>
+  <block id="54cb892471079a0559f5197cecb21d04" category="paragraph">NetApp Console 在系统页面上显示该系统。您可以为相同的凭据添加任意数量的系统。</block>
+  <block id="a820d58512782f28ed155fb55f65456f" category="summary">删除 Google Cloud NetApp Volumes 存储池，该存储池在 NetApp Workload Factory 中没有卷。</block>
+  <block id="29161ad1721b01c469fab0acbc5ac9e9" category="doc">在 NetApp Workload Factory 中删除 Google Cloud NetApp Volumes 存储池</block>
+  <block id="be50237e09ecde3d0293f8e6677f9bb0" category="paragraph">删除不再包含卷的存储池，而不使用 Google Cloud 控制台。</block>
+  <block id="9398d57b13ebdc353024e43464ac9694" category="paragraph">请确保您的存储池和用户角色允许删除，以便在需要时可以使用删除选项。</block>
+  <block id="1b9c9bf8c217196cbf0fe2b8745c540d" category="list-text">存储池必须没有卷。</block>
+  <block id="bb1364c0adb1d0f5e8918749a5ecbffa" category="list-text">存储池必须处于“准备就绪”或“错误”状态。</block>
+  <block id="af88331e9964964dbe442b366d1ac6df" category="list-text">您必须具有 Google Cloud NetApp Volumes 管理员角色。</block>
+  <block id="bed2ca610fb69910bb8ef4c1b5a550f4" category="paragraph">仅当您确定没有任何内容依赖于存储池时，才删除该存储池，因为您无法撤消该操作。</block>
+  <block id="ac2979c112aec90afc57be9ad357080d" category="list-text">选择菜单 <block ref="d0893c56792da060977c8f5dd5abb05a" category="inline-image-macro-rx" type="image"></block>，*Workloads* &gt; *Storage* &gt; *Google Cloud NetApp Volumes*。</block>
+  <block id="0be02c4c2c6d230d37294eca91cac32d" category="list-text">在存储池表中，为存储池选择 <block ref="8891ca04a345a35bd7da25d57718d9b7" category="inline-image-macro-rx" type="image"></block>，然后选择 *删除*。</block>
+  <block id="bdc007d762f0dce7de79c538c125f8c0" category="list-text">在确认对话框中，输入文本 *delete* 进行确认，然后选择 *Delete*。</block>
+  <block id="26b8a5f8cbb692e906c8eed4b88cc0bd" category="inline-link-macro">跟踪器</block>
+  <block id="aa4403b6cc8cfa5753950f959d4825e3" category="paragraph">存储池状态更改为“正在删除”。删除完成后，Workload Factory 将从表中删除该存储池。如果删除失败，存储池将保留在表中，并且在 <block ref="16f5b5bf9289e709fc587a71b063a7a8" category="inline-link-macro-rx"></block> 中显示一条错误消息。</block>
+  <block id="56d12594a8f59f797fe17a169b45a221" category="list-text">可选：使用*项目*、*凭据*和*区域*筛选器来确定仪表板的范围。</block>
+  <block id="e601170e9f18e3a7a1c1539a873f8c52" category="summary">通过分配 NetApp Console 角色、添加凭据和添加系统，开始使用 Google Cloud NetApp Volumes。</block>
+  <block id="21872b477ae43407e3cd40c0caefeb02" category="paragraph">通过分配您的 NetApp Console 角色、添加凭据和添加系统，开始使用 Google Cloud NetApp Volumes。</block>
+  <block id="8246a129fc774e2bd3e763ef58d63658" category="paragraph">在 NetApp Console 中，使用凭据添加系统。（可选）选择一个区域。</block>
+  <block id="a9a45188b1b57b3832dc903c15823c34" category="paragraph">如果您通过在 Google Cloud NetApp Volumes 系统上选择 *Enter system* 打开此页面，筛选器已显示该系统的项目、凭据和区域。覆盖所有区域的系统在打开时会选中每个区域。</block>
+  <block id="4545f3dbdf2159a2d30925d5ee8a966f" category="inline-link-macro">删除 Google Cloud NetApp Volumes 存储池</block>
+  <block id="18a7028c6cbce600b01de653195a4e1f" category="list-text"><block ref="18a7028c6cbce600b01de653195a4e1f" category="inline-link-macro-rx"></block></block>
+  <block id="764f20ec2dd6a78505eaec1ab08fa0fb" category="section-title">DP 卷的延迟明细</block>
+  <block id="45d5d8eb50bda01c3e493da6cbdf9431" category="paragraph">基本延迟分析中的组件细分不可用于数据保护（DP）卷。</block>
+  <block id="5fd02484bbe1124b48ec6e3c36e522cb" category="section-title">2026年11月26日</block>
 </blocks>

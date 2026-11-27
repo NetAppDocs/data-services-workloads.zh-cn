@@ -17,9 +17,16 @@ summary: 在 NetApp Workload Factory 中查看您的 Google Cloud NetApp Volumes
 . 登录到 link:https://console.netapp.com["NetApp Console"^]。
 . 选择菜单 image:workloads-menu-icon.png["汉堡菜单图标用于导航到 Workloads，即 Workload Factory 的菜单项"]，*Storage* > *Google Cloud NetApp Volumes*。
 . 使用*项目*、*凭据*和*区域*筛选器来确定显示的存储池范围。
++
+如果您通过在 Google Cloud NetApp Volumes 系统上选择 *Enter system* 打开此页面，筛选器已显示该系统的项目、凭据和区域。覆盖所有区域的系统在打开时会选中每个区域。
+
 . 查看存储池表，其中显示名称、状态、服务级别和容量等详细信息。
 +
 存储池的服务级别为 Standard、Premium、Extreme、Flex File 或 Flex Unified。对于 Flex Unified 存储池，模式显示 Default 或 ONTAP，对于所有其他服务级别，则显示 Default。
 
 . 选择存储池的名称以打开其详细信息，包括吞吐量和描述。
+
+
+.相关信息
+* link:delete-storage-pool.html["删除 Google Cloud NetApp Volumes 存储池"]
 

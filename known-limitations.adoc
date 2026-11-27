@@ -319,3 +319,10 @@ ONTAP 配置和操作系统配置不支持对多个 SQL Server 实例进行批�
 === 需要操作员权限
 
 NetApp Workload Factory for EDA 需要操作员权限才能正常运行。
+
+
+
+[[latency-breakdown-for-dp-volumes]]
+=== DP 卷的延迟明细
+
+基本延迟分析中的组件细分不可用于数据保护（DP）卷。

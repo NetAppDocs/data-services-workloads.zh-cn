@@ -37,7 +37,7 @@ summary: 在 NetApp Workload Factory 中管理 FSx for ONTAP 文件系统设置�
 [[manage-ontap-credentials]]
 == 管理 ONTAP 凭据
 
-在 NetApp Workload Factory 中管理 FSx for ONTAP 文件系统的 ONTAP 凭据。Workload Factory 有两种类型的凭据：主凭据和受限凭据。默认情况下，文件系统使用主 ONTAP 凭据。受限凭据仅用于 AI 操作 （AIOps），例如 Ask Me、Rule builder 和 Custom dashboards。您可以选择添加受限凭据集，也可以随时更新任一凭据集。
+在 NetApp Workload Factory 中管理 FSx for ONTAP 文件系统的 ONTAP 凭据。Workload Factory 有两种类型的凭据：主凭据和受限凭据。默认情况下，文件系统使用主 ONTAP 凭据。受限凭据仅用于“询问我”、“自定义规则”和“自定义仪表板”等 AI 操作（AIOps）。您可以选择添加受限凭据集，也可以随时更新任一凭据集。
 
 您可以执行以下任务：
 

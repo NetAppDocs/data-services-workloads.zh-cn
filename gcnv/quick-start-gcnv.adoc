@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: gcnv/quick-start-gcnv.html 
 keywords: set up google cloud netapp volumes, quick start,system 
-summary: 通过分配 NetApp Console 角色、添加凭据和发现系统，开始使用 Google Cloud NetApp Volumes。 
+summary: 通过分配 NetApp Console 角色、添加凭据和添加系统，开始使用 Google Cloud NetApp Volumes。 
 ---
 = Google Cloud NetApp Volumes 快速入门
 :hardbreaks:
@@ -14,7 +14,7 @@ summary: 通过分配 NetApp Console 角色、添加凭据和发现系统，开�
 
 
 [role="lead"]
-通过分配 NetApp Console 角色、添加凭据和发现系统，开始使用 Google Cloud NetApp Volumes。
+通过分配您的 NetApp Console 角色、添加凭据和添加系统，开始使用 Google Cloud NetApp Volumes。
 
 .image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-1.png["一个"] link:../gcnv/add-roles.html["分配角色"]
 [role="quick-margin-para"]
@@ -26,4 +26,4 @@ summary: 通过分配 NetApp Console 角色、添加凭据和发现系统，开�
 
 .image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-3.png["三"] link:../gcnv/create-discover-systems.html["添加系统"]
 [role="quick-margin-para"]
-在 NetApp Console 中，使用凭据、Google Cloud 项目和支持的区域发现系统。
+在 NetApp Console 中，使用凭据添加系统。（可选）选择一个区域。

@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: admin/manage-genai-features.html 
-keywords: gen ai, generative ai, bedrock, ask me, custom dashboards, rules builder, cloudshell ai, ems analyzer, db log analyzer, latency analyzer, byom, bring your own model, administration 
+keywords: gen ai, generative ai, bedrock, ask me, custom dashboards, custom rules, cloudshell ai, ems analyzer, db log analyzer, latency analyzer, byom, bring your own model, administration 
 summary: 控制对 Workload Factory 中基于 Bedrock 的 AI 功能的访问。您可以关闭 AI 功能，或使用 NetApp 管理的或客户管理的 Bedrock。 
 ---
 = 在 NetApp Workload Factory 中管理 AI 功能
@@ -21,7 +21,7 @@ summary: 控制对 Workload Factory 中基于 Bedrock 的 AI 功能的访问。�
 [[about-ai-features]]
 == 关于 AI 功能
 
-Workload Factory 包含多项 AI 支持的功能，可增强您的使用体验，例如 Ask Me、AI 代理、自定义仪表板、Rule builder 以及适用于 EMS、数据库日志和延迟的分析器。
+Workload Factory 包括几项增强体验的 AI 驱动功能，例如 Ask Me、AI 代理、自定义仪表板、自定义规则以及针对 EMS、数据库日志和延迟的分析器。
 
 作为 Workload Factory 管理员，您可以在 AI 设置页面上控制这些功能如何使用 AI。
 
@@ -44,11 +44,11 @@ NetApp 托管的 Bedrock（推荐）:: 使用由 NetApp 托管的 AWS Bedrock �
 客户管理的 Bedrock:: 使用您自己的 AWS Bedrock 配置。
 +
 --
-* 为了获得最佳效果，NetApp 建议您在 Amazon Bedrock 配置中使用 Anthropic Claude Sonnet 4.5 或 4.6
+* 为了获得最佳效果，NetApp 建议在 Amazon Bedrock 配置中使用最新的 Anthropic Claude Sonnet 模型
 
 
 --
-GenAI 功能已关闭:: 关闭所有 AI 功能。用户将无法再使用 Ask Me、AI Agent、分析器、自定义仪表板、规则生成器或其他 AI 驱动的工具。
+GenAI 功能已关闭:: 关闭所有 AI 功能。用户不能再使用 Ask Me、AI Agent、分析器、自定义仪表板、自定义规则或其他人工智能工具。
 
 
 

@@ -33,7 +33,7 @@ NetApp Workload Factory 每天分析受支持的云存储部署中的工作负�
 
 您可以忽略不适用于您环境的配置分析。这样可以避免不必要的警报和不准确的优化结果。
 
-您还可以用简单的语言创建自定义规则，以根据组织的标准和 NetApp 最佳实践验证您的环境。通过试运行测试规则，然后安排它们在您的环境中运行。link:learn-custom-rules.html["详细了解自定义规则"^]。
+您还可以用简单的语言创建自定义规则，以根据组织的标准和 NetApp 最佳实践验证您的环境。您可以从受支持的良好架构配置启动规则，也可以编写自己的提示。通过试运行测试规则，然后安排它们在您的环境中运行。link:learn-custom-rules.html["详细了解自定义规则"^]。
 
 
 
@@ -110,17 +110,9 @@ SSD 存储层容量不应超过 80% 的利用率。超过此阈值可能会影�
 +
 Workload Factory 建议将主机连接到故障转移节点，以保持连接并避免在故障转移期间发生中断。
 
-* *SAP HANA 快照策略*
+* *数据库 Snapshot 策略*
 +
-将 SAP HANA 卷的快照策略设置为“无”，以降低存储成本并提高活动数据库数据的性能。
-
-* *MySQL 快照策略*
-+
-将 MySQL 卷的快照策略设置为“None”，以降低存储成本并提高活动数据库数据的性能。
-
-* *PostgreSQL 快照策略*
-+
-将 PostgreSQL 卷的快照策略设置为“None”，以降低存储成本并提高活动数据库数据的性能。
+将 SAP HANA、MySQL 和 PostgreSQL 卷的快照策略设置为“无”，以降低存储成本并提高活动数据库数据的性能。
 
 
 
@@ -142,10 +134,6 @@ NetApp Autonomous Ransomware Protection with AI (ARP/AI) 有助于保护您的�
 * *ARP/AI 多设备检测差距*
 +
 当卷仅连接了一个块设备时，ARP/AI 提供全面的保护覆盖。如果卷连接了多个块设备，Workload Factory 会将这些块设备移动到新卷，以便每个卷只有一个块设备。
-
-* *Kubernetes iSCSI 后端的双向 CHAP*
-+
-对 Trident iSCSI 后端使用双向 CHAP 身份验证，以确保 iSCSI 启动程序和目标相互进行身份验证。这可以防止未经授权的主机针对存储 VM 建立 iSCSI 会话。
 
 * *在应用程序 storage VM 上禁用 `showmount`*
 +
@@ -196,10 +184,6 @@ NetApp Autonomous Ransomware Protection with AI (ARP/AI) 有助于保护您的�
 +
 在将 FSx for ONTAP 文件系统与 AWS MGN 结合使用之前，请先使用所需的 AWS MGN 连接和 API 身份验证设置对其进行配置。
 
-* *专用 Kubernetes storage VM*
-+
-为 Kubernetes 工作负载使用专用存储 VM。将 Kubernetes 存储分开可以更轻松地管理，简化策略设置，并有助于确保存储设置的一致性。
-
 * *将 igroup OS 与主机匹配*
 +
 将启动器组（igroup）的操作系统与主机的操作系统进行匹配，以防止 I/O 或性能问题。
@@ -215,7 +199,7 @@ NetApp Autonomous Ransomware Protection with AI (ARP/AI) 有助于保护您的�
 
 * *冷数据分层*
 +
-启用冷数据分层以降低 SSD 存储层利用率。将分层策略应用于专注于常规数据存储的每个卷。对于数据库卷，在适当情况下启用冷数据分层。FSx for ONTAP 持续扫描数据以查找冷数据，并将其无中断地移动到容量池层。
+启用冷数据分层以降低 SSD 存储层利用率。将分层策略应用于专注于常规数据存储的每个卷。对于 SAP HANA 主卷以外的数据库卷，在适当情况下启用冷数据分层。FSx for ONTAP 持续扫描数据以查找冷数据，并将其无中断地移动到容量池层。
 
 * *存储效率*
 +
@@ -239,7 +223,11 @@ NetApp Autonomous Ransomware Protection with AI (ARP/AI) 有助于保护您的�
 
 * *非活动 NAS 卷*
 +
-在 NAS 卷未使用 31 天后，归档或删除未使用的 NAS 卷以降低成本。
+在 NAS 卷未使用 31 天后，将数据归档到容量池层或删除未使用的 NAS 卷以降低成本。
+
+* *克隆清理*
++
+删除任何超过 30 天的卷克隆，以优化存储使用并降低成本。
 
 * *克隆清理*
 +
