@@ -1,0 +1,51 @@
+---
+sidebar: sidebar 
+permalink: gcnv/create-volume.html 
+keywords: create volume, volume, file access, block access, host group, export rule, Flex Unified, ONTAP-mode 
+summary: 在 NetApp Workload Factory 中为 Google Cloud NetApp Volumes 在 Flex Unified ONTAP 模式存储池上创建卷。 
+---
+= 在 NetApp Workload Factory 中的 Flex Unified 存储池中创建卷
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+在 Flex Unified ONTAP 模式存储池上配置卷，这样您就不需要 ONTAP CLI 或 REST API。
+
+
+
+[[before-you-begin]]
+== 开始之前
+
+* 创建卷之前，请确保拥有合适的存储池和正确的角色。
+* 您需要处于就绪状态的 Flex Unified ONTAP 模式存储池。
+* 您必须具有 Google Cloud NetApp Volumes 管理员角色。
+
+
+
+
+[[create-a-volume]]
+== 创建卷
+
+根据客户端或主机使用卷的方式选择访问类型，因为它决定了需要配置的设置。
+
+.步骤
+. 登录到 link:https://console.netapp.com["NetApp Console"^]。
+. 选择菜单 image:workloads-menu-icon.png["汉堡菜单图标用于导航到 Workloads，即 Workload Factory 的菜单项"]，*Workloads* > *Volumes explorer* > *Google Cloud NetApp Volumes*。
+. 选择*创建卷*。
+. 在*存储池*中，选择项目、凭据和区域，然后选择存储池。仅 Ready Flex Unified ONTAP 模式存储池可用。
+. 在*卷名*中，输入卷名。创建卷后无法更改名称。（可选）输入说明。
+. 在 *卷大小* 中，输入大小并选择单位。允许的范围取决于存储池是否启用了大卷。
+. 在*访问权限*中，选择访问类型。
++
+** *文件访问*：选择一个协议，输入一个或多个共享名，然后为可以访问该卷的客户端设置导出规则。
+** *块访问*：选择主机的操作系统，然后选择或添加主机组。Workload Factory 会自动创建 LUN。当存储池启用了大容量时，块访问不可用。
+
+
+. 可选：在*标签*中，将标签添加为键值对。
+. 选择 *Create*。
+
+
+.结果
+Workload Factory 会将您返回到卷资源管理器。在过程完成之前，卷状态将显示为“正在创建”。即使您离开该页面，创建过程也会继续。如果创建失败，该卷将从表中删除，并且错误将显示在 link:../admin/monitor-operations.html["跟踪器"] 中。

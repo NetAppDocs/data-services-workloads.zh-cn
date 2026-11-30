@@ -7224,4 +7224,26 @@
   <block id="357be4e47fe6e7132dca092006062510" category="paragraph"><block ref="357be4e47fe6e7132dca092006062510" category="inline-image-macro-rx" type="image"></block></block>
   <block id="848755f433bd66788db4d5c6e554252d" category="paragraph">这是一个系统生成的 ID，映射到您的电子邮件。在 *NSS Management* 页面上，您可以从 <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 菜单中显示您的电子邮件。</block>
   <block id="5c680c883d2069f8039766ada41f7c1f" category="list-text">如果您需要刷新登录凭据令牌，<block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 菜单中还有 *Update Credentials* 选项。</block>
+  <block id="07c9285469e0d412a015459c6b074028" category="paragraph">这些改进支持创建卷。</block>
+  <block id="db06a32f142ac68946cbfe43e40ea5c6" category="section-title">在 Flex Unified 存储池上创建卷</block>
+  <block id="60bd5f76d18d8f119896e7df8d58aaa0" category="paragraph">您可以从 Volumes Explorer 在 Ready Flex Unified ONTAP 存储池中创建卷。这使您无需使用 ONTAP CLI 或 REST API 即可设置存储。</block>
+  <block id="bbed5b5f279448ff3707f24b0ddb68ca" category="paragraph">选择文件访问或块访问。如果为存储池启用了大容量卷，则块访问不可用。</block>
+  <block id="168ef99913caccd5df9ddbfce408f0b5" category="paragraph">即使在您离开页面后，卷创建仍在继续。如果创建失败，该失败将显示在 Tracker 中。</block>
+  <block id="12a1786882105e20526753ae3c176f5b" category="paragraph"><block ref="12a1786882105e20526753ae3c176f5b" category="inline-link-macro-rx"></block></block>
+  <block id="5a3e5e33dfd7dd0d1b9422cc68b3079c" category="summary">在 NetApp Workload Factory 中为 Google Cloud NetApp Volumes 在 Flex Unified ONTAP 模式存储池上创建卷。</block>
+  <block id="cddc574f4c228c9f6e883c0993999179" category="doc">在 NetApp Workload Factory 中的 Flex Unified 存储池中创建卷</block>
+  <block id="2817b29ef3c538256456000a44c92555" category="paragraph">在 Flex Unified ONTAP 模式存储池上配置卷，这样您就不需要 ONTAP CLI 或 REST API。</block>
+  <block id="ddb0f5a02a0557a5d102c0f1b2426264" category="list-text">创建卷之前，请确保拥有合适的存储池和正确的角色。</block>
+  <block id="593752d2dc163b4cf7c07043b9e1a2d1" category="list-text">您需要处于就绪状态的 Flex Unified ONTAP 模式存储池。</block>
+  <block id="daf22780af1ca3ad1d643f16f87c3871" category="paragraph">根据客户端或主机使用卷的方式选择访问类型，因为它决定了需要配置的设置。</block>
+  <block id="bcd1f8b130652b38a1309ae621796f41" category="list-text">选择菜单 <block ref="d0893c56792da060977c8f5dd5abb05a" category="inline-image-macro-rx" type="image"></block>，*Workloads* &gt; *Volumes explorer* &gt; *Google Cloud NetApp Volumes*。</block>
+  <block id="0ba43d014b7892f8372d150b5a73c0aa" category="list-text">在*存储池*中，选择项目、凭据和区域，然后选择存储池。仅 Ready Flex Unified ONTAP 模式存储池可用。</block>
+  <block id="abfa4db2f074461b40cb5c5e2a861be6" category="list-text">在*卷名*中，输入卷名。创建卷后无法更改名称。（可选）输入说明。</block>
+  <block id="dc348625ddd1bc74edaf7755a368171c" category="list-text">在 *卷大小* 中，输入大小并选择单位。允许的范围取决于存储池是否启用了大卷。</block>
+  <block id="0ad8b267ef83aa09db936db53e1cadef" category="list-text">在*访问权限*中，选择访问类型。</block>
+  <block id="ec522b04a60c3002594ac6a68b8bb3ce" category="list-text">*文件访问*：选择一个协议，输入一个或多个共享名，然后为可以访问该卷的客户端设置导出规则。</block>
+  <block id="e924f1400b41d426e8fe593ae43fdd84" category="list-text">*块访问*：选择主机的操作系统，然后选择或添加主机组。Workload Factory 会自动创建 LUN。当存储池启用了大容量时，块访问不可用。</block>
+  <block id="b19a5b3c12a628f122b97f205012f4a5" category="list-text">可选：在*标签*中，将标签添加为键值对。</block>
+  <block id="d27b21b8135c8e8c1ad0c61a1654fd6f" category="paragraph">Workload Factory 会将您返回到卷资源管理器。在过程完成之前，卷状态将显示为“正在创建”。即使您离开该页面，创建过程也会继续。如果创建失败，该卷将从表中删除，并且错误将显示在 <block ref="16f5b5bf9289e709fc587a71b063a7a8" category="inline-link-macro-rx"></block> 中。</block>
+  <block id="c0fdb6f406322afcc6afc64d24f54e27" category="section-title">2026年11月27日</block>
 </blocks>

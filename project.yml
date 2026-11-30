@@ -323,6 +323,8 @@ sidebar:
       url: "/gcnv/view-storage-pools.html"
     - title: 删除 Google Cloud NetApp Volumes 存储池
       url: "/gcnv/delete-storage-pool.html"
+    - title: 在 Flex Unified 存储池上创建卷
+      url: "/gcnv/create-volume.html"
     - title: Google Cloud NetApp Volumes 的配置分析
       url: "/gcnv/configuration-analysis.html"
     - title: 改进存储池配置

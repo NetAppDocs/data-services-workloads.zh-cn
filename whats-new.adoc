@@ -15,6 +15,30 @@ summary: 了解 NetApp Console 中 Workload Factory 的新增功能，如工作�
 
 
 
+[[27-november-2026]]
+== 2026年11月27日
+
+
+
+[[google-cloud-netapp-volumes-enhancements]]
+=== Google Cloud NetApp Volumes 增强功能
+
+这些改进支持创建卷。
+
+
+
+==== 在 Flex Unified 存储池上创建卷
+
+您可以从 Volumes Explorer 在 Ready Flex Unified ONTAP 存储池中创建卷。这使您无需使用 ONTAP CLI 或 REST API 即可设置存储。
+
+选择文件访问或块访问。如果为存储池启用了大容量卷，则块访问不可用。
+
+即使在您离开页面后，卷创建仍在继续。如果创建失败，该失败将显示在 Tracker 中。
+
+link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/create-volume.html["了解如何创建卷"]
+
+
+
 [[26-november-2026]]
 == 2026年11月26日
 
