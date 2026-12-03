@@ -1,6 +1,51 @@
-= Google Cloud NetApp Volumes 增强功能
+= Amazon FSx for NetApp ONTAP 增强功能
 :allow-uri-read: 
 
+
+
+
+[[amazon-fsx-for-netapp-ontap-enhancements]]
+=== Amazon FSx for NetApp ONTAP 增强功能
+
+
+
+==== 精心设计的仪表板增强功能
+
+Workload Factory 现在对架构完善的仪表板进行了以下增强。
+
+
+
+===== 在精心设计的分析中针对 SAP HANA 工作负载的新建议
+
+Workload Factory 现在在针对 FSx for ONTAP 文件系统的架构完善的分析中包含以下 SAP HANA 配置：
+
+* *针对 SAP HANA 的勒索软件防护*：建议在 SAP HANA 数据和日志卷上禁用 NetApp 采用 AI 技术的自主勒索软件防护 (ARP/AI)，并使用 SnapCenter 防篡改快照对其进行保护。
+* *单一可用区部署*：建议将 SAP HANA 数据和日志卷放置在单一可用区文件系统上。
+* *适用于 SAP HANA 的专用存储虚拟机*：建议使用专用于 SAP HANA 的存储虚拟机。
+* *单独的数据和日志卷的存储虚拟机*：建议从单独的存储虚拟机提供 SAP HANA 数据和日志卷。
+* *专用卷*：建议使用单独的 SAP HANA 数据、日志和共享卷。
+* *卷样式*：推荐为 SAP HANA 数据、日志和共享卷使用 FlexVol 卷。
+* *NFS TCP 最大传输大小*：建议在为 SAP HANA 提供服务的存储 VM 上将 NFS TCP 最大传输大小设置为 262144。
+* *子网放置*：建议将运行 SAP HANA 的 EC2 实例部署在与保存 SAP HANA 卷的文件系统相同的子网中。
+* *应用程序一致性快照*：建议使用适用于 SAP HANA 的 SnapCenter 插件或 SAP HANA 数据快照来保护 SAP HANA 数据卷。
+* *冷数据分层*：建议对 SAP HANA 数据、日志和共享卷采用“无”分层策略，以便将活动数据库数据保留在高性能存储上。
+
+
+
+
+===== 针对架构良好的分析中的 Kubernetes 工作负载的新建议
+
+Workload Factory 现在在针对 FSx for ONTAP 文件系统的架构完善的分析中包含以下 Kubernetes 配置：
+
+* *快照到期*：建议删除 Kubernetes 中的 VolumeSnapshot，以便 Kubernetes 和存储保持同步。
+* *非活动 NAS 卷*和*非活动块设备*：建议将数据归档到容量池层或删除 Kubernetes 中的持久卷。
+* *将 Trident 用于 Kubernetes 持久卷*：建议使用 NetApp Trident 配置 Kubernetes 持久卷，以便 Kubernetes 管理整个卷生命周期。
+* *Trident 配置模型*：建议在大规模 Kubernetes 环境中使用 Trident NAS Economy 配置。
+* *卷数*：建议在达到卷限制之前减少文件系统上的卷数，以便 Kubernetes 可以在达到限制后创建新的持久卷。
+* *卷容量余量*：对于支持 Kubernetes 持久卷的卷，建议扩展持久卷声明或使用 Trident _Autogrow Policy_，而不是调整卷的大小。80% 的阈值保持不变。
+
+
+link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/configuration-analysis.html["详细了解适用于您的 FSx for ONTAP 文件系统的最佳实践建议。"]=== Google Cloud NetApp Volumes 增强功能
 
 
 

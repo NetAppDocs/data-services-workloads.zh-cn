@@ -88,7 +88,7 @@ NOTE: 目前，Workload Factory 不为所有配置提供特定于工作负载的
 
 * *应用程序一致性快照*
 +
-对于数据库环境，请使用 NetApp SnapCenter 的应用程序一致性快照，以便在特定时间点为卷数据拍摄准确、可靠的快照。这有助于保持您的应用程序平稳运行并保护您的数据。SnapCenter 使备份更轻松，并帮助您快速、正确地还原数据，减少停机时间并保护您最重要的工作负载。
+对于数据库环境，请结合使用 NetApp SnapCenter 和应用程序一致性快照，以便在特定时间点为卷数据拍摄准确、可靠的快照。这有助于保持您的应用程序平稳运行并保护您的数据。SnapCenter 使备份更轻松，并帮助您快速、正确地还原数据，减少停机时间并保护您最重要的工作负载。使用适用于 SAP HANA 的 SnapCenter 插件或 SAP HANA 数据快照，通过应用程序一致性快照保护 SAP HANA 数据卷。
 
 * *跨区域复制*
 +
@@ -114,6 +114,14 @@ Workload Factory 建议将主机连接到故障转移节点，以保持连接并
 +
 将 SAP HANA、MySQL 和 PostgreSQL 卷的快照策略设置为“无”，以降低存储成本并提高活动数据库数据的性能。
 
+* *单一可用区部署*
++
+将 SAP HANA 数据和日志卷放在单 AZ 文件系统上。可用性区域部署由保存此卷的文件系统设置。
+
+* *卷计数*
++
+在文件系统达到其卷限制之前，减少文件系统上的卷数量，或停止添加更多卷。达到限制后，Kubernetes 无法创建新的持久卷。
+
 
 
 
@@ -126,6 +134,10 @@ Workload Factory 建议将主机连接到故障转移节点，以保持连接并
 * *勒索软件保护（ARP/AI）*
 +
 NetApp Autonomous Ransomware Protection with AI (ARP/AI) 有助于保护您的卷免受勒索软件威胁。Workload Factory 建议为所有卷启用 ARP/AI。
+
+* *SAP HANA 的勒索软件防护*
++
+在 SAP HANA 数据和日志卷上禁用 ARP/AI，并使用 SnapCenter 防篡改快照保护它们。ARP/AI 可以保持开启状态 `/hana/shared`。
 
 * *未经授权的 iSCSI 卷访问*
 +
@@ -154,7 +166,7 @@ NetApp Autonomous Ransomware Protection with AI (ARP/AI) 有助于保护您的�
 
 * *卷容量余量*
 +
-将卷利用率保持在 80% 以下，以防止潜在的应用程序读/写影响。您可以手动增加容量或使用卷自动增长。
+将卷利用率保持在 80% 以下，以防止潜在的应用程序读/写影响。您可以手动增加容量或使用卷自动增长。对于支持 Kubernetes 持久卷的卷，请扩展 PVC 或使用 Trident Autogrow 策略，而不是调整存储上的卷的大小。
 
 * *FlexCache 写入模式*
 +
@@ -184,6 +196,18 @@ NetApp Autonomous Ransomware Protection with AI (ARP/AI) 有助于保护您的�
 +
 在将 FSx for ONTAP 文件系统与 AWS MGN 结合使用之前，请先使用所需的 AWS MGN 连接和 API 身份验证设置对其进行配置。
 
+* *专用 Kubernetes storage VM*
++
+为 Kubernetes 工作负载使用专用存储 VM。将 Kubernetes 存储分开可以更轻松地管理，简化策略设置，并有助于确保存储设置的一致性。
+
+* *将 Trident 用于 Kubernetes 持久卷*
++
+使用 NetApp Trident 配置 Kubernetes 持久卷，以便 Kubernetes 管理整个卷生命周期。
+
+* *SAP HANA 专用存储虚拟机*
++
+使用专用于 SAP HANA 的存储虚拟机，使 HANA I/O 与其他工作负载保持独立。
+
 * *将 igroup OS 与主机匹配*
 +
 将启动器组（igroup）的操作系统与主机的操作系统进行匹配，以防止 I/O 或性能问题。
@@ -199,7 +223,7 @@ NetApp Autonomous Ransomware Protection with AI (ARP/AI) 有助于保护您的�
 
 * *冷数据分层*
 +
-启用冷数据分层以降低 SSD 存储层利用率。将分层策略应用于专注于常规数据存储的每个卷。对于 SAP HANA 主卷以外的数据库卷，在适当情况下启用冷数据分层。FSx for ONTAP 持续扫描数据以查找冷数据，并将其无中断地移动到容量池层。
+启用冷数据分层以降低 SSD 存储层利用率。将分层策略应用于专注于一般数据存储的每个卷。对于 SAP HANA 主卷以外的数据库卷，在适当情况下启用冷数据分层。对 SAP HANA 数据、日志和共享卷使用“无”分层策略，使活动数据库数据保持在高性能存储上。FSx for ONTAP 持续扫描数据以查找冷数据，并将其移动到容量池层，且不会造成中断。
 
 * *存储效率*
 +
@@ -211,11 +235,11 @@ NetApp Autonomous Ransomware Protection with AI (ARP/AI) 有助于保护您的�
 
 * *Snapshot 过期*
 +
-删除不再需要的旧的或手动创建的快照。删除它们可以降低成本并减少混乱，特别是在 SLA 或恢复需求不需要它们的情况下。
+删除不再需要的旧快照或手动创建的快照。删除它们可以降低成本并减少混乱，特别是在您的 SLA 或恢复需求不需要它们的情况下。对于 Kubernetes 卷快照，请在 Kubernetes 中删除 VolumeSnapshot，以便 Kubernetes 和存储保持同步。
 
 * *非活动块设备*
 +
-在块设备未使用七天后，归档块设备数据或删除未使用的块设备以降低成本。
+在块设备未使用七天后，归档块设备数据或删除未使用的块设备以降低成本。对于支持 Kubernetes 持久卷的块设备，请在 Kubernetes 中归档数据或删除持久卷。
 
 * *过度配置的 SSD 容量*
 +
@@ -223,7 +247,11 @@ NetApp Autonomous Ransomware Protection with AI (ARP/AI) 有助于保护您的�
 
 * *非活动 NAS 卷*
 +
-在 NAS 卷未使用 31 天后，将数据归档到容量池层或删除未使用的 NAS 卷以降低成本。
+NAS 卷未使用 31 天后，将数据归档到容量池层或删除未使用的 NAS 卷以降低成本。对于支持 Kubernetes 持久卷的卷，请在 Kubernetes 中归档数据或删除持久卷。
+
+* *Trident 配置模型*
++
+针对大规模 Kubernetes 环境使用 Trident NAS Economy 配置，以提高存储效率并降低卷管理开销。
 
 * *克隆清理*
 +
@@ -253,6 +281,30 @@ NetApp Autonomous Ransomware Protection with AI (ARP/AI) 有助于保护您的�
 * *卷空间管理*
 +
 启用协调的卷空间管理，以降低卷空间耗尽的风险。如果没有此功能，意外的数据或快照增长可能会填满卷，从而导致写入失败并影响应用程序。
+
+* *Kubernetes 持久卷的 QoS 策略*
++
+对 Kubernetes 持久卷使用 QoS 策略，以便一个工作负载不会占用太多存储空间，并且应用程序性能保持一致。
+
+* *NFS TCP 最大传输大小*
++
+在为 SAP HANA 提供服务的存储虚拟机上，将 NFS TCP 最大传输大小设置为 `262144`。
+
+* *用于数据和日志卷的独立存储虚拟机*
++
+从不同的存储虚拟机提供 SAP HANA 数据和日志卷。无需支付额外费用。
+
+* *卷样式*
++
+将 FlexVol 卷用于 SAP HANA 数据、日志和共享。
+
+* *专用卷*
++
+为 SAP HANA 数据、日志和共享创建单独的卷。 `/hana/data` 和  `/hana/log` 各自需要独立的卷。 `/hana/shared` 和  `/usr/sap` 可以共享一个卷。
+
+* *子网布局*
++
+将运行 SAP HANA 的 EC2 实例部署在与存储该卷的文件系统（文件系统的首选子网）相同的子网中。
 
 
 
