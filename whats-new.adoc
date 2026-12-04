@@ -43,7 +43,7 @@ Workload Factory 现在在针对 FSx for ONTAP 文件系统的架构完善的分
 * *卷样式*：推荐为 SAP HANA 数据、日志和共享卷使用 FlexVol 卷。
 * *NFS TCP 最大传输大小*：建议在为 SAP HANA 提供服务的存储 VM 上将 NFS TCP 最大传输大小设置为 262144。
 * *子网放置*：建议将运行 SAP HANA 的 EC2 实例部署在与保存 SAP HANA 卷的文件系统相同的子网中。
-* *应用程序一致性快照*：建议使用适用于 SAP HANA 的 SnapCenter 插件或 SAP HANA 数据快照来保护 SAP HANA 数据卷。
+* *应用程序一致性快照*：建议使用适用于 SAP HANA 的 SnapCenter 插件或 SAP HANA 数据快照保护 SAP HANA 数据卷。
 * *冷数据分层*：建议对 SAP HANA 数据、日志和共享卷采用“无”分层策略，以便将活动数据库数据保留在高性能存储上。
 
 
@@ -61,7 +61,7 @@ Workload Factory 现在在针对 FSx for ONTAP 文件系统的架构完善的分
 * *卷容量余量*：对于支持 Kubernetes 持久卷的卷，建议扩展持久卷声明或使用 Trident _Autogrow Policy_，而不是调整卷的大小。80% 的阈值保持不变。
 
 
-link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/configuration-analysis.html["详细了解适用于您的 FSx for ONTAP 文件系统的最佳实践建议。"]=== Google Cloud NetApp Volumes 增强功能
+link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/configuration-analysis.html["详细了解适用于您的 FSx for ONTAP 文件系统的最佳实践建议。"]
 
 
 
@@ -74,13 +74,96 @@ link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/configura
 
 ==== 在 Flex Unified 存储池上创建卷
 
-您可以从 Volumes Explorer 在 Ready Flex Unified ONTAP 存储池中创建卷。这使您无需使用 ONTAP CLI 或 REST API 即可设置存储。
+您可以从 Volumes Explorer 在 Ready Flex Unified ONTAP 存储池中创建卷，以便在不使用 ONTAP CLI 或 REST API 的情况下设置存储。
 
 选择文件访问或块访问。如果为存储池启用了大容量卷，则块访问不可用。
 
 即使在您离开页面后，卷创建仍在继续。如果创建失败，该失败将显示在 Tracker 中。
 
 link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/create-volume.html["了解如何创建卷"]
+
+
+
+[[oci-netapp-storage-service-enhancements]]
+=== OCI NetApp 存储服务增强功能
+
+OCI NetApp 存储服务提供以下增强功能。
+
+
+
+==== 为 OCI NSS 存储池创建存储虚拟机
+
+现在，您可以从 Workload Factory 中的资源页面为 OCI NSS 存储池创建存储 VM。输入名称、 `vsadmin` 用户的密码和根卷安全样式，并可选择添加标记。如果 Workload Factory 为存储池创建了只读 ONTAP 用户，则还会为新存储 VM 创建只读用户。此任务需要具有 _创建和删除_ 权限策略的凭据。
+
+link:https://docs.netapp.com/us-en/data-services-workloads/oci/create-storage-vm.html["了解如何创建存储虚拟机"]
+
+
+
+==== 管理 OCI NSS 存储池标签
+
+现在，您可以从清单中为 OCI NSS 存储池添加、编辑和删除标记，以帮助您对资源进行分类。此任务需要具有 _Operations and remediation_ 权限策略的凭据。
+
+link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-system-settings.html["了解如何管理存储池标记"]
+
+
+
+==== 调整 OCI NSS 存储池的 SSD 容量
+
+现在，当使用量超过阈值时，您可以手动增加 OCI NSS 存储池的 SSD 存储容量，或者在不再需要该容量时将其减少以节省资金。此任务需要具有 _操作和补救_ 权限策略的凭据。
+
+link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-storage-pool-capacity.html["了解如何调整存储池容量"]
+
+
+
+==== OCI NSS 存储池的自动 inode 管理
+
+您现在可以让 Workload Factory 自动管理其卷的 inode，因此无需手动监控它们。Workload Factory 每 30 分钟扫描一次存储池。自动 inode 管理将根据您设置的警告阈值、阈值增加和增量增加，将每个卷的 inode（文件）数增加到允许的限制。
+
+该功能需要具有 _Operations and remediation_ 权限策略的链接和凭据。
+
+link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-storage-pool-capacity.html["了解如何启用自动 inode 管理"]
+
+
+
+==== 创建、查看和删除 OCI NSS 卷
+
+您现在可以从 Workload Factory 中的卷资源管理器创建、查看和删除 OCI NSS 卷。创建卷时，您可以选择存储 VM、卷样式、大小和文件访问（NFS、SMB/CIFS 或两者）或块访问（iSCSI），并设置存储效率、Snapshot 策略和分层策略。您可以打开卷以查看其详细信息，并复制 mount 命令以将卷挂载到 NFS 客户端或作为 SMB/CIFS 共享。创建和删除卷需要具有 _创建和删除_ 权限策略的凭据。
+
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/create-volume.html["了解如何创建卷"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/view-volume-details.html["了解如何查看卷详细信息"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/access-data.html["了解如何查看 mount 命令"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/delete-volume.html["了解如何删除卷"]
+
+
+
+
+==== 管理 OCI NSS 卷设置和容量
+
+现在，您可以从卷资源管理器管理 OCI NSS 卷的以下设置。这些任务需要具有 _Operations and remediation_ 权限策略的凭据。
+
+* *卷设置*：更改工作负载，管理装载点（连接路径），编辑卷标记，以及打开或关闭存储效率。
+* *卷容量*：增加或减少卷的调配大小，或开启卷自动增长以自动将卷扩展到最大大小。
+* *Snapshot 策略*：为卷分配 Snapshot 策略，或将其删除。
+* *分层策略*：更改在 SSD 存储层和容量池存储层之间移动数据的分层策略。
+* *NFS 导出策略*：控制哪些 NFS 客户端可以访问卷以及它们具有什么访问权限。
+* *SMB/CIFS 共享*：创建、更改和删除 SMB/CIFS 共享，并控制哪些用户和组可以访问它们。
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-volume-settings.html["了解如何管理卷设置"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-volume-capacity.html["了解如何管理卷容量"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-snapshot-policy.html["了解如何分配 Snapshot 策略"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/change-tiering-policy.html["了解如何更改分级策略"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-nfs-export-policy.html["了解如何管理 NFS 导出策略"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-cifs-share.html["了解如何管理 SMB/CIFS 共享"]
+
+
+
+
+==== 克隆 OCI NSS 卷和拆分克隆
+
+现在，您可以克隆 OCI NSS 卷以生成用于测试的读/写副本，而无需授予用户对生产数据的访问权限。如果希望克隆成为独立卷，请将其从父卷中拆分出来。克隆需要具有 _Creation and deletion_ 权限策略的凭据。
+
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/clone-volume.html["了解如何克隆卷"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/split-cloned-volume.html["了解如何拆分克隆的卷"]
+
 
 
 

@@ -1,0 +1,48 @@
+---
+sidebar: sidebar 
+permalink: oci/delete-volume.html 
+keywords: delete volume, volume deletion, oci nss volume, oci nss, oracle cloud infrastructure 
+summary: 在删除其复制关系并拆分其克隆后，从 OCI NetApp 存储服务存储池（位于 NetApp Workload Factory 中）中删除不需要的卷。 
+---
+= 在 NetApp Workload Factory 中删除 OCI NetApp 存储服务卷
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+从 Workload Factory 中的 Oracle Cloud Infrastructure NetApp Storage Service （OCI NSS） 存储池中删除不再需要的卷，以释放空间。此操作不可逆。
+
+.关于此任务
+当您删除卷时，卷的所有本地快照都将被永久删除。
+
+我们建议您在删除此卷之前删除此卷的所有现有复制关系，以避免中断关系。
+
+在保留期结束之前，无法删除包含不可变文件和快照的卷。
+
+在删除所有克隆之前，无法删除包含克隆的父卷。
+
+.开始之前
+在删除卷之前，完成以下任务：
+
+* 凭据：您必须在 Workload Factory 中link:add-credentials-oci.html["使用 _创建和删除_ 权限策略授予凭据"^]。
+* 复制关系：在删除卷之前，请删除此卷的所有现有复制关系，以免残留任何断开的关系。
+* 克隆：如果父卷具有克隆，则无法删除该父卷。请先从父卷中link:split-cloned-volume.html["拆分克隆"]。
+
+
+.步骤
+. 登录到 link:https://console.netapp.com["NetApp Console"^]。
+. 选择菜单 image:workloads-menu-icon.png["汉堡菜单图标用于导航到 Workloads，即 Workload Factory 的菜单项"]，*Workloads* > *Volumes explorer* > *OCI NetApp Storage Service*。
+. 选择要删除的卷的操作菜单。
+. 选择*基本操作*，然后选择*删除卷*。
+. 在“删除卷”对话框中，执行以下操作：
++
+.. 查看与卷删除相关的信息，然后选择*继续*。
+.. 键入“delete”以删除卷。
+.. 选择*删除*以确认。
+
+
+
+
+.结果
+Workload Factory 将删除该卷并将其从卷资源管理器中移除。

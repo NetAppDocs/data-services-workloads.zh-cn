@@ -1,0 +1,101 @@
+---
+sidebar: sidebar 
+permalink: oci/create-volume.html 
+keywords: create volume, oci nss volume, flexvol, flexgroup, nfs, smb, cifs, iscsi, oci nss, oracle cloud infrastructure 
+summary: 发现 OCI NetApp 存储服务存储池后，在 NetApp Workload Factory 中创建卷以对数据进行分组并控制客户端的访问方式。 
+---
+= 在 NetApp Workload Factory 中创建 OCI NetApp 存储服务卷
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+发现 Oracle Cloud Infrastructure NetApp Storage Service （OCI NSS） 存储池后，在 NetApp Workload Factory 中创建卷作为用于分组数据的虚拟资源。
+
+
+
+[[about-this-task]]
+== 关于此任务
+
+OCI NSS 卷以虚拟方式对数据进行分组，确定数据存储方式，并确定对数据的访问类型。存储在卷中的数据主要消耗 SSD 存储。根据卷的分层策略，数据也可能消耗容量池存储。您可以在创建卷时设置卷的大小，稍后可以更改其大小。
+
+可以对卷使用以下协议：
+
+* SMB/CIFS：Windows 操作系统的文件存储协议
+* NFS：Unix 操作系统的文件存储协议
+* iSCSI：块存储协议
+
+
+
+
+[[before-you-begin]]
+== 开始之前
+
+在创建卷之前，请查看以下先决条件：
+
+* Workload Factory 控制台中必须具有 OCI NSS 存储池。link:create-discover-systems.html["了解如何发现 OCI NSS 存储系统"]。
+* 您必须具有存储 VM。link:create-storage-vm.html["了解如何创建存储虚拟机"]。
+* 您必须在 Workload Factory 中link:add-credentials-oci.html["使用 _创建和删除_ 权限策略授予凭据"^]。
+* 对于协议访问，请完成以下操作：
++
+** 要配置对卷的访问权限，您必须关联一个链接。link:create-link.html["了解如何关联现有链接或创建和关联新链接"]。关联链接后，返回此任务。
+** 必须为您选择的协议配置访问权限：SMB/CIFS、NFS 或 iSCSI。
+
+
+
+
+
+
+[[create-a-volume]]
+== 创建卷
+
+您可以从 Workload Factory 控制台创建卷。您还可以使用 Codebox 中的 REST API 来自动创建卷。link:../admin/use-codebox.html#how-to-use-codebox["了解如何使用 Codebox 实现自动化"]。
+
+.步骤
+. 登录到 link:https://console.netapp.com["NetApp Console"^]。
+. 选择菜单 image:workloads-menu-icon.png["汉堡菜单图标用于导航到 Workloads，即 Workload Factory 的菜单项"]，*Workloads* > *Volumes explorer* > *OCI NetApp Storage Service*。
+. 选择*创建卷*。
+. 在“创建卷”页面的“常规详细信息”下，提供以下内容：
++
+** *存储池详细信息*：
++
+*** *租户*：选择要在其中创建卷的租户。
+*** *区域*：选择要在其中创建卷的区域。
+*** *存储池名称*：选择要在其中创建卷的存储池。
+
+
+** *卷详细信息*：
+** *Volume name*：输入此卷的名称。
+** *Storage VM 名称*：选择要托管卷的 Storage VM。
+** *卷样式*：选择 *FlexVol* 或 *FlexGroup* 卷。
++
+*** _FlexVol volume_ 是 ONTAP 中的一种逻辑存储类型，允许您管理数据。默认情况下会选择 FlexVol 卷样式。
+*** _FlexGroup 卷_是一个横向扩展 NAS 容器，可提供高性能以及自动负载分配和可扩展性。它由几个透明共享流量的成员卷（成分卷）组成。
+
+
+** *卷大小*：输入卷大小和单位。
+
+
+. 在“效率和保护”下，提供以下详细信息：
++
+** *Snapshot 策略*：选择 Snapshot 策略以指定快照的频率和保留期限。要显示现有快照策略，您必须 link:create-link.html["关联链接"]。
+
+
+. 在高级配置下，输入以下详细信息。此部分下的字段因您选择的卷样式而异。
++
+** *Junction path*：在 storage VM 的命名空间中输入卷的挂载位置。默认接合路径为 `/<volume-name>`。
+** *聚合名称*：仅适用于 FlexVol 卷。选择聚合来托管新卷。
+** *聚合列表*：仅适用于 FlexGroup 卷。添加或删除聚合。聚合的最小数量为 1。
+** *成分数量*：仅适用于 FlexGroup 卷。输入每个聚合的成分数量。
+
+
+. 选择 *Create*。
+
+
+.相关信息
+* link:view-volume-details.html["查看 OCI NSS 卷详细信息"]
+* link:manage-volume-capacity.html["管理 OCI NSS 卷容量"]
+* link:manage-volume-settings.html["管理 OCI NSS 卷设置"]
+* link:delete-volume.html["删除 OCI NSS 卷"]
+

@@ -1,0 +1,29 @@
+---
+sidebar: sidebar 
+permalink: oci/access-data.html 
+keywords: access data, mount point, mount command, mount volumes, mount clients, nfs, smb, cifs, oci nss, oracle cloud infrastructure 
+summary: 获取 OCI NetApp Storage Service 卷在 NetApp Workload Factory 中的 mount 命令，以便可以在 NFS 和 SMB/CIFS 客户端上装载卷。 
+---
+= 访问您的 OCI NetApp 存储服务卷数据
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+获取 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 卷（位于 NetApp Workload Factory 中）的 mount 命令，以便您可以将该卷挂载到 NFS 客户端上或作为 SMB/CIFS 共享进行挂载。
+
+
+
+[[get-the-mount-command-for-a-volume]]
+== 获取卷的 mount 命令
+
+获取卷的 mount 命令，以将该卷挂载为 SMB/CIFS 共享或挂载到 NFS 客户端。
+
+.步骤
+. 登录到 link:https://console.netapp.com["NetApp Console"^]。
+. 选择菜单 image:workloads-menu-icon.png["汉堡菜单图标用于导航到 Workloads，即 Workload Factory 的菜单项"]，*Workloads* > *Volumes explorer*。
+. 选择该卷的操作菜单，然后选择 *Basic actions*，然后选择 *View mount command*。
+. 在装载命令对话框中，选择*复制*以复制 NFS 装载点或 SMB/CIFS 共享的命令。您将在终端中输入已复制的命令。
+. 选择*Close*。
+

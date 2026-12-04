@@ -1,0 +1,57 @@
+---
+sidebar: sidebar 
+permalink: oci/manage-snapshot-policy.html 
+keywords: assign snapshot policy, change snapshot policy, remove snapshot policy, snapshot policies, snapshot schedule, oci nss volume, oci nss, oracle cloud infrastructure 
+summary: 将快照策略分配给 OCI NetApp 存储服务卷，或在 NetApp Workload Factory 中将其删除，以便系统创建该卷的计划快照。 
+---
+= 管理 OCI NetApp 存储服务卷的快照策略
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+将快照策略分配给 NetApp Workload Factory 中的 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 卷，以创建卷的计划快照。快照策略定义系统如何为卷创建快照。
+
+OCI NSS 存储池中卷的快照策略在 Storage VM 级别进行管理。
+
+
+
+[[assign-a-snapshot-policy-to-a-volume]]
+== 将 Snapshot 策略分配给卷
+
+您可以将 Snapshot 策略分配给单个卷，以便为该卷创建计划快照。
+
+.开始之前
+* 您必须在 Workload Factory 中link:add-credentials-oci.html["使用 _operations and remediation_ 权限策略授予凭据"^]。
+* 必须关联链接才能分配快照策略。link:create-link.html["了解如何关联现有链接或创建和关联新链接"^]。关联链接后，请返回此任务。
+
+
+[[assign-snapshot-policy]]
+.步骤
+. 登录到 link:https://console.netapp.com["NetApp Console"^]。
+. 选择菜单 image:workloads-menu-icon.png["汉堡菜单图标用于导航到 Workloads，即 Workload Factory 的菜单项"]，*Workloads* > *Volumes explorer* > *OCI NetApp Storage Service*。
+. 选择要为其分配快照策略的卷的操作菜单。
+. 选择*高级操作*，然后选择*分配快照策略*。
+. 在“分配快照策略”对话框中，选择要分配给卷的快照策略，并查看策略计划。
+. 选择*分配*。
+
+
+.结果
+Snapshot 策略将分配给卷。
+
+
+
+[[remove-a-snapshot-policy-from-a-volume]]
+== 从卷中删除 Snapshot 策略
+
+当不再需要卷的计划快照时，请从卷中删除快照策略。
+
+.步骤
+. 按照步骤进行操作，<<assign-snapshot-policy,将快照策略分配给卷>>直到打开“分配快照策略”对话框。
+. 在“分配 Snapshot 策略”对话框中，选择 *无* 以删除 Snapshot 策略。
+. 选择*分配*。
+
+
+.结果
+Snapshot 策略已从卷中删除。

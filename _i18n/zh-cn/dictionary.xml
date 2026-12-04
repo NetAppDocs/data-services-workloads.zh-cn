@@ -5797,15 +5797,6 @@
   <block id="b0a258495ff7914159ee31c5bc308ce5" category="summary">添加 Oracle Cloud Infrastructure（OCI）凭据，以便 Workload Factory 拥有在 OCI 帐户中部署和管理云资源所需的权限。</block>
   <block id="31a458e3ebcad8e83df396cb94b7e137" category="doc">将 Oracle Cloud Infrastructure 凭据添加到 NetApp Workload Factory</block>
   <block id="e7b94797ac71ef44aef1582145e285b0" category="inline-link-macro">OCI NetApp 存储服务的权限</block>
-  <block id="2ac5e27aa659e4bf9a1caa592caf72df" category="paragraph"><block ref="2ac5e27aa659e4bf9a1caa592caf72df" category="inline-link-macro-rx"></block></block>
-  <block id="fb482696563c35334245d920f1b1c76b" category="paragraph">您可以从“凭据”页面向现有 Workload Factory 帐户添加凭据。这为 Workload Factory 提供了在云环境中管理资源和流程所需的权限。</block>
-  <block id="9dc13218df3cac1aff8552e9b4c051ed" category="paragraph">您需要有凭据才能登录到您的 Oracle Cloud Infrastructure 帐户。</block>
-  <block id="9d9d9dc7d502134500ba6efdf77757ab" category="list-text">在添加 Oracle Cloud Infrastructure NetApp 存储服务凭据页面上，执行以下操作：</block>
-  <block id="154220d11fd66b2592d7fb4c49df9839" category="list-text">在 _权限配置_ 下，为 Oracle Cloud Infrastructure NetApp Storage Service 凭据选择适当的权限。*查看、计划和分析* 权限是默认设置。此权限策略允许您查看 OCI NSS 存储池，了解系统运行状况，获取系统的架构完善的分析，并探索节省方案。</block>
-  <block id="2ec7c2575beed1a67cf642a7c24870cf" category="list-text">请按照使用 Oracle Cloud Console 提供的手动步骤完成 OCI NSS 凭据的权限配置。</block>
-  <block id="0a6de9bf31358fdbcf705a45e96ae224" category="list-text">在_凭据名称_下，输入要用于这些凭据的名称，然后输入租户 OCID。</block>
-  <block id="972a4029114d68490913b274f8c460d5" category="inline-link-macro">NetApp Workload Factory 中的 Oracle 云基础架构 NetApp 存储服务快速入门。</block>
-  <block id="ed071a2a6bb30f3fd333150f6dbfd208" category="paragraph"><block ref="ed071a2a6bb30f3fd333150f6dbfd208" category="inline-link-macro-rx"></block></block>
   <block id="7bbace75db44b717b0ce9f5f916ea177" category="doc">在 NetApp Console 中创建或发现 Oracle Cloud Infrastructure NetApp Storage Service 系统</block>
   <block id="8080238bef7e394ebde429d0b0350f39" category="paragraph">发现 Oracle Cloud Infrastructure NetApp Storage Service （OCI NSS） 系统，并从 NetApp Console 管理卷和其他数据服务。</block>
   <block id="426e924adb2bfc6580aff49868fd2947" category="paragraph">在 Workload Factory 中提供您的 OCI NSS 环境的凭据。</block>
@@ -5910,36 +5901,25 @@
   <block id="060a6c935387a5244206b2aca9540019" category="inline-link-macro">获取适用于 Workload Factory 的 OCI NSS 的帮助</block>
   <block id="c77109f36057da14691d73bb00700a9f" category="paragraph">有关 Workload Factory 或 Workload Factory 应用程序和服务的一般性问题，请参阅 <block ref="982c40246f3e2a64d985c0989e01ce4c" category="inline-link-macro-rx"></block>。</block>
   <block id="00a742d7710bd99f985ff51bd5422d29" category="doc">NetApp Workload Factory 的 OCI NetApp 存储服务权限</block>
-  <block id="ab89fa5d95ec9e98e1b3ddd7508350bb" category="paragraph">查看使用 NetApp Workload Factory 管理 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 资源所需的权限。</block>
   <block id="f131485bbd792d42b78dbe86e4dcb3b9" category="section-title">Workload Factory 如何使用 OCI NetApp 存储服务权限</block>
-  <block id="52faafb6f135df7f5949c2310a2248a4" category="paragraph">当您创建允许 Workload Factory 标识进入您的租户的跨租户策略时，Workload Factory 会作为该 NetApp 标识调用 OCI API，并且 OCI 会根据您授予的权限检查每个请求。</block>
   <block id="2c69f5ac12d6b3540f4b24adcb2d9f64" category="paragraph">您不共享用户密码或 API 密钥。访问权限仅在您的策略生效期间存在。</block>
   <block id="c149d01ce32f7700a9007390460f7136" category="section-title">跨租户信任</block>
-  <block id="9e4c70f5ee944fa757cdabd88ee54368" category="paragraph">NetApp 在 NetApp 拥有的 OCI 租户中运营<block ref="f63a6c03aa486b2bcf7020e121191309" prefix=" " category="inline-code"></block>组。您在租户根区间中建立跨租户策略，授予该组在您的租户中一组范围较窄且明确的权限。每个 OCI API 调用都会在每次请求时根据此合约进行评估；您可以随时对其进行审计和撤销。</block>
   <block id="9f1bb665162d1ac47439a073242e87ca" category="section-title">OCI NetApp 存储服务租户</block>
   <block id="b7c8db3c1f60fd0774858394d52c037b" category="paragraph">OCI NSS 的默认租户是您的 OCI 租户的租户根区间。</block>
-  <block id="01178c486e98991e9df217b213ed7721" category="paragraph">或者，当您需要最小权限时，您可以在每一行中将 in tenancy 替换为 in compartment &lt;name&gt;。</block>
   <block id="61e42791721725c6e13fd64dedf2ad87" category="section-title">OCI NSS 的 IAM 策略</block>
   <block id="213eaa02929f208b73900695b654219e" category="paragraph">只有在添加允许 Workload Factory 服务的跨租户策略后，Workload Factory 才会访问您的 Oracle Cloud Infrastructure (OCI) 租户。</block>
-  <block id="ece4fafc75ea75910b5407986e50c348" category="paragraph">在租户的根区间中创建该策略。该策略列出了 Workload Factory 允许使用的确切权限。每个 API 请求都会根据它进行检查。您可以在 OCI 控制台中查看策略并随时撤销以停止访问。</block>
-  <block id="64f17942cb23b1510ac99c4142cc9fae" category="paragraph">以下权限策略可用。</block>
   <block id="489ede7575f6c80f3e425ffe64965d18" category="list-text">*查看、计划和分析*：查看 OCI NetApp 存储服务资源，了解系统健康状况，获取针对您系统的架构完善的分析，并探索节省方案。</block>
   <block id="30e6fb36b1d97dc198b1ca8cb6e1cbab" category="paragraph">查看所需的策略：</block>
   <block id="c982909176b868920ed1a1175d54dd9d" category="example-title">OCI NetApp 存储服务的权限策略</block>
   <block id="56131bea98479c82718c6993319a2a3c" category="open-title">查看、规划和分析</block>
-  <block id="725c8e070733286a961496456a1e7e7a" category="summary">只需几个步骤，即可在 NetApp Workload Factory 中开始使用 Oracle Cloud Infrastructure NetApp Storage Service。</block>
-  <block id="e7eedef49aec1304d7b6e635357cf103" category="doc">NetApp Workload Factory 中的 Oracle 云基础架构 NetApp 存储服务快速入门</block>
-  <block id="4921b955e2ee790fb36dea7d888abc3d" category="paragraph">通过添加凭据和权限、创建链接（如果需要）以及创建或发现存储系统，开始使用 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS)。</block>
   <block id="51e2ade1c8d95d7f0f67d863179b93df" category="inline-link-macro">向帐户添加凭据</block>
   <block id="290a812b6a2763487fb9805ae3edcc9f" category="inline-link-macro">查看、规划和分析</block>
   <block id="728a221143ba043fd0f57efb7223a156" category="paragraph">选择默认 <block ref="5ac42561767f3951cc6f464c1ccfc0f3" category="inline-link-macro-rx"></block> 权限策略。</block>
   <block id="34fa64212b217b9064088a993c30cfe4" category="paragraph-title"><block ref="54f425ce8d89f4ed6b8a546561af5d60" category="inline-image-macro-rx" type="image"></block> 创建链接</block>
-  <block id="d84904d78ae424f99e87f871ad0cd2e5" category="paragraph">此步骤为可选步骤。要从 NetApp Console 执行某些管理任务，您需要一个 NetApp Workload Factory 链接。_链接_ 利用 OCI 函数创建与您的 OCI NSS 系统的信任关系和连接。</block>
   <block id="9c9615ca6e0af9502cc98059b81bef58" category="inline-link-macro">了解 OCI NSS 管理何时需要控制台代理或链接</block>
   <block id="dd8cbb1778b58968648f91f77dd40363" category="list-text"><block ref="dd8cbb1778b58968648f91f77dd40363" category="inline-link-macro-rx"></block></block>
   <block id="3e4d9afeda63d9c23b77fdd72a5bbbc8" category="paragraph-title"><block ref="05b2444faffd66d76e88602ea7dd353f" category="inline-image-macro-rx" type="image"></block> 发现或添加 OCI NetApp 存储服务系统</block>
   <block id="004e66ed3b49ff2f32e5be45bdea53ba" category="inline-link-macro">了解如何发现 OCI NSS 存储系统</block>
-  <block id="0803d39cc5426db4ef3948a0fa42d6a0" category="paragraph">您将发现一个存储池，以开始在 Workload Factory 中管理 OCI NSS 资源。在<block ref="7532dfde8c533672ea63a5b546224a97" category="inline-link-macro-rx"></block>中，选择 *Storage*，然后选择 *Management*，然后选择 *Discoverable systems*。<block ref="24fb3b7844124445ee94aa052cbcde31" category="inline-link-macro-rx"></block>。</block>
   <block id="f1c17e494ae8da9060768e6d7c375371" category="paragraph">使用存储清单中的存储池，您可以开始管理 OCI NSS 资源。</block>
   <block id="df3d826b639dd614f0fae940d9ebee78" category="summary">在通过 NetApp 技术支持开立支持案例之前，您需要将 NetApp 支持站点帐户添加到 NetApp Console，然后注册以获取支持。</block>
   <block id="277894237bef57e14299dc8b3b8b5f13" category="doc">注册以获得 NetApp Console 支持</block>
@@ -6239,8 +6219,6 @@
   <block id="ba1aed8913644f1ebd2b60ecd5599879" category="sidebar">改进存储池配置</block>
   <block id="4303f753570e8fba32aea57b86a4b9f9" category="sidebar">了解 OCI NetApp 存储服务</block>
   <block id="bb370c709a02cc6f44a0d37080532202" category="sidebar">添加 OCI 凭据</block>
-  <block id="ccdeac304ef31fcb495610251fd74313" category="sidebar">发现 OCI 存储系统</block>
-  <block id="46ecf5db136059b8b4861ab4f9d3fa2c" category="sidebar">连接到 OCI 存储系统</block>
   <block id="86068ac7e84ebb6bfbc5a670487b48ed" category="sidebar">OCI NetApp 存储服务的权限参考</block>
   <block id="32b4eab38fa52d3797017237d916e169" category="sidebar">构建和运行精心设计的工作负载</block>
   <block id="2e0c4c64c2671f5575eb184e577dcdae" category="sidebar">使用 Tracker 监控操作</block>
@@ -6255,7 +6233,6 @@
   <block id="733ae60890dc5503303e1f5780ac5c9b" category="sidebar">使用 Codebox 生成代码</block>
   <block id="4ab00ae468588a563b956d814954695d" category="sidebar">使用 CloudShell</block>
   <block id="25f033e226552b2f5ae002edb8e5fd2f" category="sidebar">删除凭据</block>
-  <block id="24974380365a2e3e3af1d901b4f56526" category="paragraph"><block ref="8e78b98d3ec3e8310cb1961b36d417e0" category="inline-link-macro-rx"></block>。这包括选择工作负载功能并为所需权限创建 IAM 策略。</block>
   <block id="309e95695e9929bae28088a2259c1445" category="paragraph">您可以使用 NetApp Console 配置 Workload Factory 通知。</block>
   <block id="4ecef83a6c0c3ac1ae349c42700f3f4d" category="paragraph">以下是可用的通知选项： * *通知*：配置 Workload Factory 以发送显示在 NetApp Console 铃铛图标下的通知。* *电子邮件*：在 NetApp Console 中启用电子邮件通知，以接收发送到与帐户关联的任何电子邮件地址的通知，而无需配置 Amazon SNS。* *Amazon SNS*：配置 Workload Factory 以向 Amazon SNS 主题发送通知。</block>
   <block id="3dba14348891216cbb525a2715282a3a" category="paragraph">将 NetApp Console 配置为向主题发送通知后，请按照 Amazon SNS 文档中的<block ref="88c7b6108316e02c36e39863bedc2019" category="inline-link-rx"></block>订阅该主题，以便您可以接收来自 Workload Factory 的通知。</block>
@@ -6967,7 +6944,6 @@
   <block id="ed39d7e152de2ada740ccd3a78afc0bb" category="list-text">在 OCI NSS 系统架构良好的仪表板中，在“配置”下，选择不适用于您的环境的配置。</block>
   <block id="8b253c1d4259c21c8314fc85adcb31d6" category="section-title">2026年11月1日</block>
   <block id="b6109a32079ec6b1674d08deef3b061a" category="sidebar">OCI NetApp 存储服务的配置分析</block>
-  <block id="ccffb8af48fec4f0b06bcd53e8686fea" category="sidebar">改进 OCI NetApp 存储服务配置</block>
   <block id="a2e83c1dd25f125287b17739cb38fd88" category="paragraph">SSD 存储层容量不应超过 80% 的利用率。超过此阈值可能会影响对容量池存储层的数据读取和写入，并降低文件系统的吞吐量。当容量耗尽时，数据卷将变为只读。尝试写入新数据的服务也会失败。</block>
   <block id="1e1ba6e3e89c5c46a8b08f6bb7ca5b1e" category="paragraph">请发送电子邮件至 ng-CyberVault@netapp.com 以开始使用。</block>
   <block id="377ba154ccba26a0c8629b61ddb6ed8e" category="doc">使用网络保管库保护您的 OCI NetApp 存储服务数据</block>
@@ -6975,7 +6951,6 @@
   <block id="1d36752b389e26db7ea175cfa8c55520" category="paragraph">支持将 OCI NetApp 存储服务作为网络保管库源和目标。</block>
   <block id="aef8b94004154212084538bcd066fcd4" category="sidebar">FSx for ONTAP 权限</block>
   <block id="84dd6c967c118d2d788a5e553796a8d0" category="sidebar">在 Workload Factory 中使用 OCI NetApp 存储服务</block>
-  <block id="ce58205871372f591193549c18437f34" category="sidebar">管理 OCI NetApp 存储服务资源</block>
   <block id="07cf94dbd86831dbe155ce2ae452142d" category="paragraph"><block ref="07cf94dbd86831dbe155ce2ae452142d" category="inline-link-macro-rx"></block></block>
   <block id="9f67b96a0ca41faa533cd001e1dfb1b1" category="paragraph"><block ref="9f67b96a0ca41faa533cd001e1dfb1b1" category="inline-link-macro-rx"></block></block>
   <block id="4581a492524b9d4a93455495044ffad0" category="paragraph"><block ref="4581a492524b9d4a93455495044ffad0" category="inline-link-macro-rx"></block></block>
@@ -7215,7 +7190,6 @@
   <block id="5c680c883d2069f8039766ada41f7c1f" category="list-text">如果您需要刷新登录凭据令牌，<block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 菜单中还有 *Update Credentials* 选项。</block>
   <block id="07c9285469e0d412a015459c6b074028" category="paragraph">这些改进支持创建卷。</block>
   <block id="db06a32f142ac68946cbfe43e40ea5c6" category="section-title">在 Flex Unified 存储池上创建卷</block>
-  <block id="60bd5f76d18d8f119896e7df8d58aaa0" category="paragraph">您可以从 Volumes Explorer 在 Ready Flex Unified ONTAP 存储池中创建卷。这使您无需使用 ONTAP CLI 或 REST API 即可设置存储。</block>
   <block id="bbed5b5f279448ff3707f24b0ddb68ca" category="paragraph">选择文件访问或块访问。如果为存储池启用了大容量卷，则块访问不可用。</block>
   <block id="168ef99913caccd5df9ddbfce408f0b5" category="paragraph">即使在您离开页面后，卷创建仍在继续。如果创建失败，该失败将显示在 Tracker 中。</block>
   <block id="12a1786882105e20526753ae3c176f5b" category="paragraph"><block ref="12a1786882105e20526753ae3c176f5b" category="inline-link-macro-rx"></block></block>
@@ -7246,7 +7220,6 @@
   <block id="30e741198e4627f443dcd17c2f527c4d" category="list-text">*卷样式*：推荐为 SAP HANA 数据、日志和共享卷使用 FlexVol 卷。</block>
   <block id="d875632931b9181d397027c5144052d9" category="list-text">*NFS TCP 最大传输大小*：建议在为 SAP HANA 提供服务的存储 VM 上将 NFS TCP 最大传输大小设置为 262144。</block>
   <block id="49eae458882854ffbf45ad02f095857f" category="list-text">*子网放置*：建议将运行 SAP HANA 的 EC2 实例部署在与保存 SAP HANA 卷的文件系统相同的子网中。</block>
-  <block id="5487556f3fbe61724ff97f80026ed8e5" category="list-text">*应用程序一致性快照*：建议使用适用于 SAP HANA 的 SnapCenter 插件或 SAP HANA 数据快照来保护 SAP HANA 数据卷。</block>
   <block id="00a8ca917beb03526b07434f6c0fb254" category="list-text">*冷数据分层*：建议对 SAP HANA 数据、日志和共享卷采用“无”分层策略，以便将活动数据库数据保留在高性能存储上。</block>
   <block id="ca101be566f8341257f265f448aad86e" category="section-title">针对架构良好的分析中的 Kubernetes 工作负载的新建议</block>
   <block id="658fe045b0eab317fea6ceeedf1139cf" category="paragraph">Workload Factory 现在在针对 FSx for ONTAP 文件系统的架构完善的分析中包含以下 Kubernetes 配置：</block>
@@ -7257,7 +7230,6 @@
   <block id="6e03059b15eab2e3b00b1152cf9c68c3" category="list-text">*卷数*：建议在达到卷限制之前减少文件系统上的卷数，以便 Kubernetes 可以在达到限制后创建新的持久卷。</block>
   <block id="6ce18c9c7aa181cdb8b92986f3958778" category="list-text">*卷容量余量*：对于支持 Kubernetes 持久卷的卷，建议扩展持久卷声明或使用 Trident _Autogrow Policy_，而不是调整卷的大小。80% 的阈值保持不变。</block>
   <block id="694bde8531b34682aa88439be5164604" category="inline-link-macro">详细了解适用于您的 FSx for ONTAP 文件系统的最佳实践建议。</block>
-  <block id="647d1ef885ade2905f5e42571df8543c" category="paragraph"><block ref="e98a8e79880e76af427cb5e2c419d610" category="inline-link-macro-rx"></block>=== Google Cloud NetApp Volumes 增强功能</block>
   <block id="fe76b84307ab401a94c085daf29d2b48" category="paragraph">对于数据库环境，请结合使用 NetApp SnapCenter 和应用程序一致性快照，以便在特定时间点为卷数据拍摄准确、可靠的快照。这有助于保持您的应用程序平稳运行并保护您的数据。SnapCenter 使备份更轻松，并帮助您快速、正确地还原数据，减少停机时间并保护您最重要的工作负载。使用适用于 SAP HANA 的 SnapCenter 插件或 SAP HANA 数据快照，通过应用程序一致性快照保护 SAP HANA 数据卷。</block>
   <block id="71221204af18fb469d7174f96adb6d13" category="list-text">*单一可用区部署*</block>
   <block id="887a8f9cf3ffb3653885eda92ecd40ac" category="paragraph">将 SAP HANA 数据和日志卷放在单 AZ 文件系统上。可用性区域部署由保存此卷的文件系统设置。</block>
@@ -7290,4 +7262,341 @@
   <block id="e189c333962545340642fba6bd3149c2" category="paragraph">为 SAP HANA 数据、日志和共享创建单独的卷。<block ref="07f171ac303b8ba0315395f16787cbcd" prefix=" " category="inline-code"></block> 和 <block ref="e0f3b24325a23b181dd85df97e9bff05" prefix=" " category="inline-code"></block> 各自需要独立的卷。<block ref="b61595b5b7b716bd6b8bd21e4fa4a3bf" prefix=" " category="inline-code"></block> 和 <block ref="ff0c9bc404603e49b1b7a997946668c1" prefix=" " category="inline-code"></block> 可以共享一个卷。</block>
   <block id="5dfa35dc1dc2cbd9769017d0250a31d9" category="list-text">*子网布局*</block>
   <block id="cbb311b75b82ef4c8b96d795258fbed1" category="paragraph">将运行 SAP HANA 的 EC2 实例部署在与存储该卷的文件系统（文件系统的首选子网）相同的子网中。</block>
+  <block id="8b61aefca4adb19728c3941192fc8751" category="list-text">*应用程序一致性快照*：建议使用适用于 SAP HANA 的 SnapCenter 插件或 SAP HANA 数据快照保护 SAP HANA 数据卷。</block>
+  <block id="e98a8e79880e76af427cb5e2c419d610" category="paragraph"><block ref="e98a8e79880e76af427cb5e2c419d610" category="inline-link-macro-rx"></block></block>
+  <block id="c0958d8c2ff7443c8127be9e654b5f79" category="paragraph">您可以从 Volumes Explorer 在 Ready Flex Unified ONTAP 存储池中创建卷，以便在不使用 ONTAP CLI 或 REST API 的情况下设置存储。</block>
+  <block id="2f41aecc905e88918d51891cf66c73ca" category="paragraph">OCI NetApp 存储服务提供以下增强功能。</block>
+  <block id="c6878699c99ea623e1ac0c9f1cccccb1" category="section-title">为 OCI NSS 存储池创建存储虚拟机</block>
+  <block id="b5a2ba70fec927d41da504c1a1b94fa2" category="paragraph">现在，您可以从 Workload Factory 中的资源页面为 OCI NSS 存储池创建存储 VM。输入名称、<block ref="6173aa5206484b5224450952747c7148" prefix=" " category="inline-code"></block> 用户的密码和根卷安全样式，并可选择添加标记。如果 Workload Factory 为存储池创建了只读 ONTAP 用户，则还会为新存储 VM 创建只读用户。此任务需要具有 _创建和删除_ 权限策略的凭据。</block>
+  <block id="a3d1ff8e9999762318268d1b4ba0b429" category="inline-link-macro">了解如何创建存储虚拟机</block>
+  <block id="0f23cadd4af19069d7687918f3e21ad0" category="paragraph"><block ref="0f23cadd4af19069d7687918f3e21ad0" category="inline-link-macro-rx"></block></block>
+  <block id="d1b7b3559a87769b452b33f8081d1d48" category="section-title">管理 OCI NSS 存储池标签</block>
+  <block id="1a0b3a7cd5fe5690d41ef9ddb3e30f0d" category="paragraph">现在，您可以从清单中为 OCI NSS 存储池添加、编辑和删除标记，以帮助您对资源进行分类。此任务需要具有 _Operations and remediation_ 权限策略的凭据。</block>
+  <block id="32ecc51ddff1386f0ac6df8abf13a7a2" category="inline-link-macro">了解如何管理存储池标记</block>
+  <block id="2fd756cf1a07d476bf8ac3382d53f473" category="paragraph"><block ref="2fd756cf1a07d476bf8ac3382d53f473" category="inline-link-macro-rx"></block></block>
+  <block id="285aa347cdfcfef9fbe6a32ea31dc8a0" category="section-title">调整 OCI NSS 存储池的 SSD 容量</block>
+  <block id="3229385b5b16476d500d55bb3f1faa29" category="paragraph">现在，当使用量超过阈值时，您可以手动增加 OCI NSS 存储池的 SSD 存储容量，或者在不再需要该容量时将其减少以节省资金。此任务需要具有 _操作和补救_ 权限策略的凭据。</block>
+  <block id="dcbb4ab71981bd3d5731bf28b78aef20" category="inline-link-macro">了解如何调整存储池容量</block>
+  <block id="8f109fb033a4cee81f43fd01b0632aad" category="paragraph"><block ref="8f109fb033a4cee81f43fd01b0632aad" category="inline-link-macro-rx"></block></block>
+  <block id="6e8ef2300071dcb26790eb7a0a5b34e0" category="section-title">OCI NSS 存储池的自动 inode 管理</block>
+  <block id="e4749fd037f25272125ed70aa49f986f" category="paragraph">您现在可以让 Workload Factory 自动管理其卷的 inode，因此无需手动监控它们。Workload Factory 每 30 分钟扫描一次存储池。自动 inode 管理将根据您设置的警告阈值、阈值增加和增量增加，将每个卷的 inode（文件）数增加到允许的限制。</block>
+  <block id="2237c48bb016f9ba75d5770e91ec6c4e" category="paragraph">该功能需要具有 _Operations and remediation_ 权限策略的链接和凭据。</block>
+  <block id="93c331f8f93d3d1cbb29d68c56226852" category="inline-link-macro">了解如何启用自动 inode 管理</block>
+  <block id="d98bd023d542c45e8f32da54e35be53c" category="paragraph"><block ref="d98bd023d542c45e8f32da54e35be53c" category="inline-link-macro-rx"></block></block>
+  <block id="120337e726f740d154cd27ef461cb86d" category="section-title">创建、查看和删除 OCI NSS 卷</block>
+  <block id="6afe7dde9c88adcd029c2beb46f9c463" category="paragraph">您现在可以从 Workload Factory 中的卷资源管理器创建、查看和删除 OCI NSS 卷。创建卷时，您可以选择存储 VM、卷样式、大小和文件访问（NFS、SMB/CIFS 或两者）或块访问（iSCSI），并设置存储效率、Snapshot 策略和分层策略。您可以打开卷以查看其详细信息，并复制 mount 命令以将卷挂载到 NFS 客户端或作为 SMB/CIFS 共享。创建和删除卷需要具有 _创建和删除_ 权限策略的凭据。</block>
+  <block id="2410d1e640833913d69daa0a0e025ad7" category="list-text"><block ref="2410d1e640833913d69daa0a0e025ad7" category="inline-link-macro-rx"></block></block>
+  <block id="22cf60459a25b93d83f8e9ca57499ffc" category="inline-link-macro">了解如何查看卷详细信息</block>
+  <block id="7908f6576296fcdc3ac165a5fc859d14" category="list-text"><block ref="7908f6576296fcdc3ac165a5fc859d14" category="inline-link-macro-rx"></block></block>
+  <block id="bbec4dae27fca5786f50f21f6c409b7a" category="inline-link-macro">了解如何查看 mount 命令</block>
+  <block id="03b8c27ae1c1f7a3c7760578ce6a60ac" category="list-text"><block ref="03b8c27ae1c1f7a3c7760578ce6a60ac" category="inline-link-macro-rx"></block></block>
+  <block id="6e213fdd4846d93f0ba2020096fd3c24" category="inline-link-macro">了解如何删除卷</block>
+  <block id="23255ff634a179e563e36f3d295a9cf7" category="list-text"><block ref="23255ff634a179e563e36f3d295a9cf7" category="inline-link-macro-rx"></block></block>
+  <block id="62057409a56a93a8da19607fa9b0cf4f" category="section-title">管理 OCI NSS 卷设置和容量</block>
+  <block id="96e2eb3b4b5377a35140d78085fd028a" category="paragraph">现在，您可以从卷资源管理器管理 OCI NSS 卷的以下设置。这些任务需要具有 _Operations and remediation_ 权限策略的凭据。</block>
+  <block id="649bc9c2448b0145f24bea18e07b21c3" category="list-text">*卷设置*：更改工作负载，管理装载点（连接路径），编辑卷标记，以及打开或关闭存储效率。</block>
+  <block id="064046da22d41d026cd61ea7126bff46" category="list-text">*卷容量*：增加或减少卷的调配大小，或开启卷自动增长以自动将卷扩展到最大大小。</block>
+  <block id="15c18e8871672785a51c88ae1cc6fc16" category="list-text">*Snapshot 策略*：为卷分配 Snapshot 策略，或将其删除。</block>
+  <block id="1c6028061af46e1a07d3ded2af94863d" category="list-text">*分层策略*：更改在 SSD 存储层和容量池存储层之间移动数据的分层策略。</block>
+  <block id="a15ef3ce56336128da8fce551d8ecef4" category="list-text">*NFS 导出策略*：控制哪些 NFS 客户端可以访问卷以及它们具有什么访问权限。</block>
+  <block id="d44f340d404def9855371ff243666f02" category="list-text">*SMB/CIFS 共享*：创建、更改和删除 SMB/CIFS 共享，并控制哪些用户和组可以访问它们。</block>
+  <block id="92f02644d31dcb70ce905a4dbd378efc" category="inline-link-macro">了解如何管理卷设置</block>
+  <block id="a8592fef93750877de2e7fc1df2d9d83" category="list-text"><block ref="a8592fef93750877de2e7fc1df2d9d83" category="inline-link-macro-rx"></block></block>
+  <block id="c8dacaf7612ebe66f2013beb0d6735d3" category="inline-link-macro">了解如何管理卷容量</block>
+  <block id="4f768ef5e32d4a5e4788091b98223055" category="list-text"><block ref="4f768ef5e32d4a5e4788091b98223055" category="inline-link-macro-rx"></block></block>
+  <block id="74bd818fbc8d5f935db12a1c36f5e61c" category="inline-link-macro">了解如何分配 Snapshot 策略</block>
+  <block id="0b4bb4844dcdbd406be738a55055896f" category="list-text"><block ref="0b4bb4844dcdbd406be738a55055896f" category="inline-link-macro-rx"></block></block>
+  <block id="44acc1a19460b0e70179f202d9269aa6" category="inline-link-macro">了解如何更改分级策略</block>
+  <block id="09b7565b01b557e6ef486e7ab96736fd" category="list-text"><block ref="09b7565b01b557e6ef486e7ab96736fd" category="inline-link-macro-rx"></block></block>
+  <block id="d501c6ebc0a9765e7745cd8ba0eee847" category="inline-link-macro">了解如何管理 NFS 导出策略</block>
+  <block id="38d5dfe89072da5869a7f561531f8864" category="list-text"><block ref="38d5dfe89072da5869a7f561531f8864" category="inline-link-macro-rx"></block></block>
+  <block id="790c1f71a8933589923f22518d11b7cb" category="inline-link-macro">了解如何管理 SMB/CIFS 共享</block>
+  <block id="cfb4781a3f5af73da7344fbbb40a431e" category="list-text"><block ref="cfb4781a3f5af73da7344fbbb40a431e" category="inline-link-macro-rx"></block></block>
+  <block id="595240e9f1d5741613bd8960c3c06ef8" category="section-title">克隆 OCI NSS 卷和拆分克隆</block>
+  <block id="0537da1ebe0bdd6ef2203a0072f6e2b6" category="paragraph">现在，您可以克隆 OCI NSS 卷以生成用于测试的读/写副本，而无需授予用户对生产数据的访问权限。如果希望克隆成为独立卷，请将其从父卷中拆分出来。克隆需要具有 _Creation and deletion_ 权限策略的凭据。</block>
+  <block id="ceafd7c746c5edef48abb63a391ea415" category="inline-link-macro">了解如何克隆卷</block>
+  <block id="e1b48e47a9741388411ed03cd0041632" category="list-text"><block ref="e1b48e47a9741388411ed03cd0041632" category="inline-link-macro-rx"></block></block>
+  <block id="4deb08b3cffe4ebe61f4cccf5139b7ec" category="inline-link-macro">了解如何拆分克隆的卷</block>
+  <block id="fe68782113f57e26a59d5ca60296ec69" category="list-text"><block ref="fe68782113f57e26a59d5ca60296ec69" category="inline-link-macro-rx"></block></block>
+  <block id="de09c1cb76147b9489ad4fcc5c3c964a" category="summary">获取 OCI NetApp Storage Service 卷在 NetApp Workload Factory 中的 mount 命令，以便可以在 NFS 和 SMB/CIFS 客户端上装载卷。</block>
+  <block id="aaa707fde627f462b7a6d08d09edaea2" category="doc">访问您的 OCI NetApp 存储服务卷数据</block>
+  <block id="77b6fc7b15c832c2a4c2259a3e3bd7f8" category="paragraph">获取 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 卷（位于 NetApp Workload Factory 中）的 mount 命令，以便您可以将该卷挂载到 NFS 客户端上或作为 SMB/CIFS 共享进行挂载。</block>
+  <block id="fcb3a8089b81806388b6a4564a866c34" category="section-title">获取卷的 mount 命令</block>
+  <block id="af3da03db123af865db7405c9c657651" category="paragraph">获取卷的 mount 命令，以将该卷挂载为 SMB/CIFS 共享或挂载到 NFS 客户端。</block>
+  <block id="b1626e3d7aff34a980be4d322cd0c823" category="list-text">在装载命令对话框中，选择*复制*以复制 NFS 装载点或 SMB/CIFS 共享的命令。您将在终端中输入已复制的命令。</block>
+  <block id="51cd519191d7fe0106ba20845d088bcc" category="paragraph">添加 Oracle 云基础架构（OCI）凭据，以便 NetApp Workload Factory 拥有在租户中部署和管理 OCI NetApp 存储服务资源所需的权限。</block>
+  <block id="1b060de08ac18ffb7f70e07726cb7e69" category="paragraph">在 <block ref="38a945c438be68ca941a3b99c3bfafc5" category="inline-link-macro-rx"></block> 中详细了解每个权限策略所需的权限。</block>
+  <block id="9cdef767143181de6a0e7d935b04d958" category="paragraph">您可以从“凭据”页面将 OCI 凭据添加到现有 Workload Factory 帐户。这些凭据为 Workload Factory 提供了管理 Oracle Cloud Infrastructure 环境中的资源和流程所需的权限。</block>
+  <block id="aa07b7a378791d43f5cd3146c5037692" category="paragraph">您手动添加凭据。您可以向 Workload Factory 添加多组 OCI 凭据，例如，一组具有只读权限，另一组具有操作权限。每组凭据都包括在您的 OCI 租户中的权限策略和跨租户策略。</block>
+  <block id="ea0a3c488aeb838d78bf3836c5d0734f" category="paragraph">添加凭据有三个部分：</block>
+  <block id="bf8587453c6a712653d6d1b0a93954ff" category="list-text">步骤 1：选择权限策略并从 Workload Factory 复制 OCI IAM 策略语句。</block>
+  <block id="e9845d46c57d273f236cbef22f34aa14" category="list-text">步骤 2：在 Oracle Cloud Console 中创建跨租户策略。</block>
+  <block id="b0fb1e2f3c387f36b09d6b33e1ce723d" category="list-text">步骤 3：在 Workload Factory 中，输入名称和租户 OCID，然后添加凭据。</block>
+  <block id="8c3b123ebdd2ccc0f68805a64cd95e64" category="paragraph">您需要凭据才能登录到您的 Oracle Cloud Infrastructure 帐户，并具有在租户根目录中创建策略的权限。</block>
+  <block id="b403ab283f4df05608d6f869b5289e09" category="paragraph">添加 OCI 凭据，以便 Workload Factory 可以访问您租户中的 OCI NSS 资源。每组凭据都包含您 OCI 租户中的权限策略和跨租户策略。</block>
+  <block id="85c06e5735df58ffa6169e6eaf3b2557" category="section-title">步骤 1：选择权限策略并复制策略语句</block>
+  <block id="bc39b52328a5417729d46a4f31562567" category="paragraph">选择这些凭据的权限策略，然后复制 Workload Factory 生成的 OCI IAM 策略语句。</block>
+  <block id="7add2c6575785225d27520ac8261bfbe" category="list-text">选择菜单 <block ref="d0893c56792da060977c8f5dd5abb05a" category="inline-image-macro-rx" type="image"></block>，*Workloads* &gt; *Administration* &gt; *Credentials*。</block>
+  <block id="03728d2741f9d2350c9c88a1e86c3af5" category="list-text">在“添加 Oracle Cloud Infrastructure NetApp Storage Service 凭据”页面上，完成 _权限配置_ 下的每个部分。</block>
+  <block id="b54501752a49082d312a8493035d343c" category="list-text">在_权限配置_下，选择凭据的权限策略。*查看、计划和分析*是默认设置。</block>
+  <block id="2003f91bfb502ae1e437a9610fb98e7d" category="list-text">*查看、计划和分析*：查看 OCI NSS 存储池，了解系统健康状况，获取针对您系统的架构完善的分析，并探索节约方案。</block>
+  <block id="445b93ca15a53480dcb1a88907d1bf9c" category="list-text">*操作和修复*：更新卷、存储池和备份，调整 SSD 容量和 inode 等资源的大小，管理标记并修复存储系统配置的问题。</block>
+  <block id="4506d42fd8b0bb9d02c0a2b46412780c" category="paragraph">您可以稍后更改权限策略，因此请选择当前要执行的任务所需的策略。</block>
+  <block id="b4254c2937f424ce5c714fc62cf69fc5" category="list-text">复制 Workload Factory 为选定策略生成的 OCI IAM 策略语句。</block>
+  <block id="8f283542fc4f9b42d4c05011ade10896" category="section-title">步骤 2：创建跨租户策略</block>
+  <block id="5ef2a1c48370ea4a5d33f5407e5b16fb" category="paragraph">在 Oracle 云控制台中，创建跨租户策略，允许 Workload Factory 身份进入您的租户并具有您选择的权限。</block>
+  <block id="d9eed6967090b2dbc7df148e7f735acd" category="list-text">打开另一个浏览器窗口并登录到 Oracle Cloud Console。</block>
+  <block id="b0a4ff3543af6d91f52c09dddf01a35c" category="list-text">从菜单中，选择 *身份与安全* &gt; *策略* &gt; *创建策略*。</block>
+  <block id="bfcdaa71e1acd22402e1d2fef4730b4a" category="list-text">输入策略的名称和描述。</block>
+  <block id="eb993f1296c31458ed85f0920eea32f8" category="list-text">选择*显示手动编辑器*。</block>
+  <block id="4746d0a38f7d706bd0d119df772c523f" category="list-text">粘贴您在步骤 1 中复制的策略语句，然后选择 *创建*。</block>
+  <block id="5dd5dda5f5cd045103fc00ebcc1e28d8" category="inline-link-macro">了解跨租户信任</block>
+  <block id="b1d36b9b8f511c878a15990c8739ec8c" category="paragraph">（可选）为了实现最小权限，请在每行中将<block ref="d594bbd8d6f5c737783a8e2ad4df564c" prefix=" " category="inline-code"></block>替换为<block ref="bdafaa95e53e38f5df7312e48cbf46a9" prefix=" " category="inline-code"></block>。<block ref="19cf9aece85ec2a6a2137bc767eb6587" category="inline-link-macro-rx"></block>。</block>
+  <block id="66f093aaaea4528fee3e11a8709bee3c" category="paragraph">在 Workload Factory 中，输入凭据的名称和您的租户 OCID。</block>
+  <block id="999b5b88850a7940f598408962bf97cd" category="list-text">在 Workload Factory 的“添加凭据”页面的 *凭据名称* 下，输入要用于这些凭据的名称。</block>
+  <block id="614e88b981ec313be84f5e041dee53fe" category="list-text">输入租户 OCID。</block>
+  <block id="e1eb383782f3dd5d89ec0df4a20935d4" category="paragraph">凭据将显示在“凭据”页面上，其中包含其授予的权限策略。</block>
+  <block id="5e76525d21217472a1f4e088849712be" category="paragraph">您可以稍后重命名或删除凭据。</block>
+  <block id="2a939e914d8ec7fb7112ca774d1b906c" category="summary">更改 NetApp Workload Factory 中 OCI NetApp 存储服务卷的分层策略，以便在高性能 SSD 存储层和容量池存储层之间移动数据。</block>
+  <block id="4ec52d2a228297b4a5b42ba633c4a3df" category="doc">在 Workload Factory 中更改 OCI NetApp 存储服务卷分层策略</block>
+  <block id="f799e75359ca8a336f1059bcc86c5644" category="paragraph">在 NetApp Workload Factory 中，您可以更改 Oracle Cloud Infrastructure NetApp Storage Service（OCI NSS）卷的分层策略，以自动将数据从高性能主存储层移动到辅助容量池存储层。</block>
+  <block id="c86bd0fa2ec1aeb4c67dd53f4d345c26" category="paragraph">OCI NSS 有两个层用于存储卷数据：</block>
+  <block id="ba90e9845463a0b9302fe17d5ffd8815" category="list-text">您必须在 Workload Factory 中<block ref="289beb0745f3805149e9d79965bc6927" category="inline-link-macro-rx"></block>。</block>
+  <block id="0e66b58ce70099a05df3eef3947bd33a" category="list-text">*平衡（自动）*：在用户界面中创建卷时的默认分层策略。将频繁访问的数据保留在 SSD 存储层中，并在冷却期结束后将不经常访问的数据和快照分层到容量池存储层。推荐用于一般主要工作负载。</block>
+  <block id="e170c8ba62fe4158b0178d35f9f30670" category="list-text">选择菜单 <block ref="d0893c56792da060977c8f5dd5abb05a" category="inline-image-macro-rx" type="image"></block>，*Workloads* &gt; *Volumes explorer* &gt; *OCI NetApp Storage Service*。</block>
+  <block id="f9dfd6d3f276f90429f70ecfd37c194f" category="list-text">选择要更改其分层策略的卷的操作菜单。</block>
+  <block id="8b518898ab654494806b2656471d1899" category="list-text">在更改分层策略页面上，复制源卷的分层策略，或选择以下分层策略之一：</block>
+  <block id="b889aacf851262893eae70af2226513e" category="summary">在 NetApp Workload Factory 中克隆 OCI NetApp Storage Service 卷，以制作原始卷的读/写副本进行测试。</block>
+  <block id="e76127b35d0d5e8737707e8fc0e3df9d" category="doc">在 NetApp Workload Factory 中克隆 OCI NetApp 存储服务卷</block>
+  <block id="03b1df378ee7ead7c6a5bccf09a67787" category="paragraph">在 NetApp Workload Factory 中克隆 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 卷，以创建用于测试的原始卷的读/写副本。</block>
+  <block id="e2e42508b67b16064c8e27ecc20a05a5" category="paragraph">卷克隆使用 FlexClone 技术。</block>
+  <block id="e8b6ba352fc3c7d592b7261b7cb4e574" category="paragraph">克隆卷会创建一个可写卷，其中包含对来自父卷的快照的引用。克隆创建在几秒钟内完成。克隆的数据不驻留在卷克隆上，而是驻留在父卷上。克隆创建后写入到卷的任何新数据都驻留在克隆上。</block>
+  <block id="df4d2e22431911548ef1445502787071" category="paragraph">要使克隆卷包含父卷中的所有数据以及创建后添加到克隆中的任何新数据，您必须从父卷中<block ref="ffcd2dc25b4c2d14b4a79b6644efc1a6" category="inline-link-macro-rx"></block>。此外，如果父卷具有克隆，则无法删除该父卷。在删除父卷之前，请先拆分克隆。</block>
+  <block id="060ea884b67ce9bf97100338044f049e" category="inline-link-macro">使用 _创建和删除_ 权限策略授予凭据</block>
+  <block id="c2afb58242a2208b149d20f9550e87ba" category="paragraph">您必须在 Workload Factory 中<block ref="048530fa2a87640729d98c389eecde66" category="inline-link-macro-rx"></block>。</block>
+  <block id="8eebc9149994b9e6051df444322602d4" category="paragraph">卷克隆将显示在卷资源管理器中。</block>
+  <block id="6d9ad4dfd44a9001027774d6259b4dbd" category="summary">为 Oracle Cloud Infrastructure NetApp Storage Service 存储池创建存储 VM (SVM)，以便为 NetApp Workload Factory 中的工作负载提供存储和数据服务。</block>
+  <block id="bf13b2c521672de4ae7dbb18eb794a06" category="doc">为 OCI NetApp 存储服务存储池创建存储虚拟机</block>
+  <block id="014e86313031db2cc00541fcb9bd07d3" category="paragraph">为 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 存储池创建存储 VM (SVM)，使您的工作负载可虚拟访问 NetApp Workload Factory 中的存储和数据服务。</block>
+  <block id="81d9771d675ebdeaab662046692be657" category="paragraph">存储虚拟机是隔离的文件服务器，可用于访问 Workload Factory Storage 中每个工作负载的数据。每个存储虚拟机都有自己的管理凭据和端点，用于管理和访问数据。</block>
+  <block id="ece44b8c1518386557df711d789ea373" category="paragraph">客户端和工作站通过存储 VM 端点（IP 地址）装载由存储 VM 托管的卷、CIFS/SMB 共享或 iSCSI LUN 来访问 OCI NSS 中的数据。</block>
+  <block id="44c3010f3b9332a95ba0168d1fd88fb2" category="list-text">必须<block ref="048530fa2a87640729d98c389eecde66" category="inline-link-macro-rx"></block>在 Workload Factory 中才能完成此任务。</block>
+  <block id="6796916110b9b7405b7b1d46bd6f9ac0" category="paragraph">您可以从 Workload Factory 控制台创建存储 VM。您还可以使用 Codebox 中提供的 REST API 来自动创建存储 VM。<block ref="44329893349c078b002a9faaed1054b8" category="inline-link-macro-rx"></block>。</block>
+  <block id="869a6ec50315a0c790cd05b475b1fa2f" category="list-text">选择要为其创建存储 VM 的存储池的操作菜单，然后选择*管理*。</block>
+  <block id="6f44b2ccbbe7f032a6c22dcaf6d1a8fa" category="list-text">在 Storage VMs 下，选择 *Create storage VM*。</block>
+  <block id="614209067716f6f08a27168a0d1ed745" category="list-text">*区间*：选择要在其中创建存储 VM 的区间 ID。</block>
+  <block id="1184cfc0754650be934cbf59b5f86c74" category="list-text">*标签*：（可选）向存储虚拟机添加最多 10 个标签。</block>
+  <block id="758927799d1226878931978b5201bdde" category="inline-link-macro">管理 OCI NetApp 存储服务系统设置</block>
+  <block id="2e16348fb03c62bacc45337c9281bc36" category="list-text"><block ref="2e16348fb03c62bacc45337c9281bc36" category="inline-link-macro-rx"></block></block>
+  <block id="38a945c438be68ca941a3b99c3bfafc5" category="list-text"><block ref="38a945c438be68ca941a3b99c3bfafc5" category="inline-link-macro-rx"></block></block>
+  <block id="a3f03db4e6f345bd9de8f17bf80b4be1" category="summary">发现 OCI NetApp 存储服务存储池后，在 NetApp Workload Factory 中创建卷以对数据进行分组并控制客户端的访问方式。</block>
+  <block id="915d8183ae23811435ef596129f39f47" category="doc">在 NetApp Workload Factory 中创建 OCI NetApp 存储服务卷</block>
+  <block id="c4d76b44ee588d830e6d73296c4777a0" category="paragraph">发现 Oracle Cloud Infrastructure NetApp Storage Service （OCI NSS） 存储池后，在 NetApp Workload Factory 中创建卷作为用于分组数据的虚拟资源。</block>
+  <block id="f33b13b1a65357fd0512dfce254e0332" category="paragraph">OCI NSS 卷以虚拟方式对数据进行分组，确定数据存储方式，并确定对数据的访问类型。存储在卷中的数据主要消耗 SSD 存储。根据卷的分层策略，数据也可能消耗容量池存储。您可以在创建卷时设置卷的大小，稍后可以更改其大小。</block>
+  <block id="ef73cdb46c5b7b96368c2e7e2dbe28d9" category="list-text">Workload Factory 控制台中必须具有 OCI NSS 存储池。<block ref="24fb3b7844124445ee94aa052cbcde31" category="inline-link-macro-rx"></block>。</block>
+  <block id="ac8cf31165901c8d0ac10e195a672560" category="list-text">您必须具有存储 VM。<block ref="5a964b6115e60ca235986a7da9720422" category="inline-link-macro-rx"></block>。</block>
+  <block id="52f45c885acab56803914b3cbf381b44" category="list-text">要配置对卷的访问权限，您必须关联一个链接。<block ref="e9af2ce98076e9a8dd007f2845e4e70f" category="inline-link-macro-rx"></block>。关联链接后，返回此任务。</block>
+  <block id="3e033fe41cd2e71e1e69fae456a2f4b6" category="list-text">必须为您选择的协议配置访问权限：SMB/CIFS、NFS 或 iSCSI。</block>
+  <block id="68f249297861f44282060c3ecadc3f17" category="paragraph">您可以从 Workload Factory 控制台创建卷。您还可以使用 Codebox 中的 REST API 来自动创建卷。<block ref="9fabe4d5b0b8fefd83053a64bf35fe66" category="inline-link-macro-rx"></block>。</block>
+  <block id="64dd60718532de67079010caf6362765" category="list-text">在“创建卷”页面的“常规详细信息”下，提供以下内容：</block>
+  <block id="8bf6ca7d9de725072da67ede262a373d" category="list-text">*存储池详细信息*：</block>
+  <block id="05e6b7f4766595e7b9a6f29e47b0ca61" category="list-text">*租户*：选择要在其中创建卷的租户。</block>
+  <block id="7ecaead340d3951cbf9ceb3c9ddfa519" category="list-text">*区域*：选择要在其中创建卷的区域。</block>
+  <block id="b476f733cb40dfec6bc5599c2d843edc" category="list-text">*存储池名称*：选择要在其中创建卷的存储池。</block>
+  <block id="053bff57e71d1bbf4a209e16c908e61a" category="list-text">*卷详细信息*：</block>
+  <block id="3cbf64febffc002b1d6fab389a8e5800" category="list-text">*Storage VM 名称*：选择要托管卷的 Storage VM。</block>
+  <block id="3ee7e2c4fda466978939543cab722eb7" category="list-text">_FlexVol volume_ 是 ONTAP 中的一种逻辑存储类型，允许您管理数据。默认情况下会选择 FlexVol 卷样式。</block>
+  <block id="e63fff31ce7eab0d38d55cc086e0cc0a" category="list-text">_FlexGroup 卷_是一个横向扩展 NAS 容器，可提供高性能以及自动负载分配和可扩展性。它由几个透明共享流量的成员卷（成分卷）组成。</block>
+  <block id="5049b0d26d6c5ad9069777818ed06a39" category="list-text">*Snapshot 策略*：选择 Snapshot 策略以指定快照的频率和保留期限。要显示现有快照策略，您必须 <block ref="c7c147db9eb1877617032fe940467990" category="inline-link-macro-rx"></block>。</block>
+  <block id="d994115f35dd63ead30c43812e715e49" category="list-text">在高级配置下，输入以下详细信息。此部分下的字段因您选择的卷样式而异。</block>
+  <block id="77e995ea535ad78daca6508ac827effd" category="list-text">*Junction path*：在 storage VM 的命名空间中输入卷的挂载位置。默认接合路径为<block ref="efef91582c9b0099c391a47d56e741d2" prefix=" " category="inline-code"></block>。</block>
+  <block id="49b4b425304046b066c9b84e869cb440" category="list-text">*成分数量*：仅适用于 FlexGroup 卷。输入每个聚合的成分数量。</block>
+  <block id="71184afdb91b9a3bf6c922d2a8e20c56" category="inline-link-macro">查看 OCI NSS 卷详细信息</block>
+  <block id="e65ca8d2ed34c7da9367d270217241b6" category="list-text"><block ref="e65ca8d2ed34c7da9367d270217241b6" category="inline-link-macro-rx"></block></block>
+  <block id="bb5b05d46ead7ec3c8635e8940c54e2e" category="inline-link-macro">管理 OCI NSS 卷容量</block>
+  <block id="7d5cc005f50a7ed233614b6a30c830ef" category="list-text"><block ref="7d5cc005f50a7ed233614b6a30c830ef" category="inline-link-macro-rx"></block></block>
+  <block id="7abb8d336e1a9bd2611b6e5b835777ab" category="inline-link-macro">管理 OCI NSS 卷设置</block>
+  <block id="fd06bdc764d95b9c856ba7e4271ce749" category="list-text"><block ref="fd06bdc764d95b9c856ba7e4271ce749" category="inline-link-macro-rx"></block></block>
+  <block id="9dd96887cba0e3c4129daf59af09d638" category="inline-link-macro">删除 OCI NSS 卷</block>
+  <block id="9abd60856080b616d0eecf66e764b6e5" category="list-text"><block ref="9abd60856080b616d0eecf66e764b6e5" category="inline-link-macro-rx"></block></block>
+  <block id="7e3e0e13d9a81ad02222e369dea832c8" category="summary">在删除其复制关系并拆分其克隆后，从 OCI NetApp 存储服务存储池（位于 NetApp Workload Factory 中）中删除不需要的卷。</block>
+  <block id="efb12f746d0306a35655ed6e7852b251" category="doc">在 NetApp Workload Factory 中删除 OCI NetApp 存储服务卷</block>
+  <block id="df8ab6222e90009b03947945c8780fd0" category="paragraph">从 Workload Factory 中的 Oracle Cloud Infrastructure NetApp Storage Service （OCI NSS） 存储池中删除不再需要的卷，以释放空间。此操作不可逆。</block>
+  <block id="aecfdbc3513eed9e37d7619797c0dc5a" category="paragraph">当您删除卷时，卷的所有本地快照都将被永久删除。</block>
+  <block id="7c01fa92dfc8af27b66b72aa398db76e" category="paragraph">我们建议您在删除此卷之前删除此卷的所有现有复制关系，以避免中断关系。</block>
+  <block id="d0c80555ee1e4fc3e373b5b5cd70200b" category="paragraph">在保留期结束之前，无法删除包含不可变文件和快照的卷。</block>
+  <block id="598ce47fade79ccefe9b88bdd25ae97a" category="paragraph">在删除所有克隆之前，无法删除包含克隆的父卷。</block>
+  <block id="cf8a7a3f854d69176b07df67911f266c" category="paragraph">在删除卷之前，完成以下任务：</block>
+  <block id="2be8f8ad4198de7f949f9c751ea74e57" category="list-text">凭据：您必须在 Workload Factory 中<block ref="048530fa2a87640729d98c389eecde66" category="inline-link-macro-rx"></block>。</block>
+  <block id="f51096f5fc1278f9249e67147080924e" category="list-text">复制关系：在删除卷之前，请删除此卷的所有现有复制关系，以免残留任何断开的关系。</block>
+  <block id="5902c0b59b10e65acc6dfb627dde30fc" category="inline-link-macro">拆分克隆</block>
+  <block id="e283d98e204e819578ce4f2b025d4222" category="list-text">克隆：如果父卷具有克隆，则无法删除该父卷。请先从父卷中<block ref="8c68996d2cdd2a276bd1bb5efd0621bd" category="inline-link-macro-rx"></block>。</block>
+  <block id="d322353b2fa4b25bc3416cd2f9e6f335" category="list-text">选择*基本操作*，然后选择*删除卷*。</block>
+  <block id="2feaab6393c8223cab7182677c781be6" category="list-text">查看与卷删除相关的信息，然后选择*继续*。</block>
+  <block id="8aff4bf38ea34d17aaf6d3f06dcd6d45" category="list-text">键入“delete”以删除卷。</block>
+  <block id="1cc691c1185f9926b87e8c3464505aba" category="paragraph">Workload Factory 将删除该卷并将其从卷资源管理器中移除。</block>
+  <block id="846687e79cdfa39e01f28043eb641d67" category="summary">在 NetApp Workload Factory 中为 OCI NetApp 存储服务卷创建、更改或删除 SMB/CIFS 共享，并控制哪些用户和组可以访问它。</block>
+  <block id="6a82a686c802e1236d9061d415676be7" category="doc">在 NetApp Workload Factory 中管理 OCI NetApp 存储服务卷的 SMB/CIFS 共享</block>
+  <block id="21f62d2c54c1efff9983a5f5f5f735cc" category="paragraph">在 NetApp Workload Factory 中为 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 卷创建、更改或删除 SMB/CIFS 共享。控制哪些用户和组可以访问共享以及他们拥有的权限级别。</block>
+  <block id="59e1624082494a885f361738505b1f3f" category="list-text">要管理 SMB/CIFS 共享，您必须关联一个链接。<block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>。链接关联后，返回此任务。</block>
+  <block id="2493d3df23b2b79edf89ae713bc52d5c" category="admonition">创建 SMB/CIFS 共享需要 CIFS 服务器。</block>
+  <block id="c82ac0bfe649a06e82519fc1221347b2" category="list-text">选择要为其创建 SMB/CIFS 共享的卷的操作菜单。</block>
+  <block id="bd0bb9e1f27dd4b7307048bde2d94870" category="list-text">*权限*：选择完全控制、读取/写入、读取或无访问权限，然后输入用分号（;）分隔的用户或组。用户和组区分大小写。以“domain\username”的格式包含用户的域。</block>
+  <block id="d85976ed2f1144dbbd2797382a0c3f5d" category="list-text">选择要更改其 SMB/CIFS 共享的卷的操作菜单。</block>
+  <block id="95b77c63c8f4a77ea4b34d3539eabfc4" category="paragraph">当用户不再需要时，删除卷的 SMB/CIFS 共享。</block>
+  <block id="b7b8cd67828406120b442f6cf75eb0f0" category="list-text">选择要删除其 SMB/CIFS 共享的卷的操作菜单。</block>
+  <block id="7ac482c51fb54ac73dd26abf9cd12b55" category="summary">在 NetApp Workload Factory 中管理使用 NFSv3 或 NFSv4.1 的 OCI NetApp 存储服务卷的 NFS 导出策略。</block>
+  <block id="db40ab5dc1b6c383012a6254560a1944" category="doc">管理 NetApp Workload Factory 中 OCI NetApp 存储服务卷的 NFS 导出策略</block>
+  <block id="a6e99fb99dca42b91522dbc06d048116" category="paragraph">管理在 NetApp Workload Factory 中使用 NFSv3 或 NFSv4.1 的 Oracle 云基础架构 NetApp 存储服务（OCI NSS）卷的 NFS 导出策略，以控制哪些客户端可以访问该卷及其访问权限。</block>
+  <block id="dbbcd7344c5daaecdd41a83363d9a42d" category="paragraph">管理卷的导出策略涉及添加详细说明客户端规范、访问控制、超级用户访问和 NFS 版本的导出策略规则。您可以添加多个导出策略规则并排定规则的优先级。</block>
+  <block id="acb294f10d5087a552f833a5ffe0ad31" category="list-text">要管理 NFS 导出策略，必须关联链接。<block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>。链接关联后，返回此任务。</block>
+  <block id="1fc3e502edc6924118e9d0f5d20f36ec" category="list-text">前面带有“@”字符的网络组名称</block>
+  <block id="ce552d0c5db014a81fe5afd4943c1556" category="list-text">前面带有句号“.”的域名</block>
+  <block id="538676e8d2e5bb37cb96ff54e3212a69" category="list-text">选择*高级操作*，然后选择*管理 NFS 导出策略*。</block>
+  <block id="59db2e7943b7e0bb339227b3bee9d0f2" category="list-text">在“管理 NFS 导出策略”页面上，提供以下内容：</block>
+  <block id="375652a20d71148119fd23326b50236f" category="list-text">*添加导出策略规则*：提供以下详细信息并对规则进行排名，从 #1 开始作为最高优先级规则：</block>
+  <block id="1b2ac41424d2f64a7b85c4930f8a319b" category="summary">将快照策略分配给 OCI NetApp 存储服务卷，或在 NetApp Workload Factory 中将其删除，以便系统创建该卷的计划快照。</block>
+  <block id="cbdfe8749faf0491b68288a168abf5a1" category="doc">管理 OCI NetApp 存储服务卷的快照策略</block>
+  <block id="623c815166d833f1efd06e10ac374e3b" category="paragraph">将快照策略分配给 NetApp Workload Factory 中的 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 卷，以创建卷的计划快照。快照策略定义系统如何为卷创建快照。</block>
+  <block id="cd6dd23f824fe6aa9f51930662759302" category="paragraph">OCI NSS 存储池中卷的快照策略在 Storage VM 级别进行管理。</block>
+  <block id="2e4095effb9dde4a4c2801ec356eaff1" category="list-text">必须关联链接才能分配快照策略。<block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>。关联链接后，请返回此任务。</block>
+  <block id="6b2d94a168929b0d4f1e4a77ed282bfc" category="list-text">选择要为其分配快照策略的卷的操作菜单。</block>
+  <block id="f2efe5dd9c6402fd98f0c5e405332357" category="list-text">选择*高级操作*，然后选择*分配快照策略*。</block>
+  <block id="4a08cdfe80a05cb4ee7123ca0975e48a" category="list-text">在“分配快照策略”对话框中，选择要分配给卷的快照策略，并查看策略计划。</block>
+  <block id="21cdcd0d506ae0a4417ffbb1325f31fd" category="paragraph">当不再需要卷的计划快照时，请从卷中删除快照策略。</block>
+  <block id="517fb040a13bb6533ffb0ec5779475b0" category="inline-xref">将快照策略分配给卷</block>
+  <block id="de1bd687273d989a9d09aa11496b48f9" category="list-text">按照步骤进行操作，<block ref="00ce37cf86423c18d08e09eefa746396" category="inline-xref-macro-rx"></block>直到打开“分配快照策略”对话框。</block>
+  <block id="b10bbab1590e391289379b3fee8e1117" category="summary">调整 Oracle Cloud Infrastructure NetApp Storage Service 存储池的 SSD 存储容量，并在 NetApp Workload Factory 中启用自动 inode 管理。</block>
+  <block id="6a67677893969c69f33419557533e3df" category="doc">在 NetApp Workload Factory 中管理 OCI NSS 存储池容量和 inode</block>
+  <block id="0efe58a54599e81cd3be17095bc94b76" category="paragraph">在 NetApp Workload Factory 中调整 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 存储池的固态驱动器 (SSD) 存储容量，以满足具有不同活动工作集的工作负载的需求。当使用量超过阈值时增加容量，或者在不需要工作集时减少容量以节省资金。您还可以启用自动索引节点管理，以将每个卷的索引节点数增加到允许的上限。</block>
+  <block id="2a30d5e4df688ab1b2ca79de7f4b2c63" category="section-title">手动调整存储池容量</block>
+  <block id="7fb44bd9d85bd346b8b5033258826b8a" category="paragraph">借助弹性存储池容量，您可以动态调整存储池的容量，以满足工作负载的需要。</block>
+  <block id="d702af2e56b45147a7a420365e701dbc" category="list-text">必须<block ref="289beb0745f3805149e9d79965bc6927" category="inline-link-macro-rx"></block>在 Workload Factory 中才能完成此任务。</block>
+  <block id="3e60d1f59d90064c4da7165a3dd50d6e" category="list-text">选择要调整容量的存储池的操作菜单，然后选择*管理*。</block>
+  <block id="f66d4b5864de40b0a351d8c03b5b846f" category="list-text">在信息和配置下，将鼠标悬停在 *容量分配* 行上，然后选择铅笔图标。</block>
+  <block id="01323664da9bc85363cf1e5de4a0039e" category="list-text">在*调整 SSD 容量*对话框中，输入*已配置容量*的数值。</block>
+  <block id="b028d373c72d0a359440d48380a30b18" category="paragraph">存储池的 SSD 容量将调整为新值。</block>
+  <block id="e894990c017f25cbd13c9cea53a4679e" category="section-title">启用 inode 管理</block>
+  <block id="3e78db2a6f80b9e16d5bc8ba422e680a" category="paragraph">Workload Factory 每 30 分钟扫描一次 OCI NSS 存储池，以验证可用的卷 inode，并检查是否需要添加增量 inode。计数会根据自动 inode 管理阈值而增加。</block>
+  <block id="046848bd3a652556bd1bf342823d8da0" category="list-text">要自动管理卷 inode，您必须关联一个链接。<block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>。关联链接后，返回此任务。</block>
+  <block id="44cb189ea526713d1f253146f68542f4" category="list-text">选择要为其启用自动 inode 管理的存储池的操作菜单，然后选择*管理*。</block>
+  <block id="0d45afbbe3e25a6bb818001f5e863705" category="list-text">在“信息和配置”下，将鼠标悬停在*自动 inode 管理*行上，然后选择铅笔图标。</block>
+  <block id="5cc28083566121fcc008e3e0e244668a" category="list-text">在*自动 inode 管理*对话框中，提供以下内容：</block>
+  <block id="50025d40f971e81f20e7c9564c007942" category="list-text">*阈值增加*：输入每个卷的 inode（文件）数量的最大增加百分比。</block>
+  <block id="637eaabab847c27a5266da52c7e59aa5" category="list-text">*增量增加*：输入要增量增加 inode（文件）数量的百分比。</block>
+  <block id="f3b143a9de0f13fef67e84a07c63991e" category="paragraph">存储池启用了自动 inode 管理。</block>
+  <block id="bfe91df2f9625f40dd5cfee480e82027" category="list-text"><block ref="bfe91df2f9625f40dd5cfee480e82027" category="inline-link-macro-rx"></block></block>
+  <block id="bf7e7c666f3490d14d171c22baf48a8f" category="inline-link-macro">通过链接连接到 OCI NSS 系统</block>
+  <block id="a3ae04c8d5cbd2e8034f9b80e566d7ae" category="list-text"><block ref="a3ae04c8d5cbd2e8034f9b80e566d7ae" category="inline-link-macro-rx"></block></block>
+  <block id="d7d71599e0f0b5edacb405e339b2c1b4" category="summary">在 NetApp Workload Factory 中管理 OCI NetApp 存储服务系统的存储池标记。</block>
+  <block id="4efea3c5ca084c9b0cda15dc08ea8d6e" category="doc">在 NetApp Workload Factory 中管理 OCI NetApp 存储服务系统设置</block>
+  <block id="c985fc16ecaecfbe3faafe26985328b0" category="paragraph">管理 Oracle Cloud Infrastructure NetApp Storage Service（OCI NSS）系统在 NetApp Workload Factory 中的设置，以使用标签使您的资源保持井井有条。</block>
+  <block id="d330ecd0c0413efef0c8dc0e1e6295ed" category="paragraph">标签可以帮助您对资源进行分类。您可以随时在 NetApp Workload Factory 中添加、编辑和删除存储池的标签。</block>
+  <block id="b5a19e1eca928ec2881117addf4e6af3" category="list-text">在 *Inventory* 中，选择要更新的存储池的选项菜单，然后选择 *Manage storage pool tags*。</block>
+  <block id="11f977ed0c3c52f481cf992261eb1b08" category="list-text">在*管理存储池标记*对话框中，根据需要添加、编辑或删除标记。</block>
+  <block id="f19b2be68746ee4e7eff4ca687e9559e" category="inline-link-macro">了解 Workload Factory 中的 AI 代理</block>
+  <block id="1f258c8561227fca4e401027d6141589" category="list-text"><block ref="1f258c8561227fca4e401027d6141589" category="inline-link-macro-rx"></block></block>
+  <block id="530d6dca6aee67b7402b0182042d46ef" category="summary">手动调整 OCI NetApp 存储服务卷大小或在 NetApp Workload Factory 中打开卷自动增长。</block>
+  <block id="e11e212119e3ec9a011f764b0feab863" category="doc">在 NetApp Workload Factory 中管理 OCI NetApp Storage Service 卷容量</block>
+  <block id="72b8b993fd2f58309e12229347549b3f" category="paragraph">随着您的需求变化，在 NetApp Workload Factory 中调整 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 卷容量。手动增加或减少卷大小，或者开启卷自动增长，让 Workload Factory 为您管理容量。</block>
+  <block id="43019896dec21cf294f043869a0c33c3" category="section-title">设置卷自动增长</block>
+  <block id="dc5adf31b8250058286956cc93478132" category="list-text">要启用卷自动增长，您必须关联链接。<block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>。关联链接后，返回此任务。</block>
+  <block id="b257106d0188d8bb262d3853a805ec0e" category="list-text">选择要修改的卷的操作菜单。</block>
+  <block id="976cc2d757a2c71442007a161b30f5b8" category="paragraph">指定最大卷增长大小和单位。最大增长大小不得小于当前卷大小。</block>
+  <block id="796d80c3f84af944fb931572d62289b9" category="paragraph">您可以通过增加或减小卷的预配大小来调整卷容量。</block>
+  <block id="9f3b23b74391028d8baa89f340a7a030" category="list-text">要调整卷容量，您必须关联一个链接。<block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>。关联链接后，返回此任务。</block>
+  <block id="cf9e71a37f86278966c035df0f92fdfc" category="inline-link-macro">管理 OCI NSS 存储池容量和 inode</block>
+  <block id="b76391872b87be078b495b4e844ebd31" category="list-text"><block ref="b76391872b87be078b495b4e844ebd31" category="inline-link-macro-rx"></block></block>
+  <block id="17cc6750b1b7e8e8b266fada5d3cd08c" category="summary">在 NetApp Workload Factory 中编辑卷标记并设置 OCI NetApp 存储服务卷的存储效率。</block>
+  <block id="e38701e5774683afcd370a1b119d8dd1" category="doc">在 NetApp Workload Factory 中管理 OCI NetApp 存储服务卷设置</block>
+  <block id="e054f2c1cae4ac7d5d0fe2add7fe03c4" category="paragraph">自定义 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 在 NetApp Workload Factory 中的卷设置，以满足组织的需求。您可以编辑卷标记以对资源进行分类，并设置存储效率以优化空间和节省成本。</block>
+  <block id="204c6a927fa2852aabef359725cf8b98" category="paragraph">您必须在 Workload Factory 中<block ref="289beb0745f3805149e9d79965bc6927" category="inline-link-macro-rx"></block>才能完成这些任务。</block>
+  <block id="f734743605552a23e23b3472fe4f8c34" category="paragraph">标签可以帮助您对资源进行分类。您可以随时在 NetApp Workload Factory 中为 OCI NSS 卷添加、编辑和删除卷标签。</block>
+  <block id="178551700d779652373d8b092e4bcb28" category="list-text">选择要修改其标记的卷的操作菜单。</block>
+  <block id="9cc99dadc14bc520a81b2a84e58d5f57" category="list-text">选择*基本操作*，然后选择*管理卷标签*。</block>
+  <block id="084556c41eec330b6dabefecd3cc0b4b" category="list-text">在“管理卷标记”页面上，添加、编辑或删除标记。</block>
+  <block id="6415db99e2c59503028b6b5bdd0e1e85" category="section-title">设置卷存储效率</block>
+  <block id="9cc7ccca0ff0a5fa68a113810ffcd2b5" category="paragraph">创建卷后启用或禁用存储效率。</block>
+  <block id="3af33771821ee804e8f7f72f35b5bb17" category="list-text">为要更新其存储效率设置的卷选择“操作”菜单。</block>
+  <block id="1911fcb0706b78423d851ab6409b32f9" category="inline-link-macro">创建 OCI NSS 卷</block>
+  <block id="ab745f1633a3c7912ac1587d4443df48" category="list-text"><block ref="ab745f1633a3c7912ac1587d4443df48" category="inline-link-macro-rx"></block></block>
+  <block id="a4faca3319f85bae1eea41e243b35016" category="inline-link-macro">更改 OCI NSS 卷的分层策略</block>
+  <block id="e066ab5934e481cff805e4f2def49504" category="list-text"><block ref="e066ab5934e481cff805e4f2def49504" category="inline-link-macro-rx"></block></block>
+  <block id="f4b95c7459b1aaf322847ebc326f7e99" category="summary">查看 NetApp Workload Factory 访问 OCI 租户中的资源所需的 Oracle Cloud Infrastructure NetApp Storage Service 权限和跨租户 IAM 策略。</block>
+  <block id="090e213a68e49d514e3072fdd132e6de" category="paragraph">查看 NetApp Workload Factory 在您的租户中管理 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 资源所需的 IAM 策略和权限。使用此信息创建授予 Workload Factory 访问权限的跨租户策略。</block>
+  <block id="1f9a9fba7a14cd11bad50120e99c1a42" category="paragraph">当您创建允许 Workload Factory 身份进入您的租户的跨租户策略时，Workload Factory 会以该 NetApp 身份调用 OCI API。OCI 会根据您授予的权限检查每个请求。</block>
+  <block id="f6d7cd895a5b78b97bdb5df15707f57b" category="paragraph">NetApp 在 NetApp 拥有的 OCI 租户中运营<block ref="f63a6c03aa486b2bcf7020e121191309" prefix=" " category="inline-code"></block>组。您在租户根区间中建立跨租户策略，授予此组在您的租户中一组有限且明确的权限。OCI 根据此策略评估每个 API 调用。您可以随时审核和撤销该策略。</block>
+  <block id="f8cc427d88e70778f535e7416b2d1cc9" category="paragraph">可选地，为了实现最小权限，请在每个策略行中将“in tenancy”替换为“in compartment &lt;name&gt;”。</block>
+  <block id="8d060a8c4d65e4c961e1476b22150678" category="paragraph">在您租户的根区间中创建该策略。该策略列出了 Workload Factory 可以使用的确切权限，OCI 会根据该策略检查每个 API 请求。您可以在 OCI 控制台中查看该策略，并随时将其撤销以停止访问。</block>
+  <block id="e25af0480ccd675b6ee559cd052cb45b" category="paragraph">可使用以下权限策略：</block>
+  <block id="44dfaa2bdc05adb2dba3889b32d498a1" category="list-text">*操作和修正*：执行操作任务，例如调整存储系统容量并修复存储系统配置的问题。</block>
+  <block id="cea44dd95c7e33349a07f5d1e7dd5c85" category="paragraph">查看每个权限、其用途以及包含该权限的权限策略。</block>
+  <block id="2eab54df2de6a7a3bf5cb0032da8d282" category="example-title">OCI NetApp 存储服务的权限表</block>
+  <block id="6a61982dbf896416e7b7857a31af860f" category="cell">查看租户详细信息</block>
+  <block id="6e4e8c67855795063cfe2770b0bccead" category="cell">检查租户</block>
+  <block id="d678e4aa669a01f41e3de2c08babbdb3" category="cell">查看隔间</block>
+  <block id="f5223171ad1bebe205bbe321bf082e21" category="cell">读取隔间</block>
+  <block id="3fd991f28fcc6da1bf130df7e174d985" category="cell">查看计算实例</block>
+  <block id="b13cd8851256386695df49fd231f3e9f" category="cell">读取 instance-family</block>
+  <block id="76ea5303135be1f4b86e337a62222958" category="cell">查看存储资源的指标</block>
+  <block id="b7c87e4ceffc7b6aaa8a1cb21de07489" category="cell">读取指标</block>
+  <block id="c6dc4ea09946f07930549f038558a72f" category="cell">读取日志内容</block>
+  <block id="9b740f32cddd63ed1a0a3a08f1b677cd" category="cell">读取日志内容</block>
+  <block id="a74f9f7b2e140b6baf7cd228f441b9dc" category="cell">使用网络资源</block>
+  <block id="d1e1403a85fd4e3840ce0fb66afbf522" category="cell">使用 virtual-network-family</block>
+  <block id="3a06450d0a86910398685911934c1528" category="cell">查看文件存储资源</block>
+  <block id="c735ade3b8f8671e6ab3e35a51a65a7b" category="cell">读取文件系列</block>
+  <block id="5b1f76f034e59064c929ac9f7ce335aa" category="cell">管理链接功能</block>
+  <block id="7849724ba7592309e4fa55c4e45869bd" category="cell">管理功能系列</block>
+  <block id="3865b6d2774a813d2774351a0f6386e9" category="cell">查看日志组</block>
+  <block id="1598fb6041bd454dd927aefb62061188" category="cell">读取日志组</block>
+  <block id="eedb432e7d8a7880eb942cc52ad3fb2d" category="cell">查看存储池</block>
+  <block id="5c15edbae4d50e7b4a8ba145f006cdfb" category="cell">读取 netapp-storage-pool</block>
+  <block id="bf3886af02234648c23fa9704196434e" category="cell">查看 Storage VM</block>
+  <block id="06e65ae8acaaa16866e27c0c88fcb1d2" category="cell">读取 netapp-svm</block>
+  <block id="73f9fbf8aa420f5beded3b1a5a23414b" category="cell">查看工作请求</block>
+  <block id="92bb572d5d1efbdbc041dda7b98da5a4" category="cell">读取 netapp-work-request</block>
+  <block id="26b3f6e9e378099432f44afa38053350" category="summary">通过添加凭据、创建链接和发现存储系统，在 NetApp Workload Factory 中开始使用 Oracle Cloud Infrastructure NetApp Storage Service。</block>
+  <block id="13176ff3af9d2635c1959124aab044e5" category="doc">OCI NetApp 存储服务在 NetApp Workload Factory 中的快速入门</block>
+  <block id="440bb38ff229adb1424ea08c669c0bc8" category="paragraph">在 NetApp Workload Factory 中通过添加凭据和权限、创建链接（如果需要）以及创建或发现存储系统来开始使用 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS)，以便您可以开始管理 OCI NSS 资源。</block>
+  <block id="aff6fa6ed6f76e81ab57971c2e2ec90b" category="paragraph"><block ref="8e78b98d3ec3e8310cb1961b36d417e0" category="inline-link-macro-rx"></block>。添加凭据包括选择工作负载功能并为所需权限创建 IAM 策略。</block>
+  <block id="2b913de0eb628919bdfdc9a941ae8854" category="paragraph">此步骤为可选步骤。要从 NetApp Console 执行某些管理任务，您需要 NetApp Workload Factory 链接。_链接_ 使用 OCI 函数创建与您的 OCI NSS 系统的信任关系和连接。</block>
+  <block id="6792209dab02bb0f6f32ae59b05d7913" category="paragraph">发现存储池，开始在 Workload Factory 中管理 OCI NSS 资源。在 <block ref="7532dfde8c533672ea63a5b546224a97" category="inline-link-macro-rx"></block> 中，选择 *Storage*，然后选择 *Management*，然后选择 *Discoverable systems*。<block ref="24fb3b7844124445ee94aa052cbcde31" category="inline-link-macro-rx"></block>。</block>
+  <block id="949ad27d95e4004c303e949b77be1710" category="summary">在 NetApp Workload Factory 中，将克隆的 OCI NetApp Storage Service FlexVol volume 从其父 volume 中拆分，使该克隆成为普通读/写 FlexVol volume。</block>
+  <block id="bede7ee78ea1b1feefe5197389a75284" category="doc">拆分 NetApp Workload Factory 中的克隆 OCI NetApp 存储服务卷</block>
+  <block id="c004aa25a194618a82e47b511cc3bf6b" category="paragraph">在 NetApp Workload Factory 中，将克隆的 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) FlexVol volume 从其父 volume 中拆分，使该克隆成为普通的读/写 FlexVol volume。</block>
+  <block id="888f7a1658a81737e337a260770c0275" category="paragraph">拆分期间，可以在克隆和父级上访问数据。拆分流程仅更新元数据，并且只需要最少的 I/O。不会复制任何数据块。</block>
+  <block id="028c40c53509ac08f9f4b412c95c11fe" category="paragraph">以下条件适用于克隆拆分操作：</block>
+  <block id="cd40eb6eb4b7b333b64eda96179b9b6f" category="list-text">无法在拆分操作期间创建 FlexClone 卷的新快照。</block>
+  <block id="ea6a0197e9e592b98be457093a933a72" category="list-text">如果 FlexClone 卷属于数据保护关系，则无法从其父卷拆分该 FlexClone 卷。</block>
+  <block id="c068147ac3e67fabd4de53ecea7fdcf4" category="paragraph">在拆分克隆卷之前，请满足以下要求：</block>
+  <block id="c66533925504a221279c5747c41db8d5" category="list-text">要拆分克隆的卷，您必须关联一个链接。<block ref="3d8b5f4a54daf7fc368470fe5a7ec250" category="inline-link-macro-rx"></block>。关联链接后，返回此任务。</block>
+  <block id="345009f1c1c55222597a70e76e94a605" category="list-text">选择要拆分的已克隆卷的操作菜单。</block>
+  <block id="941159f93a7ad3f349ec2dc3995575ce" category="list-text">在“拆分卷”对话框中，确认拆分。</block>
+  <block id="14db6f1f3b6b0b74ee1ecc27ed648a51" category="paragraph">克隆的卷从其父卷中拆分，并在“卷”资源管理器中显示为普通 FlexVol volume。</block>
+  <block id="c0d6b469185342323390f979d0d2fc26" category="summary">在 NetApp Workload Factory Volumes 资源管理器中查看 OCI NetApp 存储服务存储池中的卷及其详细信息。</block>
+  <block id="06ddfbb70560cc4669dbd368aa89d41a" category="doc">在 NetApp Workload Factory 中查看 OCI NetApp 存储服务卷详细信息</block>
+  <block id="93f03b5dd162bed1243bedfb9f7c246e" category="paragraph">在 NetApp Workload Factory 中查看 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 存储池中的卷及其详细信息，以便您可以检查每个卷的配置方式。</block>
+  <block id="c223b7ac4c24cf0e2b42d4f5c6be6441" category="inline-link-macro">使用 _view, plan, and analyze_ 权限策略授予凭据</block>
+  <block id="34dee9fdfb94298cb03d1187763ac144" category="paragraph">您必须在 Workload Factory 中<block ref="a6d355901b639d229c6df0931246291b" category="inline-link-macro-rx"></block>。</block>
+  <block id="cb387d873a4b1bd17e081c041bf4e99e" category="list-text">查看卷表，其中显示卷名、存储池、存储虚拟机、协议和容量等详细信息。</block>
+  <block id="ea6812e30cc45526436f048ccd5f572c" category="list-text">选择该卷的操作菜单，然后选择*基本操作*，然后选择*查看卷详细信息*。</block>
+  <block id="b8d6ca04166532e7b59a1c6e87c30636" category="paragraph">卷详细信息包括以下部分：</block>
+  <block id="2c7c359dfeeb0109ac63a831c72c76d1" category="list-text">常规详细信息</block>
+  <block id="f0bac093bb884df2891d32385d053788" category="list-text">分布</block>
+  <block id="7746816aa0289a334a323076c8c2dda4" category="list-text">消耗</block>
+  <block id="bf733d8a933c1601697f364223fc7ecb" category="list-text">访问</block>
+  <block id="83f1d9ca1a0c4c2fc51a371c0d773f76" category="list-text">数据保护</block>
+  <block id="3416bbe611d61b114b397ac04a76f64b" category="list-text"><block ref="3416bbe611d61b114b397ac04a76f64b" category="inline-link-macro-rx"></block></block>
+  <block id="59bbca898c560d9c9e7282adcd7eb269" category="sidebar">FSx for ONTAP 快速入门</block>
+  <block id="ec9ebf08a35e7763ec42c9ca8bbe6636" category="sidebar">将 AWS 凭据添加到 Workload Factory 帐户</block>
+  <block id="7f0d95deca8d1d701f79603dcb5fa139" category="sidebar">将 OCI 凭据添加到您的 Workload Factory 帐户</block>
+  <block id="3009a9d05be0294d5b848644b06cd643" category="sidebar">发现 OCI 存储池</block>
+  <block id="9010d67253947576c69ded85d9f80973" category="sidebar">通过链接连接至存储系统</block>
+  <block id="891f5e381c1269a6cf8a1731c16049a3" category="sidebar">在 Workload Factory 中管理 OCI NetApp 存储服务</block>
+  <block id="5bd7a1b91fdbb06862dd360b4536dbf4" category="sidebar">实施存储池最佳实践</block>
+  <block id="98282fc52ae42c2fa4d8addf091470c2" category="sidebar">实施精心设计的存储池配置</block>
+  <block id="feb5b4eb2cc5b071950e00ce0dc0bf5b" category="sidebar">管理存储池</block>
+  <block id="c1b2eeb6111a978d99988c8b40b18274" category="sidebar">管理存储池容量和 inode</block>
+  <block id="bff38dcfa66c3d8d469fcf42b62b9ba1" category="sidebar">管理存储池设置</block>
 </blocks>

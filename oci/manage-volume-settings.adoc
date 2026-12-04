@@ -1,0 +1,64 @@
+---
+sidebar: sidebar 
+permalink: oci/manage-volume-settings.html 
+keywords: volume tags, edit volume tags, storage efficiency, set storage efficiency, oci nss volume, oci nss, oracle cloud infrastructure 
+summary: 在 NetApp Workload Factory 中编辑卷标记并设置 OCI NetApp 存储服务卷的存储效率。 
+---
+= 在 NetApp Workload Factory 中管理 OCI NetApp 存储服务卷设置
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+自定义 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 在 NetApp Workload Factory 中的卷设置，以满足组织的需求。您可以编辑卷标记以对资源进行分类，并设置存储效率以优化空间和节省成本。
+
+您必须在 Workload Factory 中link:add-credentials-oci.html["使用 _operations and remediation_ 权限策略授予凭据"^]才能完成这些任务。
+
+
+
+[[manage-volume-tags]]
+== 管理卷标签
+
+标签可以帮助您对资源进行分类。您可以随时在 NetApp Workload Factory 中为 OCI NSS 卷添加、编辑和删除卷标签。
+
+.步骤
+. 登录到 link:https://console.netapp.com["NetApp Console"^]。
+. 选择菜单 image:workloads-menu-icon.png["汉堡菜单图标用于导航到 Workloads，即 Workload Factory 的菜单项"]，*Workloads* > *Volumes explorer* > *OCI NetApp Storage Service*。
+. 选择要修改其标记的卷的操作菜单。
+. 选择*基本操作*，然后选择*管理卷标签*。
+. 在“管理卷标记”页面上，添加、编辑或删除标记。
+. 选择*应用*。
+
+
+
+
+[[set-volume-storage-efficiency]]
+== 设置卷存储效率
+
+创建卷后启用或禁用存储效率。
+
+存储效率功能包括重复数据删除、数据压缩和数据压实，以在 FlexVol volume 上实现最佳的空间节省。重复数据删除可消除重复的数据块。数据压缩可压缩数据块以减少所需的物理存储量。数据压实可在更少的空间中存储更多数据，从而提高存储效率。
+
+如果在创建卷时选择不启用存储效率，则可以随时启用此设置，以节省潜在的空间和成本。
+
+无论启用还是禁用存储效率，卷都使用精简配置。
+
+.步骤
+. 登录到 link:https://console.netapp.com["NetApp Console"^]。
+. 选择菜单 image:workloads-menu-icon.png["汉堡菜单图标用于导航到 Workloads，即 Workload Factory 的菜单项"]，*Workloads* > *Volumes explorer* > *OCI NetApp Storage Service*。
+. 为要更新其存储效率设置的卷选择“操作”菜单。
+. 选择*高级操作*，然后选择*设置存储效率*。
+. 选择启用或禁用卷存储效率。
+. 选择*应用*以保存更改。
+
+
+
+
+[[related-information]]
+== 相关信息
+
+* link:create-volume.html["创建 OCI NSS 卷"]
+* link:manage-volume-capacity.html["管理 OCI NSS 卷容量"]
+* link:change-tiering-policy.html["更改 OCI NSS 卷的分层策略"]
+

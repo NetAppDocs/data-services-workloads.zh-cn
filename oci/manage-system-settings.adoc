@@ -1,0 +1,38 @@
+---
+sidebar: sidebar 
+permalink: oci/manage-system-settings.html 
+keywords: manage tags, storage pool tags, create tags, edit tags, oci nss, oracle cloud infrastructure 
+summary: 在 NetApp Workload Factory 中管理 OCI NetApp 存储服务系统的存储池标记。 
+---
+= 在 NetApp Workload Factory 中管理 OCI NetApp 存储服务系统设置
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+管理 Oracle Cloud Infrastructure NetApp Storage Service（OCI NSS）系统在 NetApp Workload Factory 中的设置，以使用标签使您的资源保持井井有条。
+
+
+
+[[manage-oci-nss-storage-pool-tags]]
+== 管理 OCI NSS 存储池标签
+
+标签可以帮助您对资源进行分类。您可以随时在 NetApp Workload Factory 中添加、编辑和删除存储池的标签。
+
+.开始之前
+必须link:add-credentials-oci.html["使用 _operations and remediation_ 权限策略授予凭据"^]在 Workload Factory 中才能完成此任务。
+
+.步骤
+. 登录到 link:https://console.netapp.com["NetApp Console"^]。
+. 选择菜单 image:workloads-menu-icon.png["汉堡菜单图标用于导航到 Workloads，即 Workload Factory 的菜单项"]，*Workloads* > *Storage*。
+. 选择 *OCI NetApp 存储服务* > *清单*。
+. 在 *Inventory* 中，选择要更新的存储池的选项菜单，然后选择 *Manage storage pool tags*。
+. 在*管理存储池标记*对话框中，根据需要添加、编辑或删除标记。
+. 选择*应用*。
+
+
+.相关信息
+* link:create-link.html["通过链接连接到 OCI NSS 系统"]
+* link:../admin/learn-agent.html["了解 Workload Factory 中的 AI 代理"]
+

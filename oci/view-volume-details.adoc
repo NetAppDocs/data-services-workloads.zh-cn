@@ -1,0 +1,40 @@
+---
+sidebar: sidebar 
+permalink: oci/view-volume-details.html 
+keywords: view volumes, volume details, volumes explorer, oci nss volume, oci nss, oracle cloud infrastructure 
+summary: 在 NetApp Workload Factory Volumes 资源管理器中查看 OCI NetApp 存储服务存储池中的卷及其详细信息。 
+---
+= 在 NetApp Workload Factory 中查看 OCI NetApp 存储服务卷详细信息
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+在 NetApp Workload Factory 中查看 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 存储池中的卷及其详细信息，以便您可以检查每个卷的配置方式。
+
+.开始之前
+您必须在 Workload Factory 中link:add-credentials-oci.html["使用 _view, plan, and analyze_ 权限策略授予凭据"^]。
+
+.步骤
+. 登录到 link:https://console.netapp.com["NetApp Console"^]。
+. 选择菜单 image:workloads-menu-icon.png["汉堡菜单图标用于导航到 Workloads，即 Workload Factory 的菜单项"]，*Workloads* > *Volumes explorer*。
+. 查看卷表，其中显示卷名、存储池、存储虚拟机、协议和容量等详细信息。
+. 选择该卷的操作菜单，然后选择*基本操作*，然后选择*查看卷详细信息*。
++
+卷详细信息包括以下部分：
+
++
+** 常规详细信息
+** 分布
+** 消耗
+** 访问
+** 数据保护
+
+
+
+
+.相关信息
+* link:manage-volume-capacity.html["管理卷容量"]
+* link:manage-volume-settings.html["管理 OCI NSS 卷设置"]
+

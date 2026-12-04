@@ -1,0 +1,79 @@
+---
+sidebar: sidebar 
+permalink: oci/manage-storage-pool-capacity.html 
+keywords: adjust capacity, adjust ssd capacity, increase storage pool capacity, decrease storage pool capacity, automatic capacity management, inodes, automatic inode management, oci nss, oracle cloud infrastructure 
+summary: 调整 Oracle Cloud Infrastructure NetApp Storage Service 存储池的 SSD 存储容量，并在 NetApp Workload Factory 中启用自动 inode 管理。 
+---
+= 在 NetApp Workload Factory 中管理 OCI NSS 存储池容量和 inode
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+在 NetApp Workload Factory 中调整 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 存储池的固态驱动器 (SSD) 存储容量，以满足具有不同活动工作集的工作负载的需求。当使用量超过阈值时增加容量，或者在不需要工作集时减少容量以节省资金。您还可以启用自动索引节点管理，以将每个卷的索引节点数增加到允许的上限。
+
+
+
+[[adjust-storage-pool-capacity-manually]]
+== 手动调整存储池容量
+
+借助弹性存储池容量，您可以动态调整存储池的容量，以满足工作负载的需要。
+
+.开始之前
+* 必须link:add-credentials-oci.html["使用 _operations and remediation_ 权限策略授予凭据"^]在 Workload Factory 中才能完成此任务。
+
+
+.步骤
+. 登录到 link:https://console.netapp.com["NetApp Console"^]。
+. 选择菜单 image:workloads-menu-icon.png["汉堡菜单图标用于导航到 Workloads，即 Workload Factory 的菜单项"]，*Workloads* > *Storage* > *OCI NetApp Storage Service*。
+. 选择要调整容量的存储池的操作菜单，然后选择*管理*。
+. 在信息和配置下，将鼠标悬停在 *容量分配* 行上，然后选择铅笔图标。
+. 在*调整 SSD 容量*对话框中，输入*已配置容量*的数值。
+. 为配置的容量选择单位。
+. 选择*应用*。
+
+
+.结果
+存储池的 SSD 容量将调整为新值。
+
+
+
+[[enable-inode-management]]
+== 启用 inode 管理
+
+启用自动 inode 管理，以将每个卷的 inode（文件）数量增加到允许的限制。
+
+只有一个账号可以管理这些功能。
+
+.关于此任务
+Workload Factory 每 30 分钟扫描一次 OCI NSS 存储池，以验证可用的卷 inode，并检查是否需要添加增量 inode。计数会根据自动 inode 管理阈值而增加。
+
+.开始之前
+开始之前，请考虑以下事项：
+
+* 必须link:add-credentials-oci.html["使用 _operations and remediation_ 权限策略授予凭据"^]在 Workload Factory 中才能完成此任务。
+* 要自动管理卷 inode，您必须关联一个链接。link:create-link.html["了解如何关联现有链接或创建和关联新链接"^]。关联链接后，返回此任务。
+
+
+.步骤
+. 登录到 link:https://console.netapp.com["NetApp Console"^]。
+. 选择菜单 image:workloads-menu-icon.png["汉堡菜单图标用于导航到 Workloads，即 Workload Factory 的菜单项"]，*Workloads* > *Storage* > *OCI NetApp Storage Service*。
+. 选择要为其启用自动 inode 管理的存储池的操作菜单，然后选择*管理*。
+. 在“信息和配置”下，将鼠标悬停在*自动 inode 管理*行上，然后选择铅笔图标。
+. 在*自动 inode 管理*对话框中，提供以下内容：
++
+.. *阈值增加*：输入每个卷的 inode（文件）数量的最大增加百分比。
+.. *增量增加*：输入要增量增加 inode（文件）数量的百分比。
+
+
+. 选择*应用*。
+
+
+.结果
+存储池启用了自动 inode 管理。
+
+.相关信息
+* link:add-credentials-oci.html["添加 OCI 凭据"]
+* link:create-link.html["通过链接连接到 OCI NSS 系统"]
+

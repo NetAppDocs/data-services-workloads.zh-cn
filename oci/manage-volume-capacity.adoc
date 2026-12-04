@@ -1,0 +1,71 @@
+---
+sidebar: sidebar 
+permalink: oci/manage-volume-capacity.html 
+keywords: volume size, adjust volume capacity, volume autogrow, set volume autogrow, manage volume capacity, oci nss volume, oci nss, oracle cloud infrastructure 
+summary: 手动调整 OCI NetApp 存储服务卷大小或在 NetApp Workload Factory 中打开卷自动增长。 
+---
+= 在 NetApp Workload Factory 中管理 OCI NetApp Storage Service 卷容量
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+随着您的需求变化，在 NetApp Workload Factory 中调整 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 卷容量。手动增加或减少卷大小，或者开启卷自动增长，让 Workload Factory 为您管理容量。
+
+
+
+[[set-volume-autogrow]]
+== 设置卷自动增长
+
+打开卷自动扩展，让 NetApp Workload Factory 为您管理卷容量。您可以随时禁用它。
+
+
+NOTE: iSCSI 卷不支持卷自动增长。
+
+.开始之前
+* 您必须在 Workload Factory 中link:add-credentials-oci.html["使用 _operations and remediation_ 权限策略授予凭据"^]。
+* 要启用卷自动增长，您必须关联链接。link:create-link.html["了解如何关联现有链接或创建和关联新链接"^]。关联链接后，返回此任务。
+
+
+.步骤
+. 登录到 link:https://console.netapp.com["NetApp Console"^]。
+. 选择菜单 image:workloads-menu-icon.png["汉堡菜单图标用于导航到 Workloads，即 Workload Factory 的菜单项"]，*Workloads* > *Volumes explorer*。
+. 选择要修改的卷的操作菜单。
+. 选择*基本操作*，然后选择*设置卷自动增长*。
+. 在“设置自动增长”对话框中，启用卷自动增长以自动扩展卷容量，直到卷达到最大大小。此功能可适应不断增加的数据使用量，确保不间断的操作。
++
+指定最大卷增长大小和单位。最大增长大小不得小于当前卷大小。
+
+. 选择*应用*。
+
+
+
+
+[[adjust-volume-capacity-manually]]
+== 手动调整卷容量
+
+您可以通过增加或减小卷的预配大小来调整卷容量。
+
+对于 iSCSI LUN，增加卷的大小也会增加主机 LUN 的大小。增加卷容量后，请按照主机操作系统提供的过程来发现 LUN 的新大小并扩展 LUN 的文件系统。
+
+只有 NFS 和 SMB/CIFS 卷才支持减小卷大小。
+
+.开始之前
+* 您必须在 Workload Factory 中link:add-credentials-oci.html["使用 _operations and remediation_ 权限策略授予凭据"^]。
+* 要调整卷容量，您必须关联一个链接。link:create-link.html["了解如何关联现有链接或创建和关联新链接"^]。关联链接后，返回此任务。
+
+
+.步骤
+. 登录到 link:https://console.netapp.com["NetApp Console"^]。
+. 选择菜单 image:workloads-menu-icon.png["汉堡菜单图标用于导航到 Workloads，即 Workload Factory 的菜单项"]，*Workloads* > *Volumes explorer*。
+. 选择要修改的卷的操作菜单。
+. 选择*基本操作*，然后选择*调整卷容量*。
+. 在“Adjust volume capacity”对话框中，设置 *Provisioned capacity* 和单位。
+. 选择*调整*以应用更改。
+
+
+.相关信息
+* link:manage-storage-pool-capacity.html["管理 OCI NSS 存储池容量和 inode"]
+* link:manage-volume-settings.html["管理 OCI NSS 卷设置"]
+

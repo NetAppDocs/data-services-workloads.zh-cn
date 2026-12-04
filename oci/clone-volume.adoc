@@ -1,0 +1,38 @@
+---
+sidebar: sidebar 
+permalink: oci/clone-volume.html 
+keywords: clone volume, clone, clone data, flexclone, oci nss volume, oci nss, oracle cloud infrastructure 
+summary: 在 NetApp Workload Factory 中克隆 OCI NetApp Storage Service 卷，以制作原始卷的读/写副本进行测试。 
+---
+= 在 NetApp Workload Factory 中克隆 OCI NetApp 存储服务卷
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+在 NetApp Workload Factory 中克隆 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 卷，以创建用于测试的原始卷的读/写副本。
+
+克隆反映数据的当前时间点状态。您还可以使用克隆授予其他用户对数据的访问权限，而无需授予他们对生产数据的访问权限。
+
+.关于此任务
+卷克隆使用 FlexClone 技术。
+
+克隆卷会创建一个可写卷，其中包含对来自父卷的快照的引用。克隆创建在几秒钟内完成。克隆的数据不驻留在卷克隆上，而是驻留在父卷上。克隆创建后写入到卷的任何新数据都驻留在克隆上。
+
+要使克隆卷包含父卷中的所有数据以及创建后添加到克隆中的任何新数据，您必须从父卷中link:split-cloned-volume.html["拆分克隆"]。此外，如果父卷具有克隆，则无法删除该父卷。在删除父卷之前，请先拆分克隆。
+
+.开始之前
+您必须在 Workload Factory 中link:add-credentials-oci.html["使用 _创建和删除_ 权限策略授予凭据"^]。
+
+.步骤
+. 登录到 link:https://console.netapp.com["NetApp Console"^]。
+. 选择菜单 image:workloads-menu-icon.png["汉堡菜单图标用于导航到 Workloads，即 Workload Factory 的菜单项"]，*Workloads* > *Volumes explorer* > *OCI NetApp Storage Service*。
+. 选择要克隆的卷的操作菜单。
+. 选择*数据保护操作*，然后选择*克隆卷*。
+. 在“克隆卷”对话框中，输入此卷克隆的名称。
+. 选择 *Clone*。
+
+
+.结果
+卷克隆将显示在卷资源管理器中。

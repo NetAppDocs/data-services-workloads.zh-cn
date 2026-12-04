@@ -1,0 +1,50 @@
+---
+sidebar: sidebar 
+permalink: oci/create-storage-vm.html 
+keywords: create storage VM, create svm, storage vm, svm, oci nss, oracle cloud infrastructure, storage pool 
+summary: '为 Oracle Cloud Infrastructure NetApp Storage Service 存储池创建存储 VM (SVM)，以便为 NetApp Workload Factory 中的工作负载提供存储和数据服务。' 
+---
+= 为 OCI NetApp 存储服务存储池创建存储虚拟机
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+为 Oracle Cloud Infrastructure NetApp Storage Service (OCI NSS) 存储池创建存储 VM (SVM)，使您的工作负载可虚拟访问 NetApp Workload Factory 中的存储和数据服务。
+
+.关于此任务
+存储虚拟机是隔离的文件服务器，可用于访问 Workload Factory Storage 中每个工作负载的数据。每个存储虚拟机都有自己的管理凭据和端点，用于管理和访问数据。
+
+客户端和工作站通过存储 VM 端点（IP 地址）装载由存储 VM 托管的卷、CIFS/SMB 共享或 iSCSI LUN 来访问 OCI NSS 中的数据。
+
+.开始之前
+* 必须link:add-credentials-oci.html["使用 _创建和删除_ 权限策略授予凭据"^]在 Workload Factory 中才能完成此任务。
+
+
+
+
+[[create-a-storage-vm]]
+== 创建存储虚拟机
+
+您可以从 Workload Factory 控制台创建存储 VM。您还可以使用 Codebox 中提供的 REST API 来自动创建存储 VM。link:../admin/use-codebox.html#how-to-use-codebox["了解如何使用 Codebox 实现自动化"^]。
+
+.步骤
+. 登录到 link:https://console.netapp.com["NetApp Console"^]。
+. 选择菜单 image:workloads-menu-icon.png["汉堡菜单图标用于导航到 Workloads，即 Workload Factory 的菜单项"]，*Workloads* > *Storage* > *OCI NetApp Storage Service*。
+. 选择要为其创建存储 VM 的存储池的操作菜单，然后选择*管理*。
+. 在 Storage VMs 下，选择 *Create storage VM*。
+. 在创建存储 VM 页面上的存储 VM 配置下，提供以下内容：
++
+.. *名称*：输入存储 VM 的名称。
+.. *区间*：选择要在其中创建存储 VM 的区间 ID。
+.. *标签*：（可选）向存储虚拟机添加最多 10 个标签。
+
+
+. 选择 *Create*。
+
+
+.相关信息
+* link:manage-system-settings.html["管理 OCI NetApp 存储服务系统设置"]
+* link:permissions-oci.html["OCI NetApp 存储服务的权限参考"]
+

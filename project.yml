@@ -37,6 +37,10 @@ sidebar:
       entries:
       - title: 了解 FSx for ONTAP
         url: "/fsx-storage/learn-fsx-ontap.html"
+      - title: FSx for ONTAP 快速入门
+        url: "/fsx-storage/quick-start-fsx.html"
+      - title: 将 AWS 凭据添加到 Workload Factory 帐户
+        url: "/fsx-storage/add-credentials.html"
       - title: 查看优惠
         url: "/fsx-storage/explore-savings.html"
       - title: 创建存储资源
@@ -337,25 +341,63 @@ sidebar:
         url: "/oci/learn-about-oci.html"
       - title: OCI NetApp 存储服务快速入门
         url: "/oci/quick-start-oci.html"
-      - title: 添加 OCI 凭据
+      - title: 将 OCI 凭据添加到您的 Workload Factory 帐户
         url: "/oci/add-credentials-oci.html"
-      - title: 发现 OCI 存储系统
+      - title: 发现 OCI 存储池
         url: "/oci/create-discover-systems.html"
-      - title: 连接到 OCI 存储系统
+      - title: 创建存储资源
+        entries:
+        - title: 创建存储虚拟机
+          url: "/oci/create-storage-vm.html"
+        - title: 创建卷
+          url: "/oci/create-volume.html"
+      - title: 通过链接连接至存储系统
         url: "/oci/create-link.html"
+      - title: 访问您的数据
+        url: "/oci/access-data.html"
     - title: 保护您的数据
       entries:
+      - title: 管理 Snapshot 策略
+        url: "/oci/manage-snapshot-policy.html"
+      - title: 克隆卷
+        url: "/oci/clone-volume.html"
       - title: 创建网络保管库以保护数据
         url: "/oci/create-cyber-vault.html"
-    - title: 管理 OCI NetApp 存储服务资源
+    - title: 在 Workload Factory 中管理 OCI NetApp 存储服务
       entries:
-      - title: OCI NetApp 存储服务的配置分析
-        url: "/oci/configuration-analysis.html"
-      - title: 改进 OCI NetApp 存储服务配置
-        url: "/oci/improve-configurations.html"
+      - title: 实施存储池最佳实践
+        entries:
+        - title: OCI NetApp 存储服务的配置分析
+          url: "/oci/configuration-analysis.html"
+        - title: 实施精心设计的存储池配置
+          url: "/oci/improve-configurations.html"
+      - title: 管理卷
+        entries:
+        - title: 查看卷详细信息
+          url: "/oci/view-volume-details.html"
+        - title: 管理卷容量
+          url: "/oci/manage-volume-capacity.html"
+        - title: 管理卷设置
+          url: "/oci/manage-volume-settings.html"
+        - title: 更改分层策略
+          url: "/oci/change-tiering-policy.html"
+        - title: 管理 NFS 导出策略
+          url: "/oci/manage-nfs-export-policy.html"
+        - title: 管理 SMB/CIFS 共享
+          url: "/oci/manage-cifs-share.html"
+        - title: 拆分已克隆卷
+          url: "/oci/split-cloned-volume.html"
+        - title: 删除卷
+          url: "/oci/delete-volume.html"
+      - title: 管理存储池
+        entries:
+        - title: 管理存储池容量和 inode
+          url: "/oci/manage-storage-pool-capacity.html"
+        - title: 管理存储池设置
+          url: "/oci/manage-system-settings.html"
     - title: 参考
       entries:
-      - title: OCI NetApp 存储服务的权限参考
+      - title: OCI NetApp 存储服务的权限
         url: "/oci/permissions-oci.html"
   - title: 管理 Workload Factory
     entries:
